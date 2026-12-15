@@ -1,0 +1,113 @@
+{
+  "project": "Portable Audiometer Hardware",
+  "revision": "V0.2-design-input",
+  "requirements": {
+    "wireless": "Wi-Fi SoftAP",
+    "mobile_controls_measurement": true,
+    "battery_powered": true,
+    "response_button": true,
+    "audio_channels": 2,
+    "jack_diameter_mm": 6.35,
+    "editable_easyeda_project": true,
+    "audio_codec": "ES8388"
+  },
+  "proposed": {
+    "mcu": "ESP32-S3-WROOM-1-N8R8",
+    "dac": "ES8388",
+    "amp_candidate": "TPA6203A1DGNR",
+    "user_existing_amp_mpn": null,
+    "amp_selection_priority": "TPA6203A1DGNR first, only if isolated earphones/jacks and measured performance satisfy requirements",
+    "battery_capacity_mAh": 1200,
+    "charger": "BQ24074",
+    "digital_regulator": "TPS63070",
+    "sample_rate_hz": 48000,
+    "sample_bits": 24,
+    "i2s_slot_bits": 32,
+    "frequencies_hz": [
+      250,
+      500,
+      1000,
+      2000,
+      4000,
+      8000
+    ],
+    "level_step_db": 5,
+    "jack_count": 2,
+    "jack_type": "dual insulated 6.35 mm TS, independent floating BTL; common-ground alternative requires different amplifier",
+    "board_layers": 4,
+    "board_size_target_mm": [
+      60,
+      45
+    ],
+    "board_size_planning_mm": [
+      75,
+      55
+    ],
+    "bom_target_cny": 100,
+    "bench_loads_ohm": [
+      10,
+      32,
+      60
+    ],
+    "bench_target_vrms": 0.5,
+    "amp_count": 2,
+    "amp_alternatives": [
+      "OPA1622 (ground-referenced topology, subject to verification)"
+    ],
+    "amp_supply": "SYS filtered and switched; verify low battery headroom",
+    "amp_gain_candidate": 0.5,
+    "net_gain_candidate": 0.5,
+    "output_nets": [
+      "HP_L_P",
+      "HP_L_N",
+      "HP_R_P",
+      "HP_R_N"
+    ],
+    "codec_lcsc": "C365736",
+    "codec_mode": "playback only, ADC disabled, I2S slave",
+    "i2s_mclk_hz": 12288000,
+    "i2s_bclk_hz": 3072000,
+    "i2s_mclk_multiple": 256,
+    "i2c_address_7bit": "0x10",
+    "codec_output_pins": {
+      "left": "LOUT1 pin 12",
+      "right": "ROUT1 pin 11"
+    },
+    "codec_supply_candidate": {
+      "DVDD": 3.3,
+      "PVDD": 3.3,
+      "AVDD": 3.3,
+      "HPVDD": 3.3
+    },
+    "codec_full_scale_vrms_typ": 1.0
+  },
+  "unknown": {
+    "headphone_model": null,
+    "headphone_connector_wiring": null,
+    "headphone_impedance_curve": null,
+    "headphone_sensitivity": null,
+    "max_output_spl": null,
+    "calibration": null,
+    "existing_amp_schematic": null,
+    "actual_stackup": null,
+    "selected_part_evidence": null,
+    "headphone_channels_isolated": null,
+    "jack_sleeve_isolated_from_chassis": null,
+    "btl_measurement_compatible": null,
+    "approved_output_limit": null
+  },
+  "locked": [
+    "/requirements/jack_diameter_mm",
+    "/requirements/audio_channels",
+    "/requirements/battery_powered",
+    "/requirements/editable_easyeda_project",
+    "/requirements/audio_codec"
+  ],
+  "safety": {
+    "human_test_before_calibration": false,
+    "manufacture_without_user_approval": false,
+    "usb_human_measurement": false,
+    "default_mute": true,
+    "btl_output_ground_connection_allowed": false
+  }
+}
