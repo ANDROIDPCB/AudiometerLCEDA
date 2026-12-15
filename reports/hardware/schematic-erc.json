@@ -1,0 +1,75 @@
+{
+  "project": "AudiometerLCEDA-Bench-V01",
+  "sheets": [
+    {
+      "name": "01_电池与供电",
+      "parts": 31
+    },
+    {
+      "name": "02_主控与USB",
+      "parts": 16
+    },
+    {
+      "name": "03_音频编解码",
+      "parts": 18
+    },
+    {
+      "name": "04_双路BTL输出",
+      "parts": 36
+    },
+    {
+      "name": "05_应答与状态",
+      "parts": 10
+    }
+  ],
+  "componentCount": 111,
+  "terminalCount": 370,
+  "nativeErc": [
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "45ee44040f0ad7c7",
+          "sheet": "fae3c8e5b1d74f24",
+          "name": "Q3($1I12)"
+        },
+        {
+          "primitiveId": "77377e1a4f68676e",
+          "sheet": "fae3c8e5b1d74f24",
+          "name": "L2($1I24)"
+        }
+      ]
+    }
+  ],
+  "btl": [
+    {
+      "net": "HP_L_N",
+      "pins": [
+        "J3.3",
+        "R38.2"
+      ]
+    },
+    {
+      "net": "HP_L_P",
+      "pins": [
+        "J3.4",
+        "R39.2"
+      ]
+    },
+    {
+      "net": "HP_R_N",
+      "pins": [
+        "J4.3",
+        "R48.2"
+      ]
+    },
+    {
+      "net": "HP_R_P",
+      "pins": [
+        "J4.4",
+        "R49.2"
+      ]
+    }
+  ]
+}

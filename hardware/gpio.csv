@@ -1,0 +1,17 @@
+gpio,module_pad,net,direction,hardware_role
+0,27,BOOT_N,input,Download strapping and BOOT button
+4,4,RESP_N,input,Local and external response contact
+5,5,I2S_BCLK_MCU,output,I2S master bit clock through 22 ohm
+6,6,I2S_LRCK_MCU,output,I2S master word select through 22 ohm
+7,7,I2S_DOUT_MCU,output,I2S DAC data through 22 ohm
+8,12,PA_L_EN,output,Left amplifier request active high
+9,17,STATUS_LED,output,Status indicator active high
+11,19,I2C_SDA,inout,Codec I2C data
+12,20,I2C_SCL,output,Codec I2C clock
+13,21,I2S_MCLK_MCU,output,Codec 12.288 MHz clock through 22 ohm
+14,22,PA_R_EN,output,Right amplifier request active high
+15,8,USB_PRESENT_N,input,Protected VBUS detected active low through NMOS
+19,13,USB_DN_MCU,inout,USB full-speed data negative
+20,14,USB_DP_MCU,inout,USB full-speed data positive
+43,37,UART0_TX,output,UART recovery test connection
+44,36,UART0_RX,input,UART recovery test connection

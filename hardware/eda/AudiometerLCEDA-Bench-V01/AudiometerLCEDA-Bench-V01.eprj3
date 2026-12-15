@@ -1,0 +1,149 @@
+{
+  "name": "AudiometerLCEDA-Bench-V01",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-15 23:06:41",
+  "updated_at": "2026-12-15 23:06:41",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "Portable audiometer V0.1 bench prototype",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "4226519b6fa307f7",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "40c04c431a215db9": {
+        "uuid": "40c04c431a215db9",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "a9b133dcbe6f8cd9": {
+        "uuid": "a9b133dcbe6f8cd9",
+        "name": "Schematic1",
+        "board": "",
+        "source": "",
+        "version": "1797347205184",
+        "updateTime": 1797347205184
+      },
+      "d3b4bb1afc40b47c": {
+        "uuid": "d3b4bb1afc40b47c",
+        "name": "Schematic1_1",
+        "board": "40c04c431a215db9",
+        "source": "",
+        "version": "1797348907351",
+        "updateTime": 1797348907351
+      }
+    },
+    "sheets": {
+      "00ab3aa0cdcfa390": {
+        "uuid": "00ab3aa0cdcfa390",
+        "title": "P1",
+        "schematic_uuid": "a9b133dcbe6f8cd9",
+        "zIndex": 1,
+        "source": "",
+        "version": "1797347205184",
+        "updateTime": 1797347205184
+      },
+      "fae3c8e5b1d74f24": {
+        "uuid": "fae3c8e5b1d74f24",
+        "title": "01_电池与供电",
+        "schematic_uuid": "d3b4bb1afc40b47c",
+        "zIndex": 1,
+        "source": "",
+        "version": "1797348482079",
+        "updateTime": 1797348482079
+      },
+      "9825d97f0f6674c5": {
+        "uuid": "9825d97f0f6674c5",
+        "title": "02_主控与USB",
+        "schematic_uuid": "d3b4bb1afc40b47c",
+        "zIndex": 2,
+        "source": "",
+        "version": "1797348488780",
+        "updateTime": 1797348488780
+      },
+      "9345bdd12ceb7540": {
+        "uuid": "9345bdd12ceb7540",
+        "title": "03_音频编解码",
+        "schematic_uuid": "d3b4bb1afc40b47c",
+        "zIndex": 3,
+        "source": "",
+        "version": "1797348493218",
+        "updateTime": 1797348493218
+      },
+      "80e31c37cfa8b50c": {
+        "uuid": "80e31c37cfa8b50c",
+        "title": "04_双路BTL输出",
+        "schematic_uuid": "d3b4bb1afc40b47c",
+        "zIndex": 6,
+        "source": "",
+        "version": "1797348468676",
+        "updateTime": 1797348468676
+      },
+      "7cd0185b6d6755c1": {
+        "uuid": "7cd0185b6d6755c1",
+        "title": "05_应答与状态",
+        "schematic_uuid": "d3b4bb1afc40b47c",
+        "zIndex": 8,
+        "source": "",
+        "version": "1797348656305",
+        "updateTime": 1797348656305
+      }
+    },
+    "pcbs": {
+      "33a0b133b9b62ec9": {
+        "uuid": "33a0b133b9b62ec9",
+        "title": "PCB1",
+        "board": "40c04c431a215db9",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1797347204178",
+        "updateTime": 1797347204178
+      }
+    },
+    "panels": {
+      "d281a152fc764eef": {
+        "uuid": "d281a152fc764eef",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "0819f05c4eef4c71ace90d822a990e87"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "4226519b6fa307f7",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}

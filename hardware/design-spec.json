@@ -26,9 +26,10 @@
   "proposed": {
     "mcu": { "mpn": "ESP32-S3-WROOM-1-N8R8", "lcsc": "C2913201" },
     "charger": { "mpn": "BQ24074RGTR", "lcsc": "C54313", "default_usb_limit_ma": 100 },
-    "digital_regulator": { "mpn": "TPS63070RNMR", "lcsc": "C109322", "target_v": 3.3 },
-    "audio_power": { "target_v": 5, "topology": "separate boost from power-path SYS behind power switch" },
-    "codec_analog_power": { "target_v": 3.3, "topology": "low-noise LDO from AUD_5V" },
+    "digital_regulator": { "mpn": "TPS63001DRCR", "lcsc": "C28060", "target_v": 3.3 },
+    "audio_power": { "mpn": "TPS61023DRLR", "lcsc": "C919459", "target_v": 5, "topology": "separate boost from power-path SYS behind power switch" },
+    "codec_analog_power": { "mpn": "TPS7A2033PDBVR", "lcsc": "C2862740", "target_v": 3.3, "topology": "low-noise LDO from AUD_5V" },
+    "jack": { "mpn": "PJ-612", "lcsc": "C309284", "tip_pad": 3, "sleeve_pad": 4, "ring_pad": 7, "switch_pads": [5, 6] },
     "controls": ["power switch", "BOOT", "RESET", "onboard response", "external dry-contact response", "status indicator"],
     "board_target_mm": [60, 45],
     "board_thickness_mm": 1.6,
