@@ -1,0 +1,56 @@
+{
+  "title": "面向便携式听损检测设备的全栈硬件开发 Agent",
+  "revision": "0.1-bench-draft",
+  "locked": {
+    "application_host": "phone",
+    "wireless": "Wi-Fi SoftAP",
+    "codec": { "mpn": "ES8388", "lcsc": "C365736" },
+    "audio_format": { "sample_rate_hz": 48000, "valid_bits": 24, "slot_bits": 32, "channels": 2 },
+    "battery_cells": 1,
+    "usb": "Type-C USB 2.0 full-speed device and charging",
+    "hardware_layers": 4,
+    "jacks": { "count": 2, "diameter_mm": 6.35, "tip": "VO-", "sleeve": "VO+", "ring": "NC" },
+    "amplifier_reference": {
+      "topology": "two isolated BTL channels, user-confirmed single-channel circuit duplicated",
+      "preferred_mpn": "TPA6203A1DGNR",
+      "preferred_lcsc": "C202146",
+      "rail": "AUD_5V",
+      "input_resistance_ohm_each_leg": 20000,
+      "feedback_resistance_ohm_each_leg": 10000,
+      "input_coupling_nf_each_leg": 470,
+      "bypass_capacitance_uf": 1,
+      "shutdown_series_ohm": 1000,
+      "shutdown_pulldown_ohm": 10000
+    }
+  },
+  "proposed": {
+    "mcu": { "mpn": "ESP32-S3-WROOM-1-N8R8", "lcsc": "C2913201" },
+    "charger": { "mpn": "BQ24074RGTR", "lcsc": "C54313", "default_usb_limit_ma": 100 },
+    "digital_regulator": { "mpn": "TPS63070RNMR", "lcsc": "C109322", "target_v": 3.3 },
+    "audio_power": { "target_v": 5, "topology": "separate boost from power-path SYS behind power switch" },
+    "codec_analog_power": { "target_v": 3.3, "topology": "low-noise LDO from AUD_5V" },
+    "controls": ["power switch", "BOOT", "RESET", "onboard response", "external dry-contact response", "status indicator"],
+    "board_target_mm": [60, 45],
+    "board_thickness_mm": 1.6,
+    "bench_loads_ohm": [10, 32, 60],
+    "bench_target_10_ohm_vrms": 0.5
+  },
+  "derived": {
+    "mclk_hz": 12288000,
+    "bclk_hz": 3072000,
+    "lrck_hz": 48000,
+    "codec_i2c_7bit": "0x10",
+    "amplifier_differential_gain_magnitude": 0.5,
+    "nominal_input_highpass_hz": 16.93,
+    "output_nets": ["HP_L_P", "HP_L_N", "HP_R_P", "HP_R_N"]
+  },
+  "unknown": {
+    "actual_headphone_model_and_wiring": null,
+    "channel_and_chassis_isolation_measurement": null,
+    "headphone_impedance_and_sensitivity": null,
+    "protected_cell_model_ntc_and_current_rating": null,
+    "final_mechanical_envelope": null,
+    "calibration_and_approved_output_limit": null,
+    "manufacturing_stackup_and_impedance_coupon": null
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "independent capability-probe board",
+  "editor_version": "4.1.128.eafc08c8",
+  "native_project_creation_and_save": "PASSED",
+  "catalog_part": "C21190",
+  "schematic_component_count": 2,
+  "native_schematic_check_items": 0,
+  "pcb_layer_count": 4,
+  "pcb_tracks": 2,
+  "pcb_vias": 2,
+  "rebuilt_copper_layers": 4,
+  "fill_region_counts": [7, 1, 1, 1],
+  "native_pcb_drc_count": 0,
+  "native_netlist_export": "PASSED",
+  "native_gerber_export": "PASSED",
+  "gerber_contents_checked": ["top copper", "bottom copper", "inner copper 1", "inner copper 2", "plated drills", "via drills"],
+  "native_project_reopen_and_readback": {
+    "status": "BLOCKED",
+    "observed": "New visible and headless sessions accepted the project path; the project tree did not expose the project or documents in the CLI read-back."
+  },
+  "prototype_pcb_erc_drc_and_manufacturing": "NOT_RUN",
+  "physical_measurements": "NOT_RUN"
+}
