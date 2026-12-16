@@ -8,7 +8,8 @@ def read(path):
     return json.loads(Path(path).read_text(encoding='utf-8-sig'))
 
 catalog={row['term']:row['devices'][0] for row in read(sys.argv[1])['value']['results'] if len(row['devices'])==1}
-offers={row['code']:row for row in map(json.loads,Path(sys.argv[2]).read_text(encoding='utf-8-sig').splitlines())}
+with open(sys.argv[2],encoding='utf-8-sig') as stock:
+    offers={row['code']:row for row in csv.DictReader(stock)}
 net=read('hardware/exports/AudiometerLCEDA-Schematic.enet')['components']
 props={c['props']['Designator']:c['props'] for c in net.values()}
 source={}
@@ -29,7 +30,7 @@ assert set(pick)==set(props)
 total=0
 with open('hardware/component-evidence.csv','w',encoding='utf-8-sig',newline='') as f:
     w=csv.writer(f,lineterminator='\n')
-    w.writerow(['references','qty','LCSC','mpn_or_library_name','footprint','symbol_and_footprint_sources','SMD','stock','first_price_qty','USD_unit','timestamp','public_source','datasheet','status'])
+    w.writerow(['references','qty','LCSC','mpn_or_library_name','footprint','symbol_and_footprint_sources','SMD','stock','boards_covered','CNY_page_price','timestamp','public_source','datasheet','status'])
     for row in bom:
         code=row['Supplier Part']
         c=catalog[code]
@@ -38,13 +39,13 @@ with open('hardware/component-evidence.csv','w',encoding='utf-8-sig',newline='')
         for ref in refs:
             p=props[ref]
             assert code==p['Supplier Part']==c['lcsc']
-            assert c['symbol']==source[p['Symbol']] and c['footprint']==source[p['Footprint']]
+            assert c['symbol']==source[p['Symbol']] and c['footprint']==source[p['Footprint']], (code,ref)
         d=offers.get(code,{})
-        state='BLOCKED' if not d else 'NO_STOCK' if d['stock']<len(refs) else 'LISTED'
+        state='BLOCKED' if not d else 'NO_STOCK' if int(d['stock'])<max(200,100*len(refs)) else 'LISTED'
         if d and state=='LISTED':
-            total+=d['usd']*len(refs)
+            total+=float(d['price'])*len(refs)
         w.writerow([row['Designator'],len(refs),code,c['mpn'],row['Footprint'],'PASS',pick[refs[0]]['SMD'],
-            d.get('stock',''),d.get('ladder',''),d.get('usd',''),d.get('when',''),
-            'https://www.lcsc.com/product-detail/'+code+'.html',pick[refs[0]]['Datasheet'],state])
+            d.get('stock',''),d.get('boards',''),d.get('price',''),d.get('when',''),
+            d.get('source',''),pick[refs[0]]['Datasheet'],state])
         if state!='LISTED':print(code,refs,state)
-print(len(bom),'BOM rows,',len(pick),'placements,',len(offers),'exact public offers, USD subtotal at first tier (available only)',round(total,4))
+print(len(bom),'BOM rows,',len(pick),'placements,',len(offers),'exact public offers, CNY at public page prices (indicative only)',round(total,4))
