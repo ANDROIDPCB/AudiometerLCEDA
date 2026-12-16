@@ -1,4 +1,98 @@
 {
+  "3V3_A": {
+    "layers": [
+      1
+    ],
+    "length_mm": 8.3087,
+    "width_mil": [
+      8,
+      16
+    ]
+  },
+  "3V3_D": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 32.8184,
+    "width_mil": [
+      8,
+      10,
+      24
+    ]
+  },
+  "ACOUT_L_N": {
+    "layers": [
+      1
+    ],
+    "length_mm": 3.1205,
+    "width_mil": [
+      8
+    ]
+  },
+  "ACOUT_L_P": {
+    "layers": [
+      1
+    ],
+    "length_mm": 3.1415,
+    "width_mil": [
+      8
+    ]
+  },
+  "ACOUT_R_N": {
+    "layers": [
+      1
+    ],
+    "length_mm": 3.1205,
+    "width_mil": [
+      8
+    ]
+  },
+  "ACOUT_R_P": {
+    "layers": [
+      1
+    ],
+    "length_mm": 3.1415,
+    "width_mil": [
+      8
+    ]
+  },
+  "AC_L_N": {
+    "layers": [
+      1
+    ],
+    "length_mm": 2.8962,
+    "width_mil": [
+      8
+    ]
+  },
+  "AC_L_P": {
+    "layers": [
+      1
+    ],
+    "length_mm": 2.926,
+    "width_mil": [
+      8
+    ]
+  },
+  "AC_R_N": {
+    "layers": [
+      1
+    ],
+    "length_mm": 2.8962,
+    "width_mil": [
+      8
+    ]
+  },
+  "AC_R_P": {
+    "layers": [
+      1
+    ],
+    "length_mm": 2.926,
+    "width_mil": [
+      8
+    ]
+  },
   "AIN_L_N": {
     "layers": [
       1
@@ -35,6 +129,181 @@
       8
     ]
   },
+  "AUD_5V": {
+    "layers": [
+      1
+    ],
+    "length_mm": 17.1746,
+    "width_mil": [
+      10,
+      16
+    ]
+  },
+  "BAT": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 21.4807,
+    "width_mil": [
+      12,
+      16,
+      24
+    ]
+  },
+  "BAT_ADC": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 8.2498,
+    "width_mil": [
+      8
+    ]
+  },
+  "BAT_NTC": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 13.7884,
+    "width_mil": [
+      8
+    ]
+  },
+  "BAT_SENSE_SW": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 28.9263,
+    "width_mil": [
+      8
+    ]
+  },
+  "BOOST_FB": {
+    "layers": [
+      1
+    ],
+    "length_mm": 5.4296,
+    "width_mil": [
+      10
+    ]
+  },
+  "BOOST_SW": {
+    "layers": [
+      1
+    ],
+    "length_mm": 4.557,
+    "width_mil": [
+      10,
+      24
+    ]
+  },
+  "BOOT_N": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 39.1633,
+    "width_mil": [
+      8
+    ]
+  },
+  "BP_L": {
+    "layers": [
+      1
+    ],
+    "length_mm": 4.1945,
+    "width_mil": [
+      8
+    ]
+  },
+  "BP_R": {
+    "layers": [
+      1
+    ],
+    "length_mm": 4.1945,
+    "width_mil": [
+      8
+    ]
+  },
+  "CHG_A": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 8.0132,
+    "width_mil": [
+      8
+    ]
+  },
+  "CHG_ILIM": {
+    "layers": [
+      1
+    ],
+    "length_mm": 3.2195,
+    "width_mil": [
+      8
+    ]
+  },
+  "CHG_ISET": {
+    "layers": [
+      1
+    ],
+    "length_mm": 2.2039,
+    "width_mil": [
+      8
+    ]
+  },
+  "CHG_N": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 28.9095,
+    "width_mil": [
+      8
+    ]
+  },
+  "CHG_OD": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 42.7452,
+    "width_mil": [
+      6,
+      8
+    ]
+  },
+  "CODEC_ADCVREF": {
+    "layers": [
+      1
+    ],
+    "length_mm": 6.4859,
+    "width_mil": [
+      8
+    ]
+  },
+  "CODEC_VMID": {
+    "layers": [
+      1
+    ],
+    "length_mm": 8.9938,
+    "width_mil": [
+      8
+    ]
+  },
+  "CODEC_VREF": {
+    "layers": [
+      1
+    ],
+    "length_mm": 10.7207,
+    "width_mil": [
+      8
+    ]
+  },
   "DAC_L": {
     "layers": [
       1
@@ -51,6 +320,58 @@
     "length_mm": 15.5103,
     "width_mil": [
       8
+    ]
+  },
+  "DIG_L1": {
+    "layers": [
+      1
+    ],
+    "length_mm": 4.4277,
+    "width_mil": [
+      10,
+      24
+    ]
+  },
+  "DIG_L2": {
+    "layers": [
+      1
+    ],
+    "length_mm": 4.4277,
+    "width_mil": [
+      10,
+      24
+    ]
+  },
+  "DIG_VINA": {
+    "layers": [
+      1
+    ],
+    "length_mm": 4.0276,
+    "width_mil": [
+      10
+    ]
+  },
+  "EN": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 19.7375,
+    "width_mil": [
+      8
+    ]
+  },
+  "GND": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 121.605,
+    "width_mil": [
+      8,
+      10,
+      12,
+      14
     ]
   },
   "HP_L_N": {
@@ -87,6 +408,25 @@
     "length_mm": 15.1947,
     "width_mil": [
       20
+    ]
+  },
+  "I2C_SCL": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 18.725,
+    "width_mil": [
+      8
+    ]
+  },
+  "I2C_SDA": {
+    "layers": [
+      1
+    ],
+    "length_mm": 15.9166,
+    "width_mil": [
+      8
     ]
   },
   "I2S_BCLK": {
@@ -165,6 +505,223 @@
       8
     ]
   },
+  "LED_A": {
+    "layers": [
+      1
+    ],
+    "length_mm": 2.6488,
+    "width_mil": [
+      8
+    ]
+  },
+  "LED_BLUE_K": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 30.221,
+    "width_mil": [
+      8
+    ]
+  },
+  "LED_GREEN_K": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 25.7052,
+    "width_mil": [
+      8
+    ]
+  },
+  "LED_RED_K": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 15.6461,
+    "width_mil": [
+      8
+    ]
+  },
+  "PA_L_EN": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 22.2899,
+    "width_mil": [
+      8
+    ]
+  },
+  "PA_R_EN": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 17.934,
+    "width_mil": [
+      8
+    ]
+  },
+  "PGOOD_N": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 45.48,
+    "width_mil": [
+      8
+    ]
+  },
+  "PWR_GATE": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 18.8833,
+    "width_mil": [
+      8
+    ]
+  },
+  "RESP_EXT": {
+    "layers": [
+      1
+    ],
+    "length_mm": 7.7069,
+    "width_mil": [
+      8
+    ]
+  },
+  "RESP_N": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 77.5942,
+    "width_mil": [
+      8
+    ]
+  },
+  "RGB_B_N": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 6.2343,
+    "width_mil": [
+      8
+    ]
+  },
+  "RGB_G_N": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 6.5313,
+    "width_mil": [
+      8
+    ]
+  },
+  "RGB_R_N": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 5.503,
+    "width_mil": [
+      8
+    ]
+  },
+  "SD_L": {
+    "layers": [
+      1
+    ],
+    "length_mm": 15.2476,
+    "width_mil": [
+      8
+    ]
+  },
+  "SD_R": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 13.7627,
+    "width_mil": [
+      8
+    ]
+  },
+  "STATUS_LED": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 27.9398,
+    "width_mil": [
+      8
+    ]
+  },
+  "SYS": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 21.3965,
+    "width_mil": [
+      10,
+      16,
+      24
+    ]
+  },
+  "SYS_SW": {
+    "layers": [
+      1
+    ],
+    "length_mm": 10.5156,
+    "width_mil": [
+      10,
+      24
+    ]
+  },
+  "UART0_RX": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 4.918,
+    "width_mil": [
+      8
+    ]
+  },
+  "UART0_TX": {
+    "layers": [
+      1
+    ],
+    "length_mm": 6.2541,
+    "width_mil": [
+      8
+    ]
+  },
+  "USB_CC1": {
+    "layers": [
+      1
+    ],
+    "length_mm": 12.5307,
+    "width_mil": [
+      8
+    ]
+  },
+  "USB_CC2": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 10.103,
+    "width_mil": [
+      8
+    ]
+  },
   "USB_DN_CONN": {
     "layers": [
       1
@@ -201,6 +758,37 @@
     "length_mm": 2.9173,
     "width_mil": [
       16
+    ]
+  },
+  "USB_PRESENT_N": {
+    "layers": [
+      1
+    ],
+    "length_mm": 6.974,
+    "width_mil": [
+      8
+    ]
+  },
+  "VBUS_PROTECTED": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 88.6997,
+    "width_mil": [
+      10,
+      24
+    ]
+  },
+  "VBUS_RAW": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 22.922,
+    "width_mil": [
+      16,
+      24
     ]
   },
   "VO_L_N": {

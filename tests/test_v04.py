@@ -92,3 +92,12 @@ class RevisionTests(unittest.TestCase):
             n = max(200, qty*100) - 1
             with self.assertRaisesRegex(ValueError, row["code"]):
                 v04.check_stock([dict(r, stock=str(n), boards=str(n//qty)) if r is row else r for r in rows], parts())
+
+    def test_routed_geometry_and_source_digests(self):
+        for script in ("measure.py", "file-digests.py"):
+            subprocess.run([sys.executable, ROOT/"tools/eda/v04"/script], check=True, capture_output=True)
+        geometry = v04.read(DATA/"geometry-audit.json")
+        self.assertEqual(geometry["drill_vs_smd_box_hits"], [])
+        self.assertEqual(geometry["smd_pads_screened"], 383)
+        self.assertEqual(len(geometry["new_traces"]), 12)
+        self.assertLessEqual(geometry["adc_pad_distance_mm"], 2.25)

@@ -1,0 +1,36 @@
+{
+  "adc_pad_distance_mm": 2.2485,
+  "audio": {
+    "destination": "AC_L_P",
+    "projected_gap_mm": 5.0413,
+    "source": "PGOOD_N"
+  },
+  "codec_pad_gap": {
+    "destination": "C50.1",
+    "projected_gap_mm": 0.856,
+    "source": "U4.24"
+  },
+  "codec_reference": {
+    "destination": "CODEC_ADCVREF",
+    "projected_gap_mm": 2.0343,
+    "source": "PGOOD_N"
+  },
+  "drill_vs_smd_box_hits": [],
+  "method": "Projection of new straight traces vs old traces on any layers, and separate SMD pad bounding boxes. No return current or field simulation.",
+  "new_traces": [
+    "BAT_ADC",
+    "BAT_SENSE_SW",
+    "CHG_A",
+    "CHG_N",
+    "CHG_OD",
+    "LED_BLUE_K",
+    "LED_GREEN_K",
+    "LED_RED_K",
+    "PGOOD_N",
+    "RGB_B_N",
+    "RGB_G_N",
+    "RGB_R_N"
+  ],
+  "pcb_sha256": "5A75FF3BE67A4F46FED2E78E71D1F4C74B8031BEF9157F92DF104E387DD54A0A",
+  "smd_pads_screened": 383
+}
