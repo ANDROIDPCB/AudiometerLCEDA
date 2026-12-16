@@ -1,15 +1,29 @@
 {
   "title": "面向便携式听损检测设备的全栈硬件开发 Agent",
-  "revision": "0.1-bench-draft",
+  "revision": "Hardware V0.4",
   "locked": {
     "application_host": "phone",
     "wireless": "Wi-Fi SoftAP",
-    "codec": { "mpn": "ES8388", "lcsc": "C365736" },
-    "audio_format": { "sample_rate_hz": 48000, "valid_bits": 24, "slot_bits": 32, "channels": 2 },
+    "codec": {
+      "mpn": "ES8388",
+      "lcsc": "C365736"
+    },
+    "audio_format": {
+      "sample_rate_hz": 48000,
+      "valid_bits": 24,
+      "slot_bits": 32,
+      "channels": 2
+    },
     "battery_cells": 1,
     "usb": "Type-C USB 2.0 full-speed device and charging",
     "hardware_layers": 4,
-    "jacks": { "count": 2, "diameter_mm": 6.35, "tip": "VO-", "sleeve": "VO+", "ring": "NC" },
+    "jacks": {
+      "count": 2,
+      "diameter_mm": 6.35,
+      "tip": "VO-",
+      "sleeve": "VO+",
+      "ring": "NC"
+    },
     "amplifier_reference": {
       "topology": "two isolated BTL channels, user-confirmed single-channel circuit duplicated",
       "preferred_mpn": "TPA6203A1DGNR",
@@ -21,19 +35,72 @@
       "bypass_capacitance_uf": 1,
       "shutdown_series_ohm": 1000,
       "shutdown_pulldown_ohm": 10000
-    }
+    },
+    "mcu": {
+      "mpn": "ESP32-S3-WROOM-1-N8R8",
+      "lcsc": "C2913201"
+    },
+    "charger": {
+      "mpn": "BQ24074RGTR",
+      "lcsc": "C54313",
+      "default_usb_limit_ma": 100
+    },
+    "pa": "2 x TPA6203A1DGNR",
+    "usb_force_mute": true,
+    "ntc": true,
+    "external_pga": false,
+    "pinmap": "hardware_pinmap.json",
+    "jack": {
+      "mpn": "PJ-612G",
+      "lcsc": "C48982471",
+      "tip_pad": 3,
+      "sleeve_pad": 4,
+      "ring_pad": 7,
+      "switch_pads": [
+        5,
+        6
+      ]
+    },
+    "pcm": "phone fixed amplitude, Wi-Fi cached, ES8388 internal gain"
   },
   "proposed": {
-    "mcu": { "mpn": "ESP32-S3-WROOM-1-N8R8", "lcsc": "C2913201" },
-    "charger": { "mpn": "BQ24074RGTR", "lcsc": "C54313", "default_usb_limit_ma": 100 },
-    "digital_regulator": { "mpn": "TPS63001DRCR", "lcsc": "C28060", "target_v": 3.3 },
-    "audio_power": { "mpn": "TPS61023DRLR", "lcsc": "C919459", "target_v": 5, "topology": "separate boost from power-path SYS behind power switch" },
-    "codec_analog_power": { "mpn": "TPS7A2033PDBVR", "lcsc": "C2862740", "target_v": 3.3, "topology": "low-noise LDO from AUD_5V" },
-    "jack": { "mpn": "PJ-612", "lcsc": "C309284", "tip_pad": 3, "sleeve_pad": 4, "ring_pad": 7, "switch_pads": [5, 6] },
-    "controls": ["power switch", "BOOT", "RESET", "onboard response", "external dry-contact response", "status indicator"],
-    "board_target_mm": [60, 45],
+    "digital_regulator": {
+      "mpn": "TPS63001DRCR",
+      "lcsc": "C28060",
+      "target_v": 3.3
+    },
+    "audio_power": {
+      "mpn": "TPS61023DRLR",
+      "lcsc": "C919459",
+      "target_v": 5,
+      "topology": "separate boost from power-path SYS behind power switch"
+    },
+    "codec_analog_power": {
+      "mpn": "TPS7A2033PDBVR",
+      "lcsc": "C2862740",
+      "target_v": 3.3,
+      "topology": "low-noise LDO from AUD_5V"
+    },
+    "controls": [
+      "power switch",
+      "BOOT",
+      "RESET",
+      "onboard response",
+      "external dry-contact response",
+      "RGB system indicator",
+      "first charge LED on SYS",
+      "response LED after valid button only"
+    ],
+    "board_target_mm": [
+      60,
+      45
+    ],
     "board_thickness_mm": 1.6,
-    "bench_loads_ohm": [10, 32, 60],
+    "bench_loads_ohm": [
+      10,
+      32,
+      60
+    ],
     "bench_target_10_ohm_vrms": 0.5
   },
   "derived": {
@@ -43,7 +110,19 @@
     "codec_i2c_7bit": "0x10",
     "amplifier_differential_gain_magnitude": 0.5,
     "nominal_input_highpass_hz": 16.93,
-    "output_nets": ["HP_L_P", "HP_L_N", "HP_R_P", "HP_R_N"]
+    "output_nets": [
+      "HP_L_P",
+      "HP_L_N",
+      "HP_R_P",
+      "HP_R_N"
+    ],
+    "board_mm": [
+      70.358,
+      52.578
+    ],
+    "adc_ratio": 0.5,
+    "adc_tau_ms": 5,
+    "usb_limit_mode": "USB100"
   },
   "unknown": {
     "actual_headphone_model_and_wiring": null,

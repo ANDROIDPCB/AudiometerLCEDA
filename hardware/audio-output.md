@@ -2,14 +2,14 @@
 
 左右各用一颗 TPA6203A1DGNR。每路以 ES8388 的一个单端 DAC 输出为信号源，在 IN− 侧交流耦合，在 IN+ 侧接等阻抗交流参考。每支路串联 470 nF 与 20 kΩ，对应 VO− → IN+、VO+ → IN− 的反馈电阻均为 10 kΩ。电源为 5 V，BYPASS 对地接 1 µF，每路 VDD 旁放置 10 µF 与 100 nF。功放 GND 和 PowerPAD 接板地。依据为 [TI TPA6203A1 数据手册](https://www.ti.com/lit/ds/symlink/tpa6203a1.pdf)。
 
-| 插座接点 | PJ-612 引脚 | 左耳 | 右耳 |
+| 插座接点 | PJ-612G 引脚 | 左耳 | 右耳 |
 | --- | --- | --- | --- |
 | Tip | 3 | HP_L_N，经 0 Ω 接左路 VO− | HP_R_N，经 0 Ω 接右路 VO− |
 | Sleeve | 4 | HP_L_P，经 0 Ω 接左路 VO+ | HP_R_P，经 0 Ω 接右路 VO+ |
 | Ring | 7 | NC | NC |
 | Tip 和 Ring 的开关触点 | 5、6 | NC | NC |
 
-同一个接点在两个声道内的电气连接独立。PJ-612 按原厂图纸预留 15.8 mm × 15.8 mm 的主体截面、23 mm 轴向主体长度及 8.3 mm 螺纹金属头。两个金属头及固定件需在安装后保持隔离，面板和线缆也需纳入通断检查。[PJ-612 工程图](https://atta.szlcsc.com/upload/public/pdf/source/20181226/C309284_CFE4A998DD5E4617AEE115D61FD388E4.pdf)
+同一个接点在两个声道内的电气连接独立。PJ-612G 按原厂图纸预留 15.8 mm × 15.8 mm 的主体截面、23 mm 轴向主体长度及 8.3 mm 螺纹金属头。两个金属头及固定件需在安装后保持隔离，面板和线缆也需纳入通断检查。[PJ-612G 工程图](https://atta.szlcsc.com/upload/public/pdf/source/20250521/A8A4C12E2D681FA798EC5FEAB78838F4.pdf)
 
 每路 MCU 使能通过 1 kΩ 驱动 SHUTDOWN，10 kΩ 下拉使其在复位及 GPIO 未驱动时保持关闭。USB VBUS 有效时由各自的 N 沟道 MOSFET 强制拉低 SHUTDOWN，MOSFET 栅极使用保护后 VBUS。插拔瞬态和 VBUS 有效范围在台架验证。[2N7002 数据手册](https://datasheet.lcsc.com/datasheet/pdf/a141b8bd86b14475955ac8c4d3eea0a8.pdf?productCode=C8545)
 
