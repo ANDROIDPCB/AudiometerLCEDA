@@ -10,7 +10,7 @@
 
 ## 当前版本的脚本测试
 
-从仓库根目录运行 `python -m unittest discover -s tests -v`。设备和 EDA 客户端在这三项测试中均由本地输入数据替代。
+从仓库根目录运行 `python -m unittest discover -s tests -v`。以下三项使用本地输入数据。另五项使用已导出的工程、网表和生产文件，详见[硬件设计验收报告](../reports/acceptance.md)。
 
 | 测试 | 输入 | 预期结果 |
 | --- | --- | --- |

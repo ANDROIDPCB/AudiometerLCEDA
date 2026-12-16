@@ -1,0 +1,24 @@
+{
+  "scope": "Bench hardware interface, firmware and acoustic calibration NOT_RUN",
+  "source": "exports/AudiometerLCEDA-Schematic.enet",
+  "i2c": {"controller":"U4", "codec":"U5 ES8388", "address_7bit":"0x10", "CE":"U5.26 GND", "SDA":"U5.27", "SCL":"U5.28", "ack":"NOT_RUN"},
+  "serial_audio": {
+    "controller":"U4", "receiver":"U5", "mode":"Philips I2S, stereo, MSB first", "valid_bits":24, "slot_bits":32,
+    "left_slot":"LRCK low", "right_slot":"LRCK high", "fs_hz":48000, "mclk_hz":12288000, "bclk_hz":3072000,
+    "mclk":"U5.1", "bclk":"U5.5", "data_in":"U5.6", "lrck":"U5.7"
+  },
+  "route":[
+    {"ear":"L", "dac":"U5.12 LOUT1", "amplifier":"U6", "enable_gpio":8, "enable_net":"PA_L_EN", "tip":"J3.3 HP_L_N", "sleeve":"J3.4 HP_L_P","ring":"J3.7 NC"},
+    {"ear":"R", "dac":"U5.11 ROUT1", "amplifier":"U7", "enable_gpio":14, "enable_net":"PA_R_EN", "tip":"J4.3 HP_R_N", "sleeve":"J4.4 HP_R_P","ring":"J4.7 NC"}
+  ],
+  "routing_intent":"Route each DAC only to its matching OUT1 mixer. Disable analog bypass, microphone and OUT2. Register writes and readback NOT_RUN.",
+  "fixed_gain_magnitude":0.5,
+  "mute":{"amplifier_shutdown_level":"low", "usb_inhibit":"Q1 and Q2 pull shutdown pins low when VBUS_PROTECTED is present",
+    "start":["Hold both enables low", "Establish clocks, codec routing and digital mute", "Validate dummy load and output limit", "Enable selected channel, then ramp up from mute"],
+    "stop":["Ramp down and mute DAC", "Deassert both enables", "Stop clocks"],
+    "fault":"Deassert both enables immediately"},
+  "physical_channel_polarity":"NOT_RUN",
+  "acoustic_calibration":"NOT_RUN",
+  "human_use":false,
+  "calibrated_max_output_db_hl":null
+}

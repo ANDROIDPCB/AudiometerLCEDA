@@ -1,0 +1,246 @@
+{
+  "AIN_L_N": {
+    "layers": [
+      1
+    ],
+    "length_mm": 5.4281,
+    "width_mil": [
+      8
+    ]
+  },
+  "AIN_L_P": {
+    "layers": [
+      1
+    ],
+    "length_mm": 17.882,
+    "width_mil": [
+      8
+    ]
+  },
+  "AIN_R_N": {
+    "layers": [
+      1
+    ],
+    "length_mm": 5.4281,
+    "width_mil": [
+      8
+    ]
+  },
+  "AIN_R_P": {
+    "layers": [
+      1
+    ],
+    "length_mm": 17.882,
+    "width_mil": [
+      8
+    ]
+  },
+  "DAC_L": {
+    "layers": [
+      1
+    ],
+    "length_mm": 12.4008,
+    "width_mil": [
+      8
+    ]
+  },
+  "DAC_R": {
+    "layers": [
+      1
+    ],
+    "length_mm": 15.5103,
+    "width_mil": [
+      8
+    ]
+  },
+  "HP_L_N": {
+    "layers": [
+      1
+    ],
+    "length_mm": 15.1946,
+    "width_mil": [
+      20
+    ]
+  },
+  "HP_L_P": {
+    "layers": [
+      1
+    ],
+    "length_mm": 15.1947,
+    "width_mil": [
+      20
+    ]
+  },
+  "HP_R_N": {
+    "layers": [
+      1
+    ],
+    "length_mm": 15.1946,
+    "width_mil": [
+      20
+    ]
+  },
+  "HP_R_P": {
+    "layers": [
+      1
+    ],
+    "length_mm": 15.1947,
+    "width_mil": [
+      20
+    ]
+  },
+  "I2S_BCLK": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 38.2994,
+    "width_mil": [
+      8
+    ]
+  },
+  "I2S_BCLK_MCU": {
+    "layers": [
+      1
+    ],
+    "length_mm": 5.2453,
+    "width_mil": [
+      8
+    ]
+  },
+  "I2S_DOUT": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 37.8539,
+    "width_mil": [
+      8
+    ]
+  },
+  "I2S_DOUT_MCU": {
+    "layers": [
+      1
+    ],
+    "length_mm": 4.8927,
+    "width_mil": [
+      8
+    ]
+  },
+  "I2S_LRCK": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 41.8743,
+    "width_mil": [
+      8
+    ]
+  },
+  "I2S_LRCK_MCU": {
+    "layers": [
+      1
+    ],
+    "length_mm": 5.1242,
+    "width_mil": [
+      8
+    ]
+  },
+  "I2S_MCLK": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 13.3011,
+    "width_mil": [
+      8
+    ]
+  },
+  "I2S_MCLK_MCU": {
+    "layers": [
+      1
+    ],
+    "length_mm": 4.799,
+    "width_mil": [
+      8
+    ]
+  },
+  "USB_DN_CONN": {
+    "layers": [
+      1
+    ],
+    "length_mm": 9.1385,
+    "width_mil": [
+      11.6,
+      16
+    ]
+  },
+  "USB_DN_MCU": {
+    "layers": [
+      1
+    ],
+    "length_mm": 2.9131,
+    "width_mil": [
+      16
+    ]
+  },
+  "USB_DP_CONN": {
+    "layers": [
+      1
+    ],
+    "length_mm": 9.1611,
+    "width_mil": [
+      11.6,
+      16
+    ]
+  },
+  "USB_DP_MCU": {
+    "layers": [
+      1
+    ],
+    "length_mm": 2.9173,
+    "width_mil": [
+      16
+    ]
+  },
+  "VO_L_N": {
+    "layers": [
+      1
+    ],
+    "length_mm": 4.9557,
+    "width_mil": [
+      10,
+      20
+    ]
+  },
+  "VO_L_P": {
+    "layers": [
+      1
+    ],
+    "length_mm": 4.9811,
+    "width_mil": [
+      10,
+      20
+    ]
+  },
+  "VO_R_N": {
+    "layers": [
+      1
+    ],
+    "length_mm": 4.9557,
+    "width_mil": [
+      10,
+      20
+    ]
+  },
+  "VO_R_P": {
+    "layers": [
+      1
+    ],
+    "length_mm": 4.9811,
+    "width_mil": [
+      10,
+      20
+    ]
+  }
+}

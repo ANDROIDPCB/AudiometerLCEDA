@@ -16,6 +16,10 @@ AudiometerLCEDA 是一个面向便携式纯音测听设备的 Codex Agent Skill 
 
 板框为 70.358 × 52.578 mm，天线伸出板边。两路 6.35 mm 插座各自的 Tip 和 Sleeve 都由功放驱动，Ring 悬空。禁止共地转接。未核实耳机和机壳隔离前只使用独立假负载。
 
+[设计验收报告](reports/acceptance.md) · [器件、库存及分档价格](hardware/component-evidence.csv) · [GPIO 引脚表](hardware/pin-map.json) · [音频接口](hardware/audio-interface.json)
+
+原理图保留一组 Q3、L2 属性匹配警告。D1、L2、R6 在本次查询时无库存，J5 需核实供货。尚未进行实物测试。
+
 ## 首版原型
 
 原型计划支持单节电池供电、USB‑C 充电、左右耳纯音输出和实体应答键。手机连上设备的 Wi‑Fi 热点后，通过浏览器查看左右耳结果并下载 CSV。实物阶段拟使用台架测量和模拟应答验证输出及数据链路。
@@ -34,4 +38,4 @@ AudiometerLCEDA 是一个面向便携式纯音测听设备的 Codex Agent Skill 
 python -m unittest discover -s tests -v
 ```
 
-测试涵盖负载电流及功率估算、保留锁定器件时的通过结果，以及替换锁定器件时的拒绝结果。有关测试输入和完整设备案例的进度，见[目标验收表](docs/acceptance.md)。
+八项测试覆盖负载估算、锁定器件约束、工程摘要、引脚与 BTL 端点、制造资料和 Gerber 检查结果。有关测试输入和完整设备案例的进度，见[目标验收表](docs/acceptance.md)。
