@@ -1,0 +1,132 @@
+{
+  "Gerber_TopLayer.GTL": {
+    "objects": 3466,
+    "bounds_mm": [
+      [
+        0.31107000000000007,
+        0.3556
+      ],
+      [
+        70.00240000000001,
+        52.2224
+      ]
+    ]
+  },
+  "Gerber_BottomLayer.GBL": {
+    "objects": 754,
+    "bounds_mm": [
+      [
+        0.3556,
+        0.3556
+      ],
+      [
+        70.00240000000001,
+        52.2224
+      ]
+    ]
+  },
+  "Gerber_TopSilkscreenLayer.GTO": {
+    "objects": 3729,
+    "bounds_mm": [
+      [
+        0.29639,
+        1.4300199999999998
+      ],
+      [
+        69.87647,
+        52.122749999999996
+      ]
+    ]
+  },
+  "Gerber_BottomSilkscreenLayer.GBO": {
+    "objects": 0,
+    "bounds_mm": null
+  },
+  "Gerber_TopSolderMaskLayer.GTS": {
+    "objects": 387,
+    "bounds_mm": [
+      [
+        0.26027,
+        1.6383
+      ],
+      [
+        69.19991,
+        51.889165
+      ]
+    ]
+  },
+  "Gerber_BottomSolderMaskLayer.GBS": {
+    "objects": 29,
+    "bounds_mm": [
+      [
+        1.2827000000000002,
+        1.6383
+      ],
+      [
+        69.19991,
+        50.9397
+      ]
+    ]
+  },
+  "Gerber_TopPasteMaskLayer.GTP": {
+    "objects": 357,
+    "bounds_mm": [
+      [
+        0.31107000000000007,
+        5.5898
+      ],
+      [
+        64.20599,
+        51.839150000000004
+      ]
+    ]
+  },
+  "Gerber_BoardOutlineLayer.GKO": {
+    "objects": 4,
+    "bounds_mm": [
+      [
+        -0.0635,
+        -0.0635
+      ],
+      [
+        70.42150000000001,
+        52.6415
+      ]
+    ]
+  },
+  "Gerber_InnerLayer1.G1": {
+    "objects": 571,
+    "bounds_mm": [
+      [
+        0.3556,
+        0.3556
+      ],
+      [
+        70.00240000000001,
+        52.2224
+      ]
+    ]
+  },
+  "Gerber_InnerLayer2.G2": {
+    "objects": 738,
+    "bounds_mm": [
+      [
+        0.3556,
+        0.3556
+      ],
+      [
+        70.00240000000001,
+        52.2224
+      ]
+    ]
+  },
+  "Drill_PTH_Through.DRL": {
+    "drills_and_slots": 220
+  },
+  "Drill_NPTH_Through.DRL": {
+    "drills_and_slots": 6
+  },
+  "Drill_PTH_Through_Via.DRL": {
+    "drills_and_slots": 195
+  }
+}

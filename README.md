@@ -8,6 +8,14 @@ AudiometerLCEDA 是一个面向便携式纯音测听设备的 Codex Agent Skill 
 
 仓库收录 [v0.2 硬件设计 Skill](.agents/skills/portable-audiometer-hardware/SKILL.md)、[当前设计规格](hardware/design-spec.json)、硬件参考文档和辅助脚本。台架原型采用 ESP32‑S3 与 ES8388，左右各有独立的 TPA6203A1 桥接输出。独立 CLI 探针已验证四层铜皮重建、原生 DRC 和 Gerber 导出。项目进度见[开发日志](docs/development-log.md)和[目标验收表](docs/acceptance.md)。
 
+## 硬件审阅
+
+![顶面 Gerber 预览](reports/hardware/previews/top.png)
+
+[五页原理图](hardware/exports/AudiometerLCEDA-Schematic.pdf) · [装配图](hardware/manufacturing/bench-draft/Assembly.pdf) · [底面](reports/hardware/previews/bottom.png) · [四层铜图](reports/hardware/previews/) · [制造草稿](hardware/manufacturing/bench-draft/)
+
+板框为 70.358 × 52.578 mm，天线伸出板边。两路 6.35 mm 插座各自的 Tip 和 Sleeve 都由功放驱动，Ring 悬空。禁止共地转接。未核实耳机和机壳隔离前只使用独立假负载。
+
 ## 首版原型
 
 原型计划支持单节电池供电、USB‑C 充电、左右耳纯音输出和实体应答键。手机连上设备的 Wi‑Fi 热点后，通过浏览器查看左右耳结果并下载 CSV。实物阶段拟使用台架测量和模拟应答验证输出及数据链路。

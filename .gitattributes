@@ -1,0 +1,10 @@
+# Preserve native file bytes in Windows checkouts and bypass text filters for manufacturing outputs.
+*.pdf binary
+*.png binary
+*.zip binary
+*.epcb2 -text
+*.esch2 -text
+*.eprj3 -text
+*.enet -text
+hardware/manufacturing/**/*.csv binary
+hardware/exports/*.csv binary

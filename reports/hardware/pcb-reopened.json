@@ -225,7 +225,7 @@
     "totalCount": 0,
     "failedItems": 0,
     "violations": [],
-    "checkedAt": 1797413747158,
+    "checkedAt": 1797414553660,
     "groups": [
       {
         "name": "Clearance Error",
@@ -266,5 +266,53 @@
     "hasMore": false,
     "total": 0
   },
-  "pcbSha256": "76B12E6E1BF8D58002975C404B5810666FA779190F6D09A6785C94E2A68FC266"
+  "pcbSha256": "6CDE268DCD300218F8E088A8CBC2BBECF49C34DA99D8AF249BA32065BA4AFDCD",
+  "physicalStackup": {
+    "thicknessMil": 63.235,
+    "layers": [
+      [
+        1,
+        "Top Layer",
+        1.3779999999999997,
+        1
+      ],
+      [
+        361,
+        "JLC7628 top prepreg",
+        8.283,
+        4.4
+      ],
+      [
+        15,
+        "Inner1",
+        0.598,
+        1
+      ],
+      [
+        362,
+        "JLC FR4 core",
+        41.929,
+        4.6
+      ],
+      [
+        16,
+        "Inner2",
+        0.598,
+        1
+      ],
+      [
+        363,
+        "JLC7628 bottom prepreg",
+        8.283,
+        4.4
+      ],
+      [
+        2,
+        "Bottom Layer",
+        1.3779999999999997,
+        1
+      ]
+    ],
+    "parts": 111
+  }
 }
