@@ -1,0 +1,270 @@
+{
+  "version": "4.1.128",
+  "pages": 5,
+  "partCount": 111,
+  "padCount": 378,
+  "conflicts": [],
+  "schematicCheck": [
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "45ee44040f0ad7c7",
+          "sheet": "fae3c8e5b1d74f24",
+          "name": "Q3($1I12)"
+        },
+        {
+          "primitiveId": "77377e1a4f68676e",
+          "sheet": "fae3c8e5b1d74f24",
+          "name": "L2($1I24)"
+        }
+      ]
+    }
+  ],
+  "btl": [
+    [
+      "J3",
+      "3",
+      "HP_L_N"
+    ],
+    [
+      "J3",
+      "4",
+      "HP_L_P"
+    ],
+    [
+      "J4",
+      "3",
+      "HP_R_N"
+    ],
+    [
+      "J4",
+      "4",
+      "HP_R_P"
+    ],
+    [
+      "R38",
+      "2",
+      "HP_L_N"
+    ],
+    [
+      "R39",
+      "2",
+      "HP_L_P"
+    ],
+    [
+      "R48",
+      "2",
+      "HP_R_N"
+    ],
+    [
+      "R49",
+      "2",
+      "HP_R_P"
+    ]
+  ],
+  "lineCounts": {
+    "1": 575,
+    "2": 61,
+    "15": 0,
+    "16": 0
+  },
+  "viaCount": 195,
+  "copper": [
+    {
+      "layer": 1,
+      "net": "GND",
+      "regions": 245
+    },
+    {
+      "layer": 15,
+      "net": "GND",
+      "regions": 29
+    },
+    {
+      "layer": 2,
+      "net": "GND",
+      "regions": 30
+    },
+    {
+      "layer": 16,
+      "net": "AUD_5V",
+      "regions": 1
+    },
+    {
+      "layer": 16,
+      "net": "3V3_A",
+      "regions": 1
+    },
+    {
+      "layer": 16,
+      "net": "3V3_D",
+      "regions": 1
+    },
+    {
+      "layer": 16,
+      "net": "SYS_SW",
+      "regions": 1
+    },
+    {
+      "layer": 16,
+      "net": "GND",
+      "regions": 24
+    }
+  ],
+  "restrictions": [
+    {
+      "geometry": [
+        650,
+        2053,
+        "L",
+        650,
+        2383,
+        1430,
+        2383,
+        1430,
+        2053,
+        650,
+        2053
+      ],
+      "rules": [
+        6,
+        5,
+        7,
+        8
+      ]
+    },
+    {
+      "geometry": [
+        6,
+        576,
+        "L",
+        6,
+        756,
+        186,
+        756,
+        186,
+        576,
+        6,
+        576
+      ],
+      "rules": [
+        6,
+        5,
+        7,
+        8
+      ]
+    },
+    {
+      "geometry": [
+        945,
+        28,
+        "L",
+        945,
+        208,
+        1125,
+        208,
+        1125,
+        28,
+        945,
+        28
+      ],
+      "rules": [
+        6,
+        5,
+        7,
+        8
+      ]
+    },
+    {
+      "geometry": [
+        2565,
+        20,
+        "L",
+        2565,
+        200,
+        2745,
+        200,
+        2745,
+        20,
+        2565,
+        20
+      ],
+      "rules": [
+        6,
+        5,
+        7,
+        8
+      ]
+    },
+    {
+      "geometry": [
+        2565,
+        1870,
+        "L",
+        2565,
+        2050,
+        2745,
+        2050,
+        2745,
+        1870,
+        2565,
+        1870
+      ],
+      "rules": [
+        6,
+        5,
+        7,
+        8
+      ]
+    }
+  ],
+  "drc": {
+    "state": "passed",
+    "totalCount": 0,
+    "failedItems": 0,
+    "violations": [],
+    "checkedAt": 1797413747158,
+    "groups": [
+      {
+        "name": "Clearance Error",
+        "count": 0
+      },
+      {
+        "name": "Clearance Error in the same footprint",
+        "count": 0
+      },
+      {
+        "name": "Physical Error",
+        "count": 0
+      },
+      {
+        "name": "Differential Pair Error",
+        "count": 0
+      },
+      {
+        "name": "Connection Error",
+        "count": 0
+      },
+      {
+        "name": "Netlist Error",
+        "count": 0
+      },
+      {
+        "name": "Panel Interference",
+        "count": 0
+      },
+      {
+        "name": "Creepage Error",
+        "count": 0
+      }
+    ]
+  },
+  "ratlines": {
+    "items": [],
+    "hasMore": false,
+    "total": 0
+  },
+  "pcbSha256": "76B12E6E1BF8D58002975C404B5810666FA779190F6D09A6785C94E2A68FC266"
+}

@@ -77,11 +77,12 @@ function lead(ref,num,x,y,t=8) {
   pcb.line(p.net,1,p.x,p.y,x,y,t);
   p.x=x;p.y=y;
 }
-for(const [pin,x,y] of [[26,1325,921.2],[4,1325.1,939],[18,1325.1,939],[13,1325,974.4]]) {
+for(const [pin,x,y] of [[26,1325,921.2],[4,1325,921.2],[18,1325,974.4],[13,1325,974.4]]) {
   const p=lookup('U5',pin);
-  pcb.line('GND',1,p.x,p.y,x,y,8);
+  pcb.line('GND',1,pin===4||pin===18?1325:p.x,p.y,x,y,8);
 }
-pcb.line('GND',1,1325,921.2,1325,974.4,10);
+pcb.line('GND',1,1325,921.2,1325,939,10);
+pcb.line('GND',1,1325,939,1325,974.4,10);
 pcb.line('GND',1,1249,921.2,1209,921.2,8);pcb.line('GND',1,1209,921.2,1209,952,8);pcb.via('GND',1209,952);
 for(const pin of [1,5,6,7])lead('U5',pin,lookup('U5',pin).x,818);
 for(const pin of [11,12])lead('U5',pin,1442,lookup('U5',pin).y);
