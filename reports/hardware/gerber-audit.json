@@ -6,14 +6,15 @@
     "G2": 0,
     "GBL": 0
   },
-  "via_count": 195,
-  "pads_sampled": 378,
+  "via_count": 235,
+  "pads_sampled": 408,
   "pads_without_metal": [],
-  "named_nets": 74,
+  "named_nets": 86,
   "multiple_nets_on_one_region": [],
   "split_nets": {},
   "npth_coincident_flashes": 16,
   "unassigned_regions_pixel_area": [],
   "top_silk_on_mask_opening_pixels": 0,
+  "bottom_silk_on_mask_opening_pixels": 0,
   "btl_distinct_from_ground_and_each_other": true
 }

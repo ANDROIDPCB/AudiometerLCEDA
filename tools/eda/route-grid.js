@@ -67,8 +67,8 @@ class Board {
     this.pads.forEach((p,i)=>{
       if(p.net===net) return;
       const margin = /^U[1235]$/.test(p.ref) ? 6.5 : 8.1;
-      rect(blocked,0,...this.boxes[i],t/2+margin);
-      if(p.layer===12) rect(blocked,1,...this.boxes[i],t/2+margin);
+      if(p.layer!==2) rect(blocked,0,...this.boxes[i],t/2+margin);
+      if(p.layer===12||p.layer===2) rect(blocked,1,...this.boxes[i],t/2+margin);
     });
     for (const lines of [this.primary,this.lines]) for(const [n,l,x,y,a,b,d] of lines)
       if(n!==net) stroke(blocked,l-1,x,y,a,b,d/2+t/2+8.1);
@@ -76,16 +76,16 @@ class Board {
   }
   find(start,end,options={}) {
     const {plane,top=false,viaCost=950,limit=260000}=options;
-    const src=node(start.x,start.y), dst=end?node(end.x,end.y):-1;
+    const src=node(start.x,start.y,start.layer===2?2:1), dst=end?node(end.x,end.y,end.layer===2?2:1):-1;
     if(blocked[src]||blocked[dst])return;
-    const tx=dst%w,ty=Math.floor(dst/w);
+    const tx=dst%w,ty=Math.floor(dst%z/w);
     dist.fill(2147483647); dist[src]=0;parent[src]=-1;
     const heap=[],cost=[];
     function push(id,g) {
       let f=g;
       if(dst>=0) {
         const dx=Math.abs(id%w-tx),dy=Math.abs(Math.floor(id%z/w)-ty);
-        f+=10*Math.max(dx,dy)+4*Math.min(dx,dy)+(id>=z?viaCost:0);
+        f+=10*Math.max(dx,dy)+4*Math.min(dx,dy)+((id>=z)!==(dst>=z)?viaCost:0);
       }
       let i=heap.length;
       while(i>0) {
@@ -115,7 +115,7 @@ class Board {
     while(heap.length && ++visits<limit) {
       let id=pop(),g=dist[id];
       if(g<0)continue;
-      if(id===dst || (plane && !viablock[id] && plane(id%w*step,Math.floor(id/w)*step))) {
+      if(id===dst || (plane && !viablock[id%z] && plane(id%w*step,Math.floor(id%z/w)*step))) {
         const out=[id];let dir=0;
         while(parent[id]!==-1) {
           const q=parent[id];

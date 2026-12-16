@@ -20,10 +20,14 @@
     {
       "name": "05_应答与状态",
       "parts": 10
+    },
+    {
+      "name": "06_监测与指示",
+      "parts": 13
     }
   ],
-  "componentCount": 111,
-  "terminalCount": 370,
+  "componentCount": 124,
+  "terminalCount": 400,
   "nativeErc": [
     {
       "type": "warn",
@@ -38,38 +42,55 @@
           "primitiveId": "77377e1a4f68676e",
           "sheet": "fae3c8e5b1d74f24",
           "name": "L2($1I24)"
+        },
+        {
+          "primitiveId": "684db6a9877d32ea",
+          "sheet": "ec57a354dfee8e2c",
+          "name": "Q5($6I2)"
         }
       ]
     }
   ],
   "btl": [
-    {
-      "net": "HP_L_N",
-      "pins": [
-        "J3.3",
-        "R38.2"
-      ]
-    },
-    {
-      "net": "HP_L_P",
-      "pins": [
-        "J3.4",
-        "R39.2"
-      ]
-    },
-    {
-      "net": "HP_R_N",
-      "pins": [
-        "J4.3",
-        "R48.2"
-      ]
-    },
-    {
-      "net": "HP_R_P",
-      "pins": [
-        "J4.4",
-        "R49.2"
-      ]
-    }
+    [
+      "R38",
+      "2",
+      "HP_L_N"
+    ],
+    [
+      "R39",
+      "2",
+      "HP_L_P"
+    ],
+    [
+      "R48",
+      "2",
+      "HP_R_N"
+    ],
+    [
+      "R49",
+      "2",
+      "HP_R_P"
+    ],
+    [
+      "J3",
+      "4",
+      "HP_L_P"
+    ],
+    [
+      "J3",
+      "3",
+      "HP_L_N"
+    ],
+    [
+      "J4",
+      "4",
+      "HP_R_P"
+    ],
+    [
+      "J4",
+      "3",
+      "HP_R_N"
+    ]
   ]
 }

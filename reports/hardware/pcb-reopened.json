@@ -1,8 +1,8 @@
 {
   "version": "4.1.128",
-  "pages": 5,
-  "partCount": 111,
-  "padCount": 378,
+  "pages": 6,
+  "partCount": 124,
+  "padCount": 408,
   "conflicts": [],
   "schematicCheck": [
     {
@@ -18,31 +18,16 @@
           "primitiveId": "77377e1a4f68676e",
           "sheet": "fae3c8e5b1d74f24",
           "name": "L2($1I24)"
+        },
+        {
+          "primitiveId": "684db6a9877d32ea",
+          "sheet": "ec57a354dfee8e2c",
+          "name": "Q5($6I2)"
         }
       ]
     }
   ],
   "btl": [
-    [
-      "J3",
-      "3",
-      "HP_L_N"
-    ],
-    [
-      "J3",
-      "4",
-      "HP_L_P"
-    ],
-    [
-      "J4",
-      "3",
-      "HP_R_N"
-    ],
-    [
-      "J4",
-      "4",
-      "HP_R_P"
-    ],
     [
       "R38",
       "2",
@@ -62,20 +47,40 @@
       "R49",
       "2",
       "HP_R_P"
+    ],
+    [
+      "J3",
+      "4",
+      "HP_L_P"
+    ],
+    [
+      "J3",
+      "3",
+      "HP_L_N"
+    ],
+    [
+      "J4",
+      "4",
+      "HP_R_P"
+    ],
+    [
+      "J4",
+      "3",
+      "HP_R_N"
     ]
   ],
   "lineCounts": {
-    "1": 575,
-    "2": 61,
+    "1": 639,
+    "2": 167,
     "15": 0,
     "16": 0
   },
-  "viaCount": 195,
+  "viaCount": 235,
   "copper": [
     {
       "layer": 1,
       "net": "GND",
-      "regions": 245
+      "regions": 251
     },
     {
       "layer": 15,
@@ -85,7 +90,7 @@
     {
       "layer": 2,
       "net": "GND",
-      "regions": 30
+      "regions": 43
     },
     {
       "layer": 16,
@@ -225,7 +230,7 @@
     "totalCount": 0,
     "failedItems": 0,
     "violations": [],
-    "checkedAt": 1797415694483,
+    "checkedAt": 1797426459986,
     "groups": [
       {
         "name": "Clearance Error",
@@ -266,7 +271,7 @@
     "hasMore": false,
     "total": 0
   },
-  "pcbSha256": "4D1050AB887A6CA96935998276117E75598860189EA1D5F2DA658D4EB0175426",
+  "pcbSha256": "5A75FF3BE67A4F46FED2E78E71D1F4C74B8031BEF9157F92DF104E387DD54A0A",
   "physicalStackup": {
     "thicknessMil": 63.235,
     "layers": [
@@ -313,6 +318,6 @@
         1
       ]
     ],
-    "parts": 111
+    "parts": 124
   }
 }

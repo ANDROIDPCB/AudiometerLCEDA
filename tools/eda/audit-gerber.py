@@ -68,7 +68,7 @@ no_metal=[]
 for p in pads:
     ref=p['ref']+'.'+p['num']
     n=p['net'] or 'NC_'+ref
-    a=root(int(copper['GTL'][int(p['y']),int(p['x'])]))
+    a=root(int(copper['GBL' if p['layer']==2 else 'GTL'][int(p['y']),int(p['x'])]))
     if not a:
         no_metal.append(ref)
     else:
@@ -98,11 +98,13 @@ for line in npth.splitlines():
 floating=[cnt for k,cnt in counts.items() if k not in parts and k not in mounts]
 silk=raster('GTO')
 openings=raster('GTS')
+bottom_ink=raster('GBO') & raster('GBS')
 out=dict(method='1 pixel per mil, four-neighbor connectivity, through-pad and via centers linked, before drill subtraction',
          layer_copper_pixels_in_antenna=ant,via_count=len(via_xy),pads_sampled=len(pads),pads_without_metal=no_metal,
          named_nets=len([n for n in nets if not n.startswith('NC_')]),multiple_nets_on_one_region=list(groups.values()),
          split_nets=opens,npth_coincident_flashes=len(mounts),unassigned_regions_pixel_area=sorted(floating,reverse=True)[:25],
          top_silk_on_mask_opening_pixels=int((silk & openings).sum()),
+         bottom_silk_on_mask_opening_pixels=int(bottom_ink.sum()),
          btl_distinct_from_ground_and_each_other=len({next(iter(nets[n]),0) for n in ['GND','HP_L_P','HP_L_N','HP_R_P','HP_R_N']})==5)
 report.write_text(json.dumps(out,indent=2)+'\n',encoding='utf8')
 print(json.dumps(out))

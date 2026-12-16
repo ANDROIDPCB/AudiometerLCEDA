@@ -1,0 +1,19 @@
+{
+  "method": "1 pixel per mil, four-neighbor connectivity, through-pad and via centers linked, before drill subtraction",
+  "layer_copper_pixels_in_antenna": {
+    "GTL": 0,
+    "G1": 0,
+    "G2": 0,
+    "GBL": 0
+  },
+  "via_count": 235,
+  "pads_sampled": 408,
+  "pads_without_metal": [],
+  "named_nets": 86,
+  "multiple_nets_on_one_region": [],
+  "split_nets": {},
+  "npth_coincident_flashes": 16,
+  "unassigned_regions_pixel_area": [],
+  "top_silk_on_mask_opening_pixels": 807,
+  "btl_distinct_from_ground_and_each_other": true
+}

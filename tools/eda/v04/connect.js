@@ -1,0 +1,17 @@
+const plan=__CLI__.args?.plan;
+if(!plan||plan.skipped.length)throw Error('Incomplete plan');
+const lines=eda.pcb_PrimitiveLine, vias=eda.pcb_PrimitiveVia;
+const count=async()=> (await lines.getAllPrimitiveId(undefined,1)).length+(await lines.getAllPrimitiveId(undefined,2)).length;
+const existing=await count();
+if(existing!==plan.existing||(await vias.getAllPrimitiveId()).length!==plan.viaCount)throw Error('Unexpected layout');
+const grounds=await lines.getAllPrimitiveId('GND',1);
+if(!plan.branch.every(id=>grounds.includes(id)))throw Error('Ground return differs');
+const create=async args=>{if(!await lines.create(...args))throw Error('Line '+args);};
+const replacement=plan.lines.filter(a=>a[0]==='GND'&&a[1]===1&&a[2]>=380&&a[2]<412&&a[3]===782);
+if(replacement.length!==2)throw Error('Missing U1.8 return');
+for(const args of replacement)await create(args);
+if(!await lines.delete(plan.branch))throw Error('Cannot free U1.7 escape');
+for(const args of plan.lines)if(!replacement.includes(args))await create(args);
+for(const [net,x,y] of plan.vias)if(!await vias.create(net,x,y,12,26))throw Error('Via '+net);
+if(!await eda.pcb_Document.save())throw Error('Save failed');
+return {existing,after:await count(),vias:(await vias.getAllPrimitiveId()).length};
