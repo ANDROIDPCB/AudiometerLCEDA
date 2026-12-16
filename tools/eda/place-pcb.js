@@ -47,7 +47,10 @@ const prefix = JSON.stringify(complexPolygon.getSource());
 const antenna = regions.find(region => region.getState_Layer() === 12
   && JSON.stringify(region.getState_ComplexPolygon().getSource()) === prefix
   && [5, 6, 7, 8].every(rule => region.getState_RuleType().includes(rule)));
-if (!antenna) {
+const previous = regions.find(r => r.getState_Layer() === 12 && r.getState_PrimitiveId() === 'e2ca2c6e90d038b6');
+if (!antenna && previous) {
+  ensure(await eda.pcb_PrimitiveRegion.modify(previous.getState_PrimitiveId(), { complexPolygon }), 'Cannot relocate bench antenna keepout');
+} else if (!antenna) {
   ensure(await eda.pcb_PrimitiveRegion.create(12, complexPolygon, [5, 6, 7, 8], 'ESP32_S3_ANTENNA_NO_COPPER', 6, true), 'Cannot set all-layer antenna copper keepout');
 }
 

@@ -1,0 +1,31 @@
+{
+  "stage": "critical traces, not released",
+  "pcbSha256": "b741fdf2f2745e03c29039a904215c3dd972e82e01c06d8cf31849ad94256a69",
+  "boardMil": [
+    2770,
+    2070
+  ],
+  "tracks": 60,
+  "netTotalCopperLengthMm": {
+    "BOOST_SW": 4.557,
+    "DIG_L1": 4.4277,
+    "DIG_L2": 4.4277,
+    "HP_L_N": 15.1946,
+    "HP_L_P": 15.1947,
+    "HP_R_N": 15.1946,
+    "HP_R_P": 15.1947,
+    "USB_DN_CONN": 9.1385,
+    "USB_DN_MCU": 2.9131,
+    "USB_DP_CONN": 9.1611,
+    "USB_DP_MCU": 2.9173,
+    "VO_L_N": 4.9557,
+    "VO_L_P": 4.9811,
+    "VO_R_N": 4.9557,
+    "VO_R_P": 4.9811
+  },
+  "drc": {
+    "No Connection": 295
+  },
+  "impedanceVerification": "NOT_RUN",
+  "manufacturingRelease": false
+}
