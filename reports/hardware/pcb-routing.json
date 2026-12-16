@@ -1,0 +1,91 @@
+{
+  "stage": "routing and refill",
+  "boardSha256": "F18A7110E912DD38CAD28289CED626CDEB70E0617DE534E35E9AC9BC74C7DFF0",
+  "lineCount": 636,
+  "viaCount": 195,
+  "beforeRefill": 218,
+  "filledRegions": [
+    {
+      "layer": 1,
+      "net": "GND",
+      "regions": 245
+    },
+    {
+      "layer": 15,
+      "net": "GND",
+      "regions": 29
+    },
+    {
+      "layer": 16,
+      "net": "SYS_SW",
+      "regions": 1
+    },
+    {
+      "layer": 16,
+      "net": "3V3_D",
+      "regions": 1
+    },
+    {
+      "layer": 16,
+      "net": "3V3_A",
+      "regions": 1
+    },
+    {
+      "layer": 16,
+      "net": "AUD_5V",
+      "regions": 1
+    },
+    {
+      "layer": 16,
+      "net": "GND",
+      "regions": 24
+    },
+    {
+      "layer": 2,
+      "net": "GND",
+      "regions": 30
+    }
+  ],
+  "nativeDRC": {
+    "state": "passed",
+    "totalCount": 0,
+    "failedItems": 0,
+    "violations": [],
+    "checkedAt": 1797413184198,
+    "groups": [
+      {
+        "name": "Clearance Error",
+        "count": 0
+      },
+      {
+        "name": "Clearance Error in the same footprint",
+        "count": 0
+      },
+      {
+        "name": "Physical Error",
+        "count": 0
+      },
+      {
+        "name": "Differential Pair Error",
+        "count": 0
+      },
+      {
+        "name": "Connection Error",
+        "count": 0
+      },
+      {
+        "name": "Netlist Error",
+        "count": 0
+      },
+      {
+        "name": "Panel Interference",
+        "count": 0
+      },
+      {
+        "name": "Creepage Error",
+        "count": 0
+      }
+    ]
+  },
+  "release": false
+}
