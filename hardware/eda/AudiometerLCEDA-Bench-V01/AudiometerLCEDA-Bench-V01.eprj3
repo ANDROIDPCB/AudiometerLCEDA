@@ -39,8 +39,8 @@
         "name": "Schematic1_1",
         "board": "40c04c431a215db9",
         "source": "",
-        "version": "1797416477315",
-        "updateTime": 1797416477315
+        "version": "1797424002647",
+        "updateTime": 1797424002647
       }
     },
     "sheets": {
@@ -59,8 +59,8 @@
         "schematic_uuid": "d3b4bb1afc40b47c",
         "zIndex": 1,
         "source": "",
-        "version": "1797416477315",
-        "updateTime": 1797416477315
+        "version": "1797423855392",
+        "updateTime": 1797423855392
       },
       "9825d97f0f6674c5": {
         "uuid": "9825d97f0f6674c5",
@@ -68,8 +68,8 @@
         "schematic_uuid": "d3b4bb1afc40b47c",
         "zIndex": 2,
         "source": "",
-        "version": "1797348488780",
-        "updateTime": 1797348488780
+        "version": "1797423857349",
+        "updateTime": 1797423857349
       },
       "9345bdd12ceb7540": {
         "uuid": "9345bdd12ceb7540",
@@ -86,8 +86,8 @@
         "schematic_uuid": "d3b4bb1afc40b47c",
         "zIndex": 6,
         "source": "",
-        "version": "1797348468676",
-        "updateTime": 1797348468676
+        "version": "1797423859533",
+        "updateTime": 1797423859533
       },
       "7cd0185b6d6755c1": {
         "uuid": "7cd0185b6d6755c1",
@@ -95,8 +95,17 @@
         "schematic_uuid": "d3b4bb1afc40b47c",
         "zIndex": 8,
         "source": "",
-        "version": "1797348656305",
-        "updateTime": 1797348656305
+        "version": "1797423863237",
+        "updateTime": 1797423863237
+      },
+      "ec57a354dfee8e2c": {
+        "uuid": "ec57a354dfee8e2c",
+        "title": "06_监测与指示",
+        "schematic_uuid": "d3b4bb1afc40b47c",
+        "zIndex": 9,
+        "source": "",
+        "version": "1797424002647",
+        "updateTime": 1797424002647
       }
     },
     "pcbs": {
