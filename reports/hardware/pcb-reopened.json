@@ -225,7 +225,7 @@
     "totalCount": 0,
     "failedItems": 0,
     "violations": [],
-    "checkedAt": 1797414553660,
+    "checkedAt": 1797415694483,
     "groups": [
       {
         "name": "Clearance Error",
@@ -266,7 +266,7 @@
     "hasMore": false,
     "total": 0
   },
-  "pcbSha256": "6CDE268DCD300218F8E088A8CBC2BBECF49C34DA99D8AF249BA32065BA4AFDCD",
+  "pcbSha256": "4D1050AB887A6CA96935998276117E75598860189EA1D5F2DA658D4EB0175426",
   "physicalStackup": {
     "thicknessMil": 63.235,
     "layers": [
