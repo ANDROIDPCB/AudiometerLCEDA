@@ -11,7 +11,7 @@ const objects = new Map();
 let target = false;
 for (const row of fs.readFileSync(pcb,'utf8').split(/\r?\n/)) {
   if(!row.startsWith('{')) continue;
-  const pos=row.indexOf('||'), h=JSON.parse(row.slice(0,pos)), raw=row.slice(pos+2,-1);
+  const pos=row.indexOf('||'), h=JSON.parse(row.slice(0,pos)), raw=row.slice(pos+2).replace(/\|+$/,"");
   if (h.type==='DOCHEAD') target=JSON.parse(raw).docType==='PCB';
   if (!target || !['LINE','VIA','RULE','POLY','POUR'].includes(h.type)) continue;
   const key=h.type+'/'+h.id;
