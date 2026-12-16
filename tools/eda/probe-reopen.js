@@ -1,10 +1,10 @@
 const expectedId = __CLI__.args?.projectId;
 if (!expectedId) throw new Error('probe project ID is required');
-let project = await eda.dmt_Project.getCurrentProjectInfo();
-if (!project) {
-  if (!(await eda.dmt_Project.openProject(expectedId))) throw new Error('reopen registered folder project');
-  if (!(await eda.dmt_Project.waitForReady(expectedId))) throw new Error('reopened project tree not ready');
+let project;
+for (let attempt = 0; attempt < 30; attempt++) {
   project = await eda.dmt_Project.getCurrentProjectInfo();
+  if (project?.uuid === expectedId && project.data?.some(item => item.pcb && item.schematic?.page?.length)) break;
+  await new Promise(resolve => setTimeout(resolve, 500));
 }
 if (project?.uuid !== expectedId) throw new Error('unexpected project after reopening');
 const board = project.data.find(item => item.schematic?.page?.length && item.pcb);

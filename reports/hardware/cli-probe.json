@@ -15,8 +15,8 @@
   "native_gerber_export": "PASSED",
   "gerber_contents_checked": ["top copper", "bottom copper", "inner copper 1", "inner copper 2", "plated drills", "via drills"],
   "native_project_reopen_and_readback": {
-    "status": "BLOCKED",
-    "observed": "New visible and headless sessions accepted the project path; the project tree did not expose the project or documents in the CLI read-back."
+    "status": "PASSED",
+    "observed": "A new headless session reopened the folder project. After the document tree loaded the CLI read two footprints, two tracks, two vias, four rebuilt copper regions and zero PCB DRC findings."
   },
   "prototype_pcb_erc_drc_and_manufacturing": "NOT_RUN",
   "physical_measurements": "NOT_RUN"

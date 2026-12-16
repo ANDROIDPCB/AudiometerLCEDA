@@ -1,0 +1,62 @@
+{
+  "stage": "BEFORE_ROUTING",
+  "pcbSha256": "82695FCA9B159EE2EC4F16DDEE4AAB0A642EC0C5BF0E91A8B6AD229FD1DA767B",
+  "placed": 111,
+  "boardMil": [
+    2559,
+    1890
+  ],
+  "drcBeforeStackup": {
+    "Name": "No Connection",
+    "Count": 335
+  },
+  "reopenedStackup": {
+    "thicknessMil": 63.235,
+    "layers": [
+      [
+        1,
+        "Top Layer",
+        1.3779999999999997,
+        1
+      ],
+      [
+        361,
+        "JLC7628 top prepreg",
+        8.283,
+        4.4
+      ],
+      [
+        15,
+        "Inner1",
+        0.598,
+        1
+      ],
+      [
+        362,
+        "JLC FR4 core",
+        41.929,
+        4.6
+      ],
+      [
+        16,
+        "Inner2",
+        0.598,
+        1
+      ],
+      [
+        363,
+        "JLC7628 bottom prepreg",
+        8.283,
+        4.4
+      ],
+      [
+        2,
+        "Bottom Layer",
+        1.3779999999999997,
+        1
+      ]
+    ],
+    "parts": 111
+  },
+  "fabricationRelease": false
+}
