@@ -1,6 +1,6 @@
 {
   "project": "Portable Audiometer Hardware",
-  "revision": "V0.2-design-input",
+  "revision": "Hardware V0.4",
   "requirements": {
     "wireless": "Wi-Fi SoftAP",
     "mobile_controls_measurement": true,
@@ -9,17 +9,70 @@
     "audio_channels": 2,
     "jack_diameter_mm": 6.35,
     "editable_easyeda_project": true,
-    "audio_codec": "ES8388"
+    "audio_codec": "ES8388",
+    "mcu": "ESP32-S3-WROOM-1-N8R8",
+    "amplifier": "2 x TPA6203A1DGNR",
+    "usb_limit": "USB100",
+    "ntc": true,
+    "usb_force_mute": true,
+    "external_pga": false,
+    "audio_format": [
+      48000,
+      24,
+      32
+    ],
+    "jack": {
+      "mpn": "PJ-612G",
+      "3": "VO-",
+      "4": "VO+",
+      "5": "NC",
+      "6": "NC",
+      "7": "NC"
+    },
+    "pcm": "Phone fixed amplitude, Wi-Fi cache, ES8388 internal attenuation",
+    "valid_response_only": true,
+    "gpio": {
+      "0": "BOOT_N",
+      "4": "RESP_N",
+      "5": "I2S_BCLK_MCU",
+      "6": "I2S_LRCK_MCU",
+      "7": "I2S_DOUT_MCU",
+      "8": "PA_L_EN",
+      "9": "STATUS_LED",
+      "10": "BAT_ADC",
+      "11": "I2C_SDA",
+      "12": "I2C_SCL",
+      "13": "I2S_MCLK_MCU",
+      "14": "PA_R_EN",
+      "15": "USB_PRESENT_N",
+      "16": "RGB_R_N",
+      "17": "RGB_G_N",
+      "18": "RGB_B_N",
+      "19": "USB_DN_MCU",
+      "20": "USB_DP_MCU",
+      "21": "CHG_N",
+      "43": "UART0_TX",
+      "44": "UART0_RX",
+      "47": "PGOOD_N"
+    },
+    "battery_sample": [
+      "BAT",
+      "Q5",
+      "100k/100k",
+      "100nF",
+      "ADC1_CH9"
+    ],
+    "indicators": [
+      "D4 RESP_LED",
+      "D5 RGB active low",
+      "D6 SYS CHG_OD"
+    ]
   },
   "proposed": {
-    "mcu": "ESP32-S3-WROOM-1-N8R8",
     "dac": "ES8388",
-    "amp_candidate": "TPA6203A1DGNR",
-    "user_existing_amp_mpn": null,
-    "amp_selection_priority": "TPA6203A1DGNR first, only if isolated earphones/jacks and measured performance satisfy requirements",
     "battery_capacity_mAh": 1200,
     "charger": "BQ24074",
-    "digital_regulator": "TPS63070",
+    "digital_regulator": "TPS63001DRCR",
     "sample_rate_hz": 48000,
     "sample_bits": 24,
     "i2s_slot_bits": 32,
@@ -33,15 +86,15 @@
     ],
     "level_step_db": 5,
     "jack_count": 2,
-    "jack_type": "dual insulated 6.35 mm TS, independent floating BTL; common-ground alternative requires different amplifier",
+    "jack_type": "PJ-612G dual isolated BTL",
     "board_layers": 4,
     "board_size_target_mm": [
       60,
       45
     ],
     "board_size_planning_mm": [
-      75,
-      55
+      70.358,
+      52.578
     ],
     "bom_target_cny": 100,
     "bench_loads_ohm": [
@@ -51,10 +104,7 @@
     ],
     "bench_target_vrms": 0.5,
     "amp_count": 2,
-    "amp_alternatives": [
-      "OPA1622 (ground-referenced topology, subject to verification)"
-    ],
-    "amp_supply": "SYS filtered and switched; verify low battery headroom",
+    "amp_supply": "AUD_5V TPS61023DRLR",
     "amp_gain_candidate": 0.5,
     "net_gain_candidate": 0.5,
     "output_nets": [
@@ -88,7 +138,6 @@
     "headphone_sensitivity": null,
     "max_output_spl": null,
     "calibration": null,
-    "existing_amp_schematic": null,
     "actual_stackup": null,
     "selected_part_evidence": null,
     "headphone_channels_isolated": null,
@@ -97,11 +146,27 @@
     "approved_output_limit": null
   },
   "locked": [
-    "/requirements/jack_diameter_mm",
-    "/requirements/audio_channels",
+    "/requirements/wireless",
+    "/requirements/mobile_controls_measurement",
     "/requirements/battery_powered",
+    "/requirements/response_button",
+    "/requirements/audio_channels",
+    "/requirements/jack_diameter_mm",
     "/requirements/editable_easyeda_project",
-    "/requirements/audio_codec"
+    "/requirements/audio_codec",
+    "/requirements/mcu",
+    "/requirements/amplifier",
+    "/requirements/usb_limit",
+    "/requirements/ntc",
+    "/requirements/usb_force_mute",
+    "/requirements/external_pga",
+    "/requirements/audio_format",
+    "/requirements/jack",
+    "/requirements/pcm",
+    "/requirements/valid_response_only",
+    "/requirements/gpio",
+    "/requirements/battery_sample",
+    "/requirements/indicators"
   ],
   "safety": {
     "human_test_before_calibration": false,
@@ -109,5 +174,11 @@
     "usb_human_measurement": false,
     "default_mute": true,
     "btl_output_ground_connection_allowed": false
+  },
+  "procurement": {
+    "market": "item.szlcsc.com",
+    "min_units": 200,
+    "min_board_sets": 100,
+    "refresh_before_order": true
   }
 }

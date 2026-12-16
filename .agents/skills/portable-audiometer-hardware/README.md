@@ -1,15 +1,9 @@
 # 便携式听损检测设备硬件设计 Skill
 
-V0.2：用户指定 ES8388，更新时钟、I²C、供电、增益、PCB 与验收规范。
+[Hardware V0.4 入口](SKILL.md)与本机嘉立创官方 easyeda-cli Skill 配合使用。保留本目录结构和工程目录，先读[当前锁定项](references/hardware-v04.md)。本版在原工程上演示电池采样、充电状态和指示灯增量设计。
 
-本目录为项目第一阶段的工程执行规范及辅助脚本，不包含已生成的 EDA 工程、真实器件库查询或实测数据。
+> 用 portable-audiometer-hardware 和 easyeda-cli 在已有工程上进行只读复核。先读历史与实际源板，逐一比对 V0.4 引脚、器件、BTL 和 USB100 锁定项，检查国内现货覆盖及原生报告，说明制造阻塞。不要重建或保存工程。
 
-将整个 `portable-audiometer-hardware` 文件夹放入 Codex 项目根目录的 `.agents/skills/` 下（或直接在 Codex 中指定 SKILL.md 并保留目录结构）。另行安装嘉立创官方 easyeda-cli Skill 及支持 CLI 的 EDA 专业版，确保本地桥接可用。
-
-首条任务：
-
-> 使用 portable-audiometer-hardware Skill 与本机官方 easyeda-cli Skill，从零设计便携式听损检测设备。先完成 CLI 能力探测和关键器件及两只6.35 mm耳机接线核验，锁定 ES8388（C365736），优先评估 2×TPA6203A1DGNR 浮地 BTL，不能将输出负端接地；然后新建原理图、四层 PCB，真实布线、铺铜和回读检查，输出制造文件与报告。不要使用旧整板，不要未经确认下单。遇到关键未知项先标明，不伪造参数。按真实进展保留 Git 提交。
-
-`python scripts/audio_budget.py` 可运行负载数学估算。`python scripts/compare_locked.py before.json after.json locks.json` 比较规范化工程快照中的指定锁定路径；实际 EDA 快照提取须由 Codex 按本机 API 实现。
+验证命令及权限边界见 SKILL.md。离线检测仅检查已有导出，不能代替实际编辑器、库存刷新或台架测量。
 
 #嘉立创EDA AI生态热身赛

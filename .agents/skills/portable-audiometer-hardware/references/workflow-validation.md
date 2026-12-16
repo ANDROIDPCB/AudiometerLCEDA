@@ -1,6 +1,8 @@
 # 工作流、证据及验收
 
-## A. CLI 使用与新建工程
+## A. CLI 与工程选择
+
+已有工程先执行 C 节的基线读取与锁定。按 [V0.4 约束](hardware-v04.md) 执行增量修改。禁止以新建工程替代改版。
 
 使用本机已安装的官方 easyeda-cli Skill，先读其文档、探测脚本及 lceda-pro 帮助；通过本机 `doc` 命令族查询真实 API 签名和文件格式。官方 Source 类 API 优先；如需 UI 相关接口，按本机文档使用，等待同步及保存。不要自己发明 CLI 命令、假造工程 JSON 或只输出电路图片。保留临时探测工程，验证实际对象创建、网络连接、线/过孔/铜皮、重新铺铜、检查、导出、保存重开。工程主目录应含完整 .eprj3 入口及关联文件；是否为目录式按当前版本实际格式确认。
 
@@ -13,7 +15,11 @@
 ```
 hardware/design-spec.json
 hardware/component-evidence.csv
+hardware/hardware_pinmap.json
 hardware/pin-map.json
+hardware/gpio.csv
+hardware/ES8388_GAIN_CONTROL.md
+hardware/HARDWARE_FIRMWARE_INTERFACE.md
 hardware/audio-interface.json
 hardware/power-budget.md
 hardware/eda/  # 完整可编辑工程
@@ -26,7 +32,7 @@ pin-map 至少含功能、MCU GPIO、模组焊盘号、原理图 Ref/Pin、网�
 
 ## C. 增量改版
 
-首版完成后保存原工程及真实基线快照，用新需求演示例如新增电池电压检测电路（不是只打开预先画好的功能）。保留主控、原音频网络、板框、插座坐标及用户指定走线。若必要改变锁定项，停止并请求解除锁定。比较前先建立 stable key（Ref/Pin、网络端点、层及实体 ID 等）；规范化单位、坐标系、角度和网络排序。提取来源必须是实际工程读回，不得从期望 spec 伪造 before/after。
+在修改前读取原工程并保存真实基线快照。V0.4 已有电池采样，后续不得重复插入。保留主控、原音频网络、板框、插座坐标及用户指定走线。若必要改变锁定项，停止并请求解除锁定。比较前先建立 stable key（Ref/Pin、网络端点、层及实体 ID 等）；规范化单位、坐标系、角度和网络排序。提取来源必须是实际工程读回，不得从期望 spec 伪造 before/after。
 
 快照为 JSON 对象，可包含 `board`、`components`（按Ref）、`nets`（排序端点）、`tracks`、`vias`、`pours`（真实边界/网名/层/设置及填充证据）、`stackup`。锁定清单为 JSON 字符串数组，元素是 RFC 6901 JSON Pointer，例如 `/board/outline`、`/components/J2`、`/nets/HP_L_P`。使用 `python scripts/compare_locked.py before.json after.json locks.json`，缺失项或变化退出非零。脚本比较的是规范化快照，不是 EDA 提取器；真实 EDA 提取由 Codex 依据本机 API 实现，不能把比较脚本通过当作几何完全正确。任何相关铜皮重铺可能改变地铜实际形状，必须事先区分锁定铜边界/规则与锁定填充实体，若后者变化则失败。
 
@@ -35,7 +41,7 @@ pin-map 至少含功能、MCU GPIO、模组焊盘号、原理图 Ref/Pin、网�
 |案例|实际运行目标|
 |---|---|
 |create|从自然语言规格新建实际工程、制造输出，回读验证|
-|revision|基于基线增加电池采样，真实快照对比、DRC/导出重跑|
+|revision|复核历史基线到 V0.4 的电池采样变更，真实快照对比、DRC/导出重跑|
 |validation|在测试副本注入错误引脚映射/锁定几何变更，检查失败并阻止发布|
 
 ## E. 验收门槛

@@ -15,8 +15,18 @@
 - OPA1622：https://www.ti.com/product/OPA1622 （候选；不得用典型输出电流保证5V低阻工况）
 - OPA1622 EVM：https://www.ti.com/product/OPA1622EVM （参考设计，不等同本板供电）
 - BQ24074：https://www.ti.com/product/BQ24074
-- TPS63070：https://www.ti.com/product/TPS63070
+- TPS63001 [原厂资料](https://www.ti.com/lit/ds/symlink/tps63001.pdf)
 - JLCPCB 四层叠层：https://jlcpcb.com/features/4-layer-pcb
 - JLCPCB 工艺能力：https://jlcpcb.com/capabilities/Capabilities
 - Codex Skill 安装目录：https://developers.openai.com/api/reference/cli
 - 用户其他既有功放：等待明确完整型号和原理图，从厂家核对实际资料；不能从外观猜测。
+
+
+## Hardware V0.4
+
+- [BQ24074 电气特性与充电状态](https://www.ti.com/lit/ds/symlink/bq24074.pdf)，重点核对 §9.3.5 和状态表。
+- [ESP32-S3 原理图检查](https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/schematic-checklist.html)，核实 ADC1 与供电限制。
+- [ES8388 Rev 10.0 规格书镜像](https://pcbartists.com/wp-content/uploads/2022/12/es8388-datasheet-english.pdf)，核对 §6.3.3–5、§6.3.24–25。
+- [PJ-612G 机械图](https://atta.szlcsc.com/upload/public/pdf/source/20250521/A8A4C12E2D681FA798EC5FEAB78838F4.pdf) 与 [D5 电气参数](https://atta.szlcsc.com/upload/public/pdf/source/20260409/3B295D1557E6935625A7B31775FA87F4.pdf)。
+- [TPS61023](https://www.ti.com/lit/ds/symlink/tps61023.pdf) 和 [TPS7A20](https://www.ti.com/lit/ds/symlink/tps7a20.pdf)。
+- 每个料号独立记录国内商品页。现货快照和检查时间见仓库 reports/hardware/v04/stock.csv。
