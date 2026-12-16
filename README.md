@@ -2,40 +2,46 @@
 
 #嘉立创EDA AI生态热身赛
 
-AudiometerLCEDA 是一个面向便携式纯音测听设备的 Codex Agent Skill 项目。目标是让 Codex 从自然语言需求出发，用嘉立创 EDA 创建可编辑的原理图和 PCB，并通过统一的引脚、音频和数据定义衔接嵌入式固件与手机网页。
+AudiometerLCEDA 让 Codex 借助[项目硬件 Skill](.agents/skills/portable-audiometer-hardware/SKILL.md)和[嘉立创官方 CLI Skill](https://github.com/easyeda/easyeda-cli-skill)修改可编辑工程，并从实际原理图、PCB 和制造输出核对设计约束。主机是手机，便携终端负责 Wi-Fi 缓存、音频输出、应答和设备保护。
 
-## 当前阶段
+## Hardware V0.4
 
-仓库收录 [v0.2 硬件设计 Skill](.agents/skills/portable-audiometer-hardware/SKILL.md)、[当前设计规格](hardware/design-spec.json)、硬件参考文档和辅助脚本。台架原型采用 ESP32‑S3 与 ES8388，左右各有独立的 TPA6203A1 桥接输出。独立 CLI 探针已验证四层铜皮重建、原生 DRC 和 Gerber 导出。项目进度见[开发日志](docs/development-log.md)和[目标验收表](docs/acceptance.md)。
+本轮在原板增加电池电压、充电状态和 RGB 指示。实体按键有效应答后才允许点亮 D4。机械关机时，独立红灯 D6 仍可由充电器驱动。保留 ES8388、两路 TPA6203A1DGNR、双 6.35 mm 浮地输出以及 USB 硬件静音。
 
-## 硬件审阅
+**当前仅供台架设计审核，暂缓投板。** 原生 DRC 0 违规、0 飞线。ERC 有一组涉及 Q3、Q5、L2 的物料属性告警。严格文件格式检查仍有 7 处配置字段缺失。机械配合、绝缘、电池与音频性能未实测。固件和手机网页尚未实现。详情见[验收报告](reports/acceptance.md)。
 
-![顶面 Gerber 预览](reports/hardware/previews/top.png)
+![Hardware V0.4 立体预览，两个耳机插座使用估算外形](reports/hardware/previews/3D-envelope.png)
 
-[五页原理图](hardware/exports/AudiometerLCEDA-Schematic.pdf) · [装配图](hardware/manufacturing/bench-draft/Assembly.pdf) · [底面](reports/hardware/previews/bottom.png) · [四层铜图](reports/hardware/previews/) · [制造草稿](hardware/manufacturing/bench-draft/)
+图中 J3、J4 为机械图估算外形。下表另列直接使用原生 OBJ 的正反面渲染。
 
-板框为 70.358 × 52.578 mm，天线伸出板边。两路 6.35 mm 插座各自的 Tip 和 Sleeve 都由功放驱动，Ring 悬空。禁止共地转接。未核实耳机和机壳隔离前只使用独立假负载。
+|审阅内容|入口|
+|---|---|
+|源工程|[完整文件夹](hardware/eda/AudiometerLCEDA-Bench-V01/) · [六页原理图 PDF](hardware/exports/AudiometerLCEDA-Schematic.pdf) · [实际网表](hardware/exports/AudiometerLCEDA-Schematic.enet)|
+|板图|[顶面](reports/hardware/previews/top.png) · [底面](reports/hardware/previews/bottom.png) · [3D 正面](reports/hardware/previews/3D-front.png) · [3D 背面](reports/hardware/previews/3D-back.png) · [四层铜图](reports/hardware/previews/)|
+|修改证据|[增量记录](hardware/HARDWARE_V0.4_CHANGELOG.md) · [131 项锁定比对](reports/hardware/v04/locks-result.json) · [原生 ERC](reports/hardware/v04/ERC.json) · [原生 DRC](reports/hardware/v04/DRC.json) · [严格格式](reports/hardware/v04/format-strict.json)|
+|用料与制板|[器件选型](hardware/component-evidence.csv) · [国内库存](reports/hardware/v04/stock.csv) · [原生 BOM、Gerber、钻孔、坐标与装配图](hardware/manufacturing/bench-draft/)|
+|硬件与接口|[设计规格](hardware/design-spec.json) · [电源](hardware/power-budget.md) · [双耳输出](hardware/audio-output.md) · [GPIO](hardware/hardware_pinmap.json) · [ES8388 增益](hardware/ES8388_GAIN_CONTROL.md) · [固件接口](hardware/HARDWARE_FIRMWARE_INTERFACE.md)|
+|开发过程|[开发日志](docs/development-log.md) · [目标验收表](docs/acceptance.md) · [增量脚本](tools/eda/v04/) · [源文件与交付物摘要](reports/hardware/v04/SHA256SUMS)|
 
-[设计验收报告](reports/acceptance.md) · [器件、库存及分档价格](hardware/component-evidence.csv) · [GPIO 引脚表](hardware/pin-map.json) · [音频接口](hardware/audio-interface.json)
+板框 70.358 × 52.578 mm，四层、124 个器件、408 个焊盘、806 段走线、235 个过孔。按 2026-12-16 国内页面记录，41 个料号中库存最低的有 650 件，按板用量可配齐 166 套。采购前需重新核料和查询。
 
-原理图保留一组 Q3、L2 属性匹配警告。D1、L2、R6 在本次查询时无库存，J5 需核实供货。尚未进行实物测试。
+## 查看与复核
 
-## 首版原型
+1. 克隆完整仓库，在嘉立创 EDA 专业版中打开 hardware/eda/AudiometerLCEDA-Bench-V01 下的 .eprj3 入口。保留旁边的 sch 和 pcb 子目录。原工程名保留历史标识，当前版次见 PCB 顶面 V0.4。
+2. 用 Codex 打开仓库根目录。安装支持 CLI 的专业版及官方 Skill，通过 `lceda-pro doctor` 检查客户端。
+3. 可给 Codex 下达只读任务。
 
-原型计划支持单节电池供电、USB‑C 充电、左右耳纯音输出和实体应答键。手机连上设备的 Wi‑Fi 热点后，通过浏览器查看左右耳结果并下载 CSV。实物阶段拟使用台架测量和模拟应答验证输出及数据链路。
+> 使用 $portable-audiometer-hardware 和 easyeda-cli 检查现有工程。请从 U4 的实际引脚追踪电池检测、充电状态和应答指示，再核对锁定网络与库存。不要保存工程或下单。
 
-本阶段推进硬件原理图、四层 PCB 和工程验证。台架原理图已建成五个模块，核对使用中原生网表的全部商城料号和 370 个引脚。[可编辑工程](hardware/eda/AudiometerLCEDA-Bench-V01/)已导入 111 个 PCB 封装，四层板已实际布线并重建铜皮，[原生 DRC 记录](reports/hardware/pcb-reopened.json)为 0 项。当前版本仅供设计复核，请勿投板或用于人体测听。固件、手机网页和样板测试安排在后续阶段。
-
-## 运行当前版本
-
-1. 克隆本仓库，在仓库根目录打开 Codex。
-2. 安装嘉立创 EDA 专业版和[官方 CLI Skill](https://github.com/easyeda/easyeda-cli-skill)，打开客户端，在终端执行 `lceda-pro doctor`，确认本地桥接可用。
-3. 在 Codex 中给出任务「使用 `$portable-audiometer-hardware`，按种子规格创建便携式纯音测听原型的硬件工程，核验器件、引脚和供电条件，生成原理图、PCB 及检查记录。」
-
-当前版本提供可以在终端复现的脚本测试。使用 Python 3 从仓库根目录运行：
+在根目录用 Python 3.10 或以上版本执行离线检查。
 
 ```sh
+python .agents/skills/portable-audiometer-hardware/scripts/verify_v04.py .
 python -m unittest discover -s tests -v
 ```
 
-八项测试覆盖负载估算、锁定器件约束、工程摘要、引脚与 BTL 端点、制造资料和 Gerber 检查结果。有关测试输入和完整设备案例的进度，见[目标验收表](docs/acceptance.md)。
+16 项测试覆盖真实导出与反例，包括 BTL 错接、应答灯误触、USB100 改动、库存不足、增益编码、板端几何和交付物摘要。离线测试不重新执行原生检查或刷新库存。
+
+## 后续计划
+
+先复核物料属性、机械配合与电池约束。获准打样后用限流电源和两路隔离假负载验证。后续再开发固定幅度 PCM 上传与缓存、ES8388 控制、精确时序、手机端展示和导出。未经标定不得用于人体测听。
