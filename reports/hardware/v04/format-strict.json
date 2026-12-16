@@ -1,0 +1,716 @@
+{
+  "command": "lceda-pro format validate --file <source>",
+  "version": "4.1.128",
+  "scope": "Per-file strict validation, no lenient or no-schema overrides. Paths omitted. All problems retained.",
+  "baseline": {
+    "PCB1.epcb2": {
+      "cli_ok": true,
+      "valid": false,
+      "summary": {
+        "error": 5,
+        "warning": 0,
+        "info": 1,
+        "byCode": {
+          "SCHEMA_REQUIRED": 5,
+          "REF_UNVERIFIABLE": 1
+        }
+      },
+      "problems": [
+        {
+          "severity": "error",
+          "code": "SCHEMA_REQUIRED",
+          "message": "缺少必填字段 \"preferenceConfig\"",
+          "expected": "该字段必填（类型里没有 ? 或 | undefined）",
+          "field": "preferenceConfig",
+          "docIndex": 48,
+          "docUuid": "240b50d1ac9bf004",
+          "docType": "FOOTPRINT",
+          "recordIndex": 2212,
+          "fileLine": 2213,
+          "offset": 649608,
+          "type": "PREFERENCE",
+          "id": "PREFERENCE"
+        },
+        {
+          "severity": "error",
+          "code": "SCHEMA_REQUIRED",
+          "message": "缺少必填字段 \"preferenceConfig\"",
+          "expected": "该字段必填（类型里没有 ? 或 | undefined）",
+          "field": "preferenceConfig",
+          "docIndex": 103,
+          "docUuid": "33a0b133b9b62ec9",
+          "docType": "PCB",
+          "recordIndex": 3804,
+          "fileLine": 3805,
+          "offset": 1127955,
+          "type": "PREFERENCE",
+          "id": "PREFERENCE"
+        },
+        {
+          "severity": "error",
+          "code": "SCHEMA_REQUIRED",
+          "message": "缺少必填字段 \"display\"",
+          "expected": "该字段必填（类型里没有 ? 或 | undefined）",
+          "field": "display",
+          "docIndex": 103,
+          "docUuid": "33a0b133b9b62ec9",
+          "docType": "PCB",
+          "recordIndex": 3809,
+          "fileLine": 3810,
+          "offset": 1129931,
+          "type": "PRIMITIVE",
+          "id": "[\"PRIMITIVE\",\"DRC\",0]"
+        },
+        {
+          "severity": "error",
+          "code": "SCHEMA_REQUIRED",
+          "message": "缺少必填字段 \"display\"",
+          "expected": "该字段必填（类型里没有 ? 或 | undefined）",
+          "field": "display",
+          "docIndex": 103,
+          "docUuid": "33a0b133b9b62ec9",
+          "docType": "PCB",
+          "recordIndex": 3810,
+          "fileLine": 3811,
+          "offset": 1130021,
+          "type": "PRIMITIVE",
+          "id": "[\"PRIMITIVE\",\"PROHIBITEDREGION\",0]"
+        },
+        {
+          "severity": "error",
+          "code": "SCHEMA_REQUIRED",
+          "message": "缺少必填字段 \"display\"",
+          "expected": "该字段必填（类型里没有 ? 或 | undefined）",
+          "field": "display",
+          "docIndex": 103,
+          "docUuid": "33a0b133b9b62ec9",
+          "docType": "PCB",
+          "recordIndex": 3811,
+          "fileLine": 3812,
+          "offset": 1130124,
+          "type": "PRIMITIVE",
+          "id": "[\"PRIMITIVE\",\"PARTITION\",0]"
+        },
+        {
+          "severity": "info",
+          "code": "REF_UNVERIFIABLE",
+          "message": "META.board=\"40c04c431a215db9\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+          "field": "board",
+          "value": "40c04c431a215db9",
+          "docIndex": 103,
+          "docUuid": "33a0b133b9b62ec9",
+          "docType": "PCB",
+          "recordIndex": 3672,
+          "fileLine": 3673,
+          "offset": 1098606,
+          "type": "META",
+          "id": "META"
+        }
+      ],
+      "sha256": "4d1050ab887a6ca96935998276117e75598860189ea1d5f2da658d4eb0175426"
+    },
+    "01_电池与供电.esch2": {
+      "cli_ok": true,
+      "valid": false,
+      "summary": {
+        "error": 1,
+        "warning": 1,
+        "info": 1,
+        "byCode": {
+          "SCHEMA_REQUIRED": 1,
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      },
+      "problems": [
+        {
+          "severity": "error",
+          "code": "SCHEMA_REQUIRED",
+          "message": "缺少必填字段 \"preferenceConfig\"",
+          "expected": "该字段必填（类型里没有 ? 或 | undefined）",
+          "field": "preferenceConfig",
+          "docIndex": 28,
+          "docUuid": "240b50d1ac9bf004",
+          "docType": "FOOTPRINT",
+          "recordIndex": 1212,
+          "fileLine": 1213,
+          "offset": 391286,
+          "type": "PREFERENCE",
+          "id": "PREFERENCE"
+        },
+        {
+          "severity": "warning",
+          "code": "COMPANION_MISSING",
+          "message": "SCH_PAGE 文档段缺少 CANVAS",
+          "hint": "生成的格式应包含 DOCHEAD → CANVAS → 其他图元；缺 CANVAS 时编辑器使用缺省画布配置。",
+          "docIndex": 59,
+          "docUuid": "fae3c8e5b1d74f24",
+          "docType": "SCH_PAGE"
+        },
+        {
+          "severity": "info",
+          "code": "REF_UNVERIFIABLE",
+          "message": "META.schematic=\"d3b4bb1afc40b47c\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+          "field": "schematic",
+          "value": "d3b4bb1afc40b47c",
+          "docIndex": 59,
+          "docUuid": "fae3c8e5b1d74f24",
+          "docType": "SCH_PAGE",
+          "recordIndex": 1846,
+          "fileLine": 1847,
+          "offset": 584494,
+          "type": "META",
+          "id": "META"
+        }
+      ],
+      "sha256": "c73c7f28101d52cab21ba42a0bbdb2aba3d98550a9d828e871493d55776474a2"
+    },
+    "02_主控与USB.esch2": {
+      "cli_ok": true,
+      "valid": true,
+      "summary": {
+        "error": 0,
+        "warning": 1,
+        "info": 1,
+        "byCode": {
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      },
+      "problems": [
+        {
+          "severity": "warning",
+          "code": "COMPANION_MISSING",
+          "message": "SCH_PAGE 文档段缺少 CANVAS",
+          "hint": "生成的格式应包含 DOCHEAD → CANVAS → 其他图元；缺 CANVAS 时编辑器使用缺省画布配置。",
+          "docIndex": 33,
+          "docUuid": "9825d97f0f6674c5",
+          "docType": "SCH_PAGE"
+        },
+        {
+          "severity": "info",
+          "code": "REF_UNVERIFIABLE",
+          "message": "META.schematic=\"d3b4bb1afc40b47c\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+          "field": "schematic",
+          "value": "d3b4bb1afc40b47c",
+          "docIndex": 33,
+          "docUuid": "9825d97f0f6674c5",
+          "docType": "SCH_PAGE",
+          "recordIndex": 1230,
+          "fileLine": 1231,
+          "offset": 431710,
+          "type": "META",
+          "id": "META"
+        }
+      ],
+      "sha256": "70713073edb35d0095b1f66cfe86322e6bcf19b3d634c5d0cf34ff56684c04f5"
+    },
+    "03_音频编解码.esch2": {
+      "cli_ok": true,
+      "valid": true,
+      "summary": {
+        "error": 0,
+        "warning": 1,
+        "info": 1,
+        "byCode": {
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      },
+      "problems": [
+        {
+          "severity": "warning",
+          "code": "COMPANION_MISSING",
+          "message": "SCH_PAGE 文档段缺少 CANVAS",
+          "hint": "生成的格式应包含 DOCHEAD → CANVAS → 其他图元；缺 CANVAS 时编辑器使用缺省画布配置。",
+          "docIndex": 17,
+          "docUuid": "9345bdd12ceb7540",
+          "docType": "SCH_PAGE"
+        },
+        {
+          "severity": "info",
+          "code": "REF_UNVERIFIABLE",
+          "message": "META.schematic=\"d3b4bb1afc40b47c\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+          "field": "schematic",
+          "value": "d3b4bb1afc40b47c",
+          "docIndex": 17,
+          "docUuid": "9345bdd12ceb7540",
+          "docType": "SCH_PAGE",
+          "recordIndex": 574,
+          "fileLine": 575,
+          "offset": 216775,
+          "type": "META",
+          "id": "META"
+        }
+      ],
+      "sha256": "aea30b60f14b90a677c98d0392c901b25d4b4b4b4e322a004bb7a1124611556f"
+    },
+    "04_双路BTL输出.esch2": {
+      "cli_ok": true,
+      "valid": true,
+      "summary": {
+        "error": 0,
+        "warning": 1,
+        "info": 1,
+        "byCode": {
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      },
+      "problems": [
+        {
+          "severity": "warning",
+          "code": "COMPANION_MISSING",
+          "message": "SCH_PAGE 文档段缺少 CANVAS",
+          "hint": "生成的格式应包含 DOCHEAD → CANVAS → 其他图元；缺 CANVAS 时编辑器使用缺省画布配置。",
+          "docIndex": 31,
+          "docUuid": "80e31c37cfa8b50c",
+          "docType": "SCH_PAGE"
+        },
+        {
+          "severity": "info",
+          "code": "REF_UNVERIFIABLE",
+          "message": "META.schematic=\"d3b4bb1afc40b47c\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+          "field": "schematic",
+          "value": "d3b4bb1afc40b47c",
+          "docIndex": 31,
+          "docUuid": "80e31c37cfa8b50c",
+          "docType": "SCH_PAGE",
+          "recordIndex": 673,
+          "fileLine": 674,
+          "offset": 244830,
+          "type": "META",
+          "id": "META"
+        }
+      ],
+      "sha256": "f4aa3d1f43ca750afacf0e2b60b54731dc8d946ae5fce33c37f7fcdc3b9c9e72"
+    },
+    "05_应答与状态.esch2": {
+      "cli_ok": true,
+      "valid": true,
+      "summary": {
+        "error": 0,
+        "warning": 1,
+        "info": 1,
+        "byCode": {
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      },
+      "problems": [
+        {
+          "severity": "warning",
+          "code": "COMPANION_MISSING",
+          "message": "SCH_PAGE 文档段缺少 CANVAS",
+          "hint": "生成的格式应包含 DOCHEAD → CANVAS → 其他图元；缺 CANVAS 时编辑器使用缺省画布配置。",
+          "docIndex": 23,
+          "docUuid": "7cd0185b6d6755c1",
+          "docType": "SCH_PAGE"
+        },
+        {
+          "severity": "info",
+          "code": "REF_UNVERIFIABLE",
+          "message": "META.schematic=\"d3b4bb1afc40b47c\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+          "field": "schematic",
+          "value": "d3b4bb1afc40b47c",
+          "docIndex": 23,
+          "docUuid": "7cd0185b6d6755c1",
+          "docType": "SCH_PAGE",
+          "recordIndex": 607,
+          "fileLine": 608,
+          "offset": 211526,
+          "type": "META",
+          "id": "META"
+        }
+      ],
+      "sha256": "a0a461928256fbba21b3923e231cfe849f226d1645a60374245591bf3f1ae81f"
+    }
+  },
+  "hardware_v04": {
+    "PCB1.epcb2": {
+      "cli_ok": true,
+      "valid": false,
+      "summary": {
+        "error": 5,
+        "warning": 0,
+        "info": 1,
+        "byCode": {
+          "SCHEMA_REQUIRED": 5,
+          "REF_UNVERIFIABLE": 1
+        }
+      },
+      "problems": [
+        {
+          "severity": "error",
+          "code": "SCHEMA_REQUIRED",
+          "message": "缺少必填字段 \"preferenceConfig\"",
+          "expected": "该字段必填（类型里没有 ? 或 | undefined）",
+          "field": "preferenceConfig",
+          "docIndex": 49,
+          "docUuid": "240b50d1ac9bf004",
+          "docType": "FOOTPRINT",
+          "recordIndex": 2130,
+          "fileLine": 2131,
+          "offset": 634372,
+          "type": "PREFERENCE",
+          "id": "PREFERENCE"
+        },
+        {
+          "severity": "error",
+          "code": "SCHEMA_REQUIRED",
+          "message": "缺少必填字段 \"preferenceConfig\"",
+          "expected": "该字段必填（类型里没有 ? 或 | undefined）",
+          "field": "preferenceConfig",
+          "docIndex": 110,
+          "docUuid": "33a0b133b9b62ec9",
+          "docType": "PCB",
+          "recordIndex": 3965,
+          "fileLine": 3966,
+          "offset": 1176707,
+          "type": "PREFERENCE",
+          "id": "PREFERENCE"
+        },
+        {
+          "severity": "error",
+          "code": "SCHEMA_REQUIRED",
+          "message": "缺少必填字段 \"display\"",
+          "expected": "该字段必填（类型里没有 ? 或 | undefined）",
+          "field": "display",
+          "docIndex": 110,
+          "docUuid": "33a0b133b9b62ec9",
+          "docType": "PCB",
+          "recordIndex": 3970,
+          "fileLine": 3971,
+          "offset": 1178683,
+          "type": "PRIMITIVE",
+          "id": "[\"PRIMITIVE\",\"DRC\",0]"
+        },
+        {
+          "severity": "error",
+          "code": "SCHEMA_REQUIRED",
+          "message": "缺少必填字段 \"display\"",
+          "expected": "该字段必填（类型里没有 ? 或 | undefined）",
+          "field": "display",
+          "docIndex": 110,
+          "docUuid": "33a0b133b9b62ec9",
+          "docType": "PCB",
+          "recordIndex": 3971,
+          "fileLine": 3972,
+          "offset": 1178773,
+          "type": "PRIMITIVE",
+          "id": "[\"PRIMITIVE\",\"PROHIBITEDREGION\",0]"
+        },
+        {
+          "severity": "error",
+          "code": "SCHEMA_REQUIRED",
+          "message": "缺少必填字段 \"display\"",
+          "expected": "该字段必填（类型里没有 ? 或 | undefined）",
+          "field": "display",
+          "docIndex": 110,
+          "docUuid": "33a0b133b9b62ec9",
+          "docType": "PCB",
+          "recordIndex": 3972,
+          "fileLine": 3973,
+          "offset": 1178876,
+          "type": "PRIMITIVE",
+          "id": "[\"PRIMITIVE\",\"PARTITION\",0]"
+        },
+        {
+          "severity": "info",
+          "code": "REF_UNVERIFIABLE",
+          "message": "META.board=\"40c04c431a215db9\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+          "field": "board",
+          "value": "40c04c431a215db9",
+          "docIndex": 110,
+          "docUuid": "33a0b133b9b62ec9",
+          "docType": "PCB",
+          "recordIndex": 3833,
+          "fileLine": 3834,
+          "offset": 1147358,
+          "type": "META",
+          "id": "META"
+        }
+      ],
+      "sha256": "5a75ff3be67a4f46fed2e78e71d1f4c74b8031bef9157f92df104e387dd54a0a",
+      "external_target_found_in_project_profile": true
+    },
+    "01_电池与供电.esch2": {
+      "cli_ok": true,
+      "valid": false,
+      "summary": {
+        "error": 1,
+        "warning": 1,
+        "info": 1,
+        "byCode": {
+          "SCHEMA_REQUIRED": 1,
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      },
+      "problems": [
+        {
+          "severity": "error",
+          "code": "SCHEMA_REQUIRED",
+          "message": "缺少必填字段 \"preferenceConfig\"",
+          "expected": "该字段必填（类型里没有 ? 或 | undefined）",
+          "field": "preferenceConfig",
+          "docIndex": 27,
+          "docUuid": "240b50d1ac9bf004",
+          "docType": "FOOTPRINT",
+          "recordIndex": 1087,
+          "fileLine": 1088,
+          "offset": 361096,
+          "type": "PREFERENCE",
+          "id": "PREFERENCE"
+        },
+        {
+          "severity": "warning",
+          "code": "COMPANION_MISSING",
+          "message": "SCH_PAGE 文档段缺少 CANVAS",
+          "hint": "生成的格式应包含 DOCHEAD → CANVAS → 其他图元；缺 CANVAS 时编辑器使用缺省画布配置。",
+          "docIndex": 58,
+          "docUuid": "fae3c8e5b1d74f24",
+          "docType": "SCH_PAGE"
+        },
+        {
+          "severity": "info",
+          "code": "REF_UNVERIFIABLE",
+          "message": "META.schematic=\"d3b4bb1afc40b47c\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+          "field": "schematic",
+          "value": "d3b4bb1afc40b47c",
+          "docIndex": 58,
+          "docUuid": "fae3c8e5b1d74f24",
+          "docType": "SCH_PAGE",
+          "recordIndex": 1648,
+          "fileLine": 1649,
+          "offset": 536074,
+          "type": "META",
+          "id": "META"
+        }
+      ],
+      "sha256": "cc49d2e8c5892626cdf7ec5fb1f03f1395ab40eab39101bb9ee6cfc76ce209d8",
+      "external_target_found_in_project_profile": true
+    },
+    "02_主控与USB.esch2": {
+      "cli_ok": true,
+      "valid": true,
+      "summary": {
+        "error": 0,
+        "warning": 1,
+        "info": 1,
+        "byCode": {
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      },
+      "problems": [
+        {
+          "severity": "warning",
+          "code": "COMPANION_MISSING",
+          "message": "SCH_PAGE 文档段缺少 CANVAS",
+          "hint": "生成的格式应包含 DOCHEAD → CANVAS → 其他图元；缺 CANVAS 时编辑器使用缺省画布配置。",
+          "docIndex": 33,
+          "docUuid": "9825d97f0f6674c5",
+          "docType": "SCH_PAGE"
+        },
+        {
+          "severity": "info",
+          "code": "REF_UNVERIFIABLE",
+          "message": "META.schematic=\"d3b4bb1afc40b47c\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+          "field": "schematic",
+          "value": "d3b4bb1afc40b47c",
+          "docIndex": 33,
+          "docUuid": "9825d97f0f6674c5",
+          "docType": "SCH_PAGE",
+          "recordIndex": 1230,
+          "fileLine": 1231,
+          "offset": 434399,
+          "type": "META",
+          "id": "META"
+        }
+      ],
+      "sha256": "3c990559b7a7d2be8cc92220d0102a34a04beee4812e77b607aae094a5c03d87",
+      "external_target_found_in_project_profile": true
+    },
+    "03_音频编解码.esch2": {
+      "cli_ok": true,
+      "valid": true,
+      "summary": {
+        "error": 0,
+        "warning": 1,
+        "info": 1,
+        "byCode": {
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      },
+      "problems": [
+        {
+          "severity": "warning",
+          "code": "COMPANION_MISSING",
+          "message": "SCH_PAGE 文档段缺少 CANVAS",
+          "hint": "生成的格式应包含 DOCHEAD → CANVAS → 其他图元；缺 CANVAS 时编辑器使用缺省画布配置。",
+          "docIndex": 17,
+          "docUuid": "9345bdd12ceb7540",
+          "docType": "SCH_PAGE"
+        },
+        {
+          "severity": "info",
+          "code": "REF_UNVERIFIABLE",
+          "message": "META.schematic=\"d3b4bb1afc40b47c\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+          "field": "schematic",
+          "value": "d3b4bb1afc40b47c",
+          "docIndex": 17,
+          "docUuid": "9345bdd12ceb7540",
+          "docType": "SCH_PAGE",
+          "recordIndex": 574,
+          "fileLine": 575,
+          "offset": 216775,
+          "type": "META",
+          "id": "META"
+        }
+      ],
+      "sha256": "aea30b60f14b90a677c98d0392c901b25d4b4b4b4e322a004bb7a1124611556f",
+      "external_target_found_in_project_profile": true
+    },
+    "04_双路BTL输出.esch2": {
+      "cli_ok": true,
+      "valid": true,
+      "summary": {
+        "error": 0,
+        "warning": 1,
+        "info": 1,
+        "byCode": {
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      },
+      "problems": [
+        {
+          "severity": "warning",
+          "code": "COMPANION_MISSING",
+          "message": "SCH_PAGE 文档段缺少 CANVAS",
+          "hint": "生成的格式应包含 DOCHEAD → CANVAS → 其他图元；缺 CANVAS 时编辑器使用缺省画布配置。",
+          "docIndex": 31,
+          "docUuid": "80e31c37cfa8b50c",
+          "docType": "SCH_PAGE"
+        },
+        {
+          "severity": "info",
+          "code": "REF_UNVERIFIABLE",
+          "message": "META.schematic=\"d3b4bb1afc40b47c\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+          "field": "schematic",
+          "value": "d3b4bb1afc40b47c",
+          "docIndex": 31,
+          "docUuid": "80e31c37cfa8b50c",
+          "docType": "SCH_PAGE",
+          "recordIndex": 674,
+          "fileLine": 675,
+          "offset": 244294,
+          "type": "META",
+          "id": "META"
+        }
+      ],
+      "sha256": "d34c186e7c0153a25807320c9ac5bcff7ceac177ffd78d44c444884b4dd42b3b",
+      "external_target_found_in_project_profile": true
+    },
+    "05_应答与状态.esch2": {
+      "cli_ok": true,
+      "valid": true,
+      "summary": {
+        "error": 0,
+        "warning": 1,
+        "info": 1,
+        "byCode": {
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      },
+      "problems": [
+        {
+          "severity": "warning",
+          "code": "COMPANION_MISSING",
+          "message": "SCH_PAGE 文档段缺少 CANVAS",
+          "hint": "生成的格式应包含 DOCHEAD → CANVAS → 其他图元；缺 CANVAS 时编辑器使用缺省画布配置。",
+          "docIndex": 23,
+          "docUuid": "7cd0185b6d6755c1",
+          "docType": "SCH_PAGE"
+        },
+        {
+          "severity": "info",
+          "code": "REF_UNVERIFIABLE",
+          "message": "META.schematic=\"d3b4bb1afc40b47c\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+          "field": "schematic",
+          "value": "d3b4bb1afc40b47c",
+          "docIndex": 23,
+          "docUuid": "7cd0185b6d6755c1",
+          "docType": "SCH_PAGE",
+          "recordIndex": 606,
+          "fileLine": 607,
+          "offset": 212792,
+          "type": "META",
+          "id": "META"
+        }
+      ],
+      "sha256": "1696ff2f138c0c7735420ab4bfdbdd52d1f5cf6e4f0e6c93be46e75d2a11333a",
+      "external_target_found_in_project_profile": true
+    },
+    "06_监测与指示.esch2": {
+      "cli_ok": true,
+      "valid": false,
+      "summary": {
+        "error": 1,
+        "warning": 1,
+        "info": 1,
+        "byCode": {
+          "SCHEMA_REQUIRED": 1,
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      },
+      "problems": [
+        {
+          "severity": "error",
+          "code": "SCHEMA_REQUIRED",
+          "message": "缺少必填字段 \"preferenceConfig\"",
+          "expected": "该字段必填（类型里没有 ? 或 | undefined）",
+          "field": "preferenceConfig",
+          "docIndex": 14,
+          "docUuid": "240b50d1ac9bf004",
+          "docType": "FOOTPRINT",
+          "recordIndex": 578,
+          "fileLine": 579,
+          "offset": 190250,
+          "type": "PREFERENCE",
+          "id": "PREFERENCE"
+        },
+        {
+          "severity": "warning",
+          "code": "COMPANION_MISSING",
+          "message": "SCH_PAGE 文档段缺少 CANVAS",
+          "hint": "生成的格式应包含 DOCHEAD → CANVAS → 其他图元；缺 CANVAS 时编辑器使用缺省画布配置。",
+          "docIndex": 29,
+          "docUuid": "ec57a354dfee8e2c",
+          "docType": "SCH_PAGE"
+        },
+        {
+          "severity": "info",
+          "code": "REF_UNVERIFIABLE",
+          "message": "META.schematic=\"d3b4bb1afc40b47c\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+          "field": "schematic",
+          "value": "d3b4bb1afc40b47c",
+          "docIndex": 29,
+          "docUuid": "ec57a354dfee8e2c",
+          "docType": "SCH_PAGE",
+          "recordIndex": 896,
+          "fileLine": 897,
+          "offset": 292131,
+          "type": "META",
+          "id": "META"
+        }
+      ],
+      "sha256": "23a9ad5c29b52049addec6a2bd6d65a96c55677a966cfa57555a974467f67202",
+      "external_target_found_in_project_profile": true
+    }
+  }
+}
