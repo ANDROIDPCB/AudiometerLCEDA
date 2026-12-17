@@ -66,7 +66,7 @@ class Board {
     for(let l=0;l<2;l++) perimeter(blocked,l,t/2);
     this.pads.forEach((p,i)=>{
       if(p.net===net) return;
-      const margin = /^U[1235]$/.test(p.ref) ? 6.5 : 8.1;
+      const margin = /^(?:U[1235]|MIC1)$/.test(p.ref) ? 6.5 : 8.1;
       if(p.layer!==2) rect(blocked,0,...this.boxes[i],t/2+margin);
       if(p.layer===12||p.layer===2) rect(blocked,1,...this.boxes[i],t/2+margin);
     });
