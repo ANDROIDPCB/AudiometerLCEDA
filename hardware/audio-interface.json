@@ -62,23 +62,28 @@
   "fixed_gain_magnitude": 0.5,
   "mute": {
     "amplifier_shutdown_level": "low",
-    "usb_inhibit": "Q1, Q2 force SD_L/R low. Q7 forces HP2_EN low. Remove all requests on VBUS assertion. No hardware latch.",
+    "usb_inhibit": "Q1 and Q2 force SD_L and SD_R low on VBUS. J7 remains physically connected. GPIO15 low requires firmware to stop PCM and mute and disable ES8388 outputs. No independent USB shutdown for OUT2.",
     "start": [
-      "Drive GPIO8/14/48 low and assert DAC mute",
-      "Select one route, set both channel limits, validate bias and dummy load",
-      "After verified settling, enable the selected output and ramp from mute"
+      "Drive GPIO8 and GPIO14 low, feed zero PCM, assert DAC mute and disable all output drivers",
+      "Require battery operation, explicit route and ear selection, calibrated limits and verified dummy load",
+      "Set gain and selected drivers under mute. Validate both bias transients before use.",
+      "Only OUT1 may request the selected power amplifiers. Keep them off for OUT2. Ramp up after checks."
     ],
     "stop": [
-      "Ramp down and mute both DACs",
-      "Drive GPIO8/14/48 low, power down outputs, stop clocks"
+      "Ramp down and mute both DACs while feeding zero PCM",
+      "Drive GPIO8 and GPIO14 low, disable output drivers before stopping clocks. J7 remains connected."
     ],
-    "fault": "Drop all three enables immediately, latch OFF in firmware"
+    "fault": "Immediately clear both PA requests and invalidate playback. Flush queued audio, send zeros, request ES8388 mute and driver disable. A failed I2C bus or MCU hang can leave J7 active.",
+    "usb_hardware_mute": {
+      "OUT1_BTL": true,
+      "OUT2_TRS": false
+    }
   },
   "physical_channel_polarity": "NOT_RUN",
   "acoustic_calibration": "NOT_RUN",
   "human_use": false,
   "calibrated_max_output_db_hl": null,
-  "revision": "Hardware V0.6",
+  "revision": "Hardware V0.6.1",
   "host": "Phone fixed amplitude PCM uploaded over Wi-Fi, cached by ESP32-S3",
   "gain_control": "ES8388_GAIN_CONTROL.md",
   "protocol": "HARDWARE_FIRMWARE_INTERFACE.md",
@@ -102,7 +107,37 @@
     "tip": "TRS_L",
     "ring": "TRS_R",
     "sleeve": "GND",
-    "request_gpio": 48,
-    "switch": "U10"
-  }
+    "request_gpio": null,
+    "switch": null,
+    "usb_hardware_mute": false,
+    "mute_control": "ES8388_I2C",
+    "coupling_uF": 220,
+    "coupling_lcsc": "C30242",
+    "coupling_mpn": "TLJB227M006R0500",
+    "coupling_rating_v": 6.3,
+    "series_ohm": 10,
+    "bleed_ohm": 1000,
+    "tip_pad": 4,
+    "ring_pad": 2,
+    "sleeve_pad": 3,
+    "left_path": [
+      "U5.15",
+      "DAC2_L",
+      "C61",
+      "AC2_L",
+      "R68",
+      "TRS_L",
+      "J7.4"
+    ],
+    "right_path": [
+      "U5.14",
+      "DAC2_R",
+      "C62",
+      "AC2_R",
+      "R69",
+      "TRS_R",
+      "J7.2"
+    ]
+  },
+  "fixed_gain_applies_to": "OUT1_BTL"
 }

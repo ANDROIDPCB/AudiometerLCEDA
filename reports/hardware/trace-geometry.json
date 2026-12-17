@@ -1,13 +1,11 @@
 {
   "3V3_A": {
     "layers": [
-      1,
-      2
+      1
     ],
-    "length_mm": 41.868,
+    "length_mm": 8.3087,
     "width_mil": [
       8,
-      12,
       16
     ]
   },
@@ -25,20 +23,18 @@
   },
   "AC2_L": {
     "layers": [
-      1,
-      2
+      1
     ],
-    "length_mm": 16.4855,
+    "length_mm": 6.1104,
     "width_mil": [
       10
     ]
   },
   "AC2_R": {
     "layers": [
-      1,
-      2
+      1
     ],
-    "length_mm": 13.3108,
+    "length_mm": 5.9,
     "width_mil": [
       10
     ]
@@ -331,7 +327,7 @@
       1,
       2
     ],
-    "length_mm": 16.9,
+    "length_mm": 20.581,
     "width_mil": [
       8
     ]
@@ -341,7 +337,7 @@
       1,
       2
     ],
-    "length_mm": 17.4551,
+    "length_mm": 19.8451,
     "width_mil": [
       8
     ]
@@ -408,32 +404,12 @@
       1,
       2
     ],
-    "length_mm": 153.7043,
+    "length_mm": 150.0786,
     "width_mil": [
       8,
       10,
       12,
       14
-    ]
-  },
-  "HP2_EN": {
-    "layers": [
-      1,
-      2
-    ],
-    "length_mm": 40.8245,
-    "width_mil": [
-      8
-    ]
-  },
-  "HP2_REQ": {
-    "layers": [
-      1,
-      2
-    ],
-    "length_mm": 34.7022,
-    "width_mil": [
-      6
     ]
   },
   "HP_L_N": {
@@ -795,24 +771,6 @@
       8
     ]
   },
-  "SW2_L": {
-    "layers": [
-      1
-    ],
-    "length_mm": 4.4058,
-    "width_mil": [
-      10
-    ]
-  },
-  "SW2_R": {
-    "layers": [
-      1
-    ],
-    "length_mm": 3.085,
-    "width_mil": [
-      10
-    ]
-  },
   "SYS": {
     "layers": [
       1,
@@ -945,9 +903,8 @@
       1,
       2
     ],
-    "length_mm": 99.4865,
+    "length_mm": 88.6997,
     "width_mil": [
-      8,
       10,
       24
     ]

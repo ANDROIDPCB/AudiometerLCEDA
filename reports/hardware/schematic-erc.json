@@ -31,11 +31,11 @@
     },
     {
       "name": "08_立体声耳机",
-      "parts": 14
+      "parts": 9
     }
   ],
-  "componentCount": 151,
-  "terminalCount": 477,
+  "componentCount": 146,
+  "terminalCount": 458,
   "nativeErc": [
     {
       "type": "warn",

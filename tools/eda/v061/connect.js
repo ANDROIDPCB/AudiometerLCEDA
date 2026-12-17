@@ -1,0 +1,10 @@
+const plan=__CLI__.args?.plan;
+if(!plan||plan.skipped.length)throw Error('Incomplete plan');
+const lines=eda.pcb_PrimitiveLine, vias=eda.pcb_PrimitiveVia;
+const count=async()=> (await lines.getAllPrimitiveId(undefined,1)).length+(await lines.getAllPrimitiveId(undefined,2)).length;
+const existing=await count();
+if(existing!==plan.existing||(await vias.getAllPrimitiveId()).length!==plan.viaCount)throw Error('Unexpected layout');
+for(const args of plan.lines)if(!await lines.create(...args))throw Error('Line '+args);
+for(const [net,x,y] of plan.vias)if(!await vias.create(net,x,y,12,26))throw Error('Via '+net);
+if(!await eda.pcb_Document.save())throw Error('Save failed');
+return {existing,after:await count(),vias:(await vias.getAllPrimitiveId()).length};

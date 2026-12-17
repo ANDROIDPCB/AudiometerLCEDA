@@ -1,8 +1,8 @@
 {
   "version": "4.1.128",
   "pages": 8,
-  "partCount": 151,
-  "padCount": 485,
+  "partCount": 146,
+  "padCount": 466,
   "conflicts": [],
   "schematicCheck": [
     {
@@ -70,17 +70,17 @@
     ]
   ],
   "lineCounts": {
-    "1": 722,
-    "2": 343,
+    "1": 691,
+    "2": 291,
     "15": 0,
     "16": 0
   },
-  "viaCount": 297,
+  "viaCount": 282,
   "copper": [
     {
       "layer": 1,
       "net": "GND",
-      "regions": 260
+      "regions": 254
     },
     {
       "layer": 15,
@@ -90,7 +90,7 @@
     {
       "layer": 2,
       "net": "GND",
-      "regions": 105
+      "regions": 95
     },
     {
       "layer": 16,
@@ -230,7 +230,7 @@
     "totalCount": 0,
     "failedItems": 0,
     "violations": [],
-    "checkedAt": 1797508123998,
+    "checkedAt": 1797512478985,
     "groups": [
       {
         "name": "Clearance Error",
@@ -271,7 +271,7 @@
     "hasMore": false,
     "total": 0
   },
-  "pcbSha256": "1C3D7BB77416880D696A4B22D35DEF57B2ECE2F484D1C3BF48663F9FB86D21F7",
+  "pcbSha256": "43AF4B427522FF79198294BA5CB5B202C68A2ED1407207FA9530B1E8CE71AE62",
   "physicalStackup": {
     "thicknessMil": 63.235,
     "layers": [
@@ -318,6 +318,6 @@
         1
       ]
     ],
-    "parts": 151
+    "parts": 146
   }
 }

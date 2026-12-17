@@ -1,0 +1,29 @@
+{
+  "adc_pad_distance_mm": 2.2485,
+  "audio": {
+    "destination": "DAC_L",
+    "projected_gap_mm": -0.2032,
+    "source": "DAC2_L"
+  },
+  "codec_pad_gap": {
+    "destination": "U5.10",
+    "projected_gap_mm": 1.5697,
+    "source": "U5.14"
+  },
+  "codec_reference": {
+    "destination": "CODEC_VREF",
+    "projected_gap_mm": 1.5748,
+    "source": "DAC2_R"
+  },
+  "drill_vs_smd_box_hits": [],
+  "method": "Projection of rerouted audio traces vs old traces on any layers, and separate SMD pad bounding boxes. No return current or field simulation.",
+  "new_traces": [],
+  "pcb_sha256": "43AF4B427522FF79198294BA5CB5B202C68A2ED1407207FA9530B1E8CE71AE62",
+  "rerouted_audio": [
+    "AC2_L",
+    "AC2_R",
+    "DAC2_L",
+    "DAC2_R"
+  ],
+  "smd_pads_screened": 432
+}

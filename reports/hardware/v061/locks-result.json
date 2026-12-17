@@ -1,0 +1,1861 @@
+{
+  "pass": true,
+  "checks": [
+    {
+      "path": "/board",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/stackup",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/rules",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/pours",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C1",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C10",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C11",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C12",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C13",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C2",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C20",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C21",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C22",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C23",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C24",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C25",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C26",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C27",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C28",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C29",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C3",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C30",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C31",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C32",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C33",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C34",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C4",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C40",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C41",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C42",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C43",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C44",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C5",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C50",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C51",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C52",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C53",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C54",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C55",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C56",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C57",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C58",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C59",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C6",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C60",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C7",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C8",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/C9",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/D1",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/D2",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/D3",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/D4",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/D5",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/D6",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/D7",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/D8",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/D9",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/DS1",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/F1",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/J1",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/J2",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/J3",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/J4",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/J5",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/J6",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/J7",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/L1",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/L2",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/MIC1",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/Q1",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/Q2",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/Q3",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/Q4",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/Q5",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/Q6",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R1",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R14",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R15",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R16",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R17",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R18",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R19",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R2",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R20",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R21",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R22",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R23",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R24",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R25",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R26",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R3",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R30",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R31",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R32",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R33",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R34",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R35",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R36",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R37",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R38",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R39",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R4",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R40",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R41",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R42",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R43",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R44",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R45",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R46",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R47",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R48",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R49",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R5",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R50",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R51",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R52",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R53",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R54",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R55",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R56",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R57",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R58",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R59",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R6",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R60",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R61",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R62",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R63",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R64",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R65",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R68",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R69",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/R7",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/SW1",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/SW2",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/SW3",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/SW4",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/U1",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/U2",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/U3",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/U4",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/U5",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/U6",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/U7",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/U8",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/parts/U9",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/AUD_5V",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/BAT",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/3V3_D",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/EN",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/VBUS_RAW",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/CODEC_VREF",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/SYS",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/BP_L",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/ACOUT_L_P",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/AC_L_P",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/ACOUT_L_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/AC_L_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/SYS_SW",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/BP_R",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/ACOUT_R_P",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/AC_R_P",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/ACOUT_R_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/AC_R_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/CODEC_ADCVREF",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/CODEC_VMID",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/RESP_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/BAT_ADC",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/MIC_VDD",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/DIG_VINA",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/OLED_3V0",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/DAC2_L",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/DAC2_R",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/USB_DP_CONN",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/USB_DN_CONN",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/RESP_EXT",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/LED_A",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/LED_RED_K",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/LED_GREEN_K",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/LED_BLUE_K",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/CHG_OD",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/CHG_A",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/TRS_L",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/TRS_R",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/OLED_SCL",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/OLED_SDA",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/BAT_NTC",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/USB_CC1",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/USB_CC2",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/HP_L_P",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/HP_L_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/HP_R_P",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/HP_R_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/UART0_TX",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/UART0_RX",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/DIG_L1",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/DIG_L2",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/BOOST_SW",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/PDM_DATA",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/PDM_CLK",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/SD_L",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/SD_R",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/PWR_GATE",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/USB_PRESENT_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/BAT_SENSE_SW",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/CHG_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/CHG_ISET",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/USB_DP_MCU",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/USB_DN_MCU",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/BOOT_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/CHG_ILIM",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/I2S_MCLK",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/I2S_MCLK_MCU",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/I2S_BCLK",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/I2S_BCLK_MCU",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/I2S_DOUT",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/I2S_DOUT_MCU",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/I2S_LRCK",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/I2S_LRCK_MCU",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/I2C_SDA",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/I2C_SCL",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/PA_L_EN",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/AIN_L_P",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/DAC_L",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/AIN_L_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/VO_L_P",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/VO_L_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/PA_R_EN",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/AIN_R_P",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/DAC_R",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/AIN_R_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/VO_R_P",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/VO_R_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/STATUS_LED",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/PGOOD_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/RGB_R_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/RGB_G_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/RGB_B_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/BOOST_FB",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/nets/PDM_CLK_SRC",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/DIG_L1",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/DIG_L2",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/BOOST_SW",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/USB_DP_CONN",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/USB_DN_CONN",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/USB_DP_MCU",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/USB_DN_MCU",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/VO_L_P",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/VO_L_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/VO_R_P",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/VO_R_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/I2S_BCLK",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/DAC_R",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/DAC_L",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/CODEC_VMID",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/BAT_NTC",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/CHG_ILIM",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/USB_CC1",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/USB_CC2",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/DIG_VINA",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/BOOST_FB",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/SYS",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/BAT",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/CODEC_ADCVREF",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/CODEC_VREF",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/BP_L",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/ACOUT_L_P",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/AC_L_P",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/ACOUT_L_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/AC_L_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/BP_R",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/ACOUT_R_P",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/AC_R_P",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/ACOUT_R_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/AC_R_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/AIN_L_P",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/AIN_L_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/AIN_R_P",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/AIN_R_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/I2S_MCLK_MCU",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/I2S_BCLK_MCU",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/I2S_LRCK_MCU",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/I2S_DOUT_MCU",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/I2C_SDA",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/I2C_SCL",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/SYS_SW",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/AUD_5V",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/3V3_D",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/I2S_MCLK",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/I2S_DOUT",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/I2S_LRCK",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/VBUS_RAW",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/RESP_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/SD_L",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/SD_R",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/CHG_ISET",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/EN",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/RESP_EXT",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/LED_A",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/UART0_TX",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/UART0_RX",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/PWR_GATE",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/USB_PRESENT_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/BOOT_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/PA_L_EN",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/PA_R_EN",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/STATUS_LED",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/BAT_ADC",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/CHG_OD",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/CHG_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/PGOOD_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/RGB_R_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/RGB_B_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/RGB_G_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/BAT_SENSE_SW",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/LED_RED_K",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/LED_GREEN_K",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/LED_BLUE_K",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/CHG_A",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/PDM_CLK_SRC",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/PDM_CLK",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/PDM_DATA",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/MIC_VDD",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/OLED_3V0",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/OLED_SDA",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/OLED_SCL",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/TRS_L",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/TRS_R",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/HP_L_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/HP_L_P",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/HP_R_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/tracks/HP_R_P",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/BAT",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/I2C_SCL",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/SYS_SW",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/AUD_5V",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/3V3_D",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/I2S_BCLK",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/I2S_MCLK",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/I2S_DOUT",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/I2S_LRCK",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/VBUS_RAW",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/RESP_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/BAT_NTC",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/USB_CC2",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/SD_R",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/EN",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/UART0_RX",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/BOOT_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/PA_L_EN",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/PA_R_EN",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/STATUS_LED",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/BAT_ADC",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/CHG_OD",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/CHG_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/PGOOD_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/RGB_R_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/RGB_B_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/RGB_G_N",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/BAT_SENSE_SW",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/LED_RED_K",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/LED_GREEN_K",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/LED_BLUE_K",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/CHG_A",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/PWR_GATE",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/SYS",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/PDM_CLK_SRC",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/PDM_CLK",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/PDM_DATA",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/OLED_SCL",
+      "pass": true,
+      "reason": "unchanged"
+    },
+    {
+      "path": "/vias/OLED_SDA",
+      "pass": true,
+      "reason": "unchanged"
+    }
+  ],
+  "scope": "normalized snapshot comparison only"
+}

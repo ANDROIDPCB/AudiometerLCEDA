@@ -1,6 +1,6 @@
 {
   "title": "面向便携式听损检测设备的全栈硬件开发 Agent",
-  "revision": "Hardware V0.6",
+  "revision": "Hardware V0.6.1",
   "locked": {
     "application_host": "phone",
     "wireless": "Wi-Fi SoftAP",
@@ -46,7 +46,10 @@
       "default_usb_limit_ma": 100
     },
     "pa": "2 x TPA6203A1DGNR",
-    "usb_force_mute": true,
+    "usb_force_mute": {
+      "OUT1_BTL": true,
+      "OUT2_TRS": false
+    },
     "ntc": true,
     "external_pga": false,
     "pinmap": "hardware_pinmap.json",
@@ -105,14 +108,20 @@
         15,
         14
       ],
-      "enable_gpio": 48,
-      "switch": "TS5A22364DGSR",
+      "enable_gpio": null,
+      "switch": null,
       "series_ohm": 10,
-      "coupling_uF": 330,
+      "coupling_uF": 220,
       "bench_loads_ohm": [
         32,
         16
-      ]
+      ],
+      "usb_hardware_mute": false,
+      "mute_control": "ES8388_I2C",
+      "coupling_lcsc": "C30242",
+      "coupling_mpn": "TLJB227M006R0500",
+      "coupling_rating_v": 6.3,
+      "bleed_ohm": 1000
     }
   },
   "proposed": {
@@ -188,6 +197,8 @@
     "protected_cell_model_ntc_and_current_rating": null,
     "final_mechanical_envelope": null,
     "calibration_and_approved_output_limit": null,
-    "manufacturing_stackup_and_impedance_coupon": null
+    "manufacturing_stackup_and_impedance_coupon": null,
+    "out2_bias_reverse_voltage_and_power_transients": null,
+    "out2_firmware_stop_latency_and_fault_behavior": null
   }
 }
