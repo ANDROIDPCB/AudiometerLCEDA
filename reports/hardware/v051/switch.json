@@ -1,0 +1,190 @@
+{
+  "baseline": "57c781e",
+  "counts": {
+    "COMPONENT": 137,
+    "LINE": 932,
+    "VIA": 259
+  },
+  "changed": [
+    {
+      "kind": "COMPONENT",
+      "id": "69e376ffbf576a85",
+      "before": [
+        2390,
+        1070,
+        1,
+        0
+      ],
+      "after": [
+        2240,
+        1070,
+        2,
+        180
+      ]
+    },
+    {
+      "kind": "LINE",
+      "id": "032f059e4d3ba774",
+      "before": [
+        "RESP_N",
+        1,
+        2012,
+        1080,
+        2210,
+        1080,
+        8
+      ],
+      "after": [
+        "RESP_N",
+        1,
+        2012,
+        1080,
+        2060,
+        1080,
+        8
+      ]
+    },
+    {
+      "kind": "LINE",
+      "id": "56a3253e92450655",
+      "before": [
+        "GND",
+        1,
+        2508,
+        998,
+        2508,
+        1034,
+        12
+      ],
+      "after": [
+        "GND",
+        2,
+        2358,
+        998,
+        2472,
+        998,
+        12
+      ]
+    },
+    {
+      "kind": "LINE",
+      "id": "7348b14fff6816bc",
+      "before": [
+        "GND",
+        1,
+        2272,
+        998,
+        2272,
+        1034,
+        12
+      ],
+      "after": [
+        "GND",
+        2,
+        2122,
+        998,
+        2236,
+        998,
+        12
+      ]
+    },
+    {
+      "kind": "LINE",
+      "id": "8322cd92e5bd0721",
+      "before": [
+        "RESP_N",
+        1,
+        2210,
+        1080,
+        2272,
+        1142,
+        8
+      ],
+      "after": [
+        "RESP_N",
+        2,
+        2060,
+        1080,
+        2122,
+        1142,
+        8
+      ]
+    },
+    {
+      "kind": "LINE",
+      "id": "c89028f3ed71d031",
+      "before": [
+        "RESP_N",
+        1,
+        2272,
+        1142,
+        2508,
+        1142,
+        8
+      ],
+      "after": [
+        "RESP_N",
+        2,
+        2122,
+        1142,
+        2358,
+        1142,
+        8
+      ]
+    }
+  ],
+  "added": [
+    {
+      "kind": "LINE",
+      "id": "57ad27bc68e022c3",
+      "after": [
+        "GND",
+        2,
+        2236,
+        998,
+        2272,
+        1034,
+        12
+      ]
+    },
+    {
+      "kind": "LINE",
+      "id": "d096959399eaac12",
+      "after": [
+        "GND",
+        2,
+        2472,
+        998,
+        2508,
+        1034,
+        12
+      ]
+    },
+    {
+      "kind": "VIA",
+      "id": "fbe5b9aa698c77b5",
+      "after": [
+        "RESP_N",
+        2060,
+        1080,
+        12,
+        26,
+        "NORMAL"
+      ]
+    }
+  ],
+  "sw4_xy_top_mm": [
+    56.896,
+    27.178
+  ],
+  "sw4_xy_rear_antenna_up_from_lower_left_mm": [
+    13.462,
+    27.178
+  ],
+  "jack_body_gap_mm": 8.0252,
+  "nominal_clearance_to_oled_mm": 13.0708,
+  "switch_face_mm": 1.7,
+  "nominal_oled_front_mm": 13.6,
+  "cap_diameter_target_mm": 12,
+  "note": "Nominal dimensions only. Check guide, hard stop, solder tails, shell support and tolerances on samples."
+}
