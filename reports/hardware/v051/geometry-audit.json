@@ -1,0 +1,31 @@
+{
+  "adc_pad_distance_mm": 2.2485,
+  "audio": {
+    "destination": "ACOUT_L_N",
+    "projected_gap_mm": -0.1778,
+    "source": "OLED_SCL"
+  },
+  "codec_pad_gap": {
+    "destination": "C29.1",
+    "projected_gap_mm": 3.5006,
+    "source": "R64.2"
+  },
+  "codec_reference": {
+    "destination": "CODEC_VREF",
+    "projected_gap_mm": 1.7979,
+    "source": "OLED_SCL"
+  },
+  "drill_vs_smd_box_hits": [],
+  "method": "Projection of new straight traces vs old traces on any layers, and separate SMD pad bounding boxes. No return current or field simulation.",
+  "new_traces": [
+    "MIC_VDD",
+    "OLED_3V0",
+    "OLED_SCL",
+    "OLED_SDA",
+    "PDM_CLK",
+    "PDM_CLK_SRC",
+    "PDM_DATA"
+  ],
+  "pcb_sha256": "DB379480CA26A5266DB414222305DFD229A22898A2F2AAF119DDC99FBAB058F5",
+  "smd_pads_screened": 416
+}

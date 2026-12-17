@@ -1,5 +1,6 @@
 """V0.5 positive and negative checks. No editor connection or network required."""
 import csv
+import os
 import importlib.util
 import json
 from pathlib import Path
@@ -113,8 +114,23 @@ class RevisionTests(unittest.TestCase):
     def test_routed_geometry_and_source_digests(self):
         for script in ("measure.py", "file-digests.py"):
             subprocess.run([sys.executable, ROOT/"tools/eda/v05"/script], check=True, capture_output=True)
-        geometry = v05.read(DATA/"geometry-audit.json")
+        geometry = v05.read(DATA.parent/"v051/geometry-audit.json")
         self.assertEqual(geometry["drill_vs_smd_box_hits"], [])
         self.assertEqual(geometry["smd_pads_screened"], 416)
         self.assertEqual(len(geometry["new_traces"]), 7)
         self.assertLessEqual(geometry["adc_pad_distance_mm"], 2.25)
+
+    def test_response_switch_revision(self):
+        current = DATA.parent / "v051"
+        run = subprocess.run([sys.executable, SCRIPTS/"compare_locked.py",
+                              current/"before.json",current/"after.json",current/"locks.json"],
+                             capture_output=True,check=True)
+        data = json.loads(run.stdout)
+        self.assertEqual(data, v05.read(current/"locks-result.json"))
+        self.assertEqual(v05.read(current/"before.json"), v05.read(DATA/"after.json"))
+        self.assertEqual(len(data["checks"]),365)
+        self.assertTrue(data["pass"])
+        pads = [p for p in v05.read(DATA.parent/"pads.json") if p["ref"]=="SW4"]
+        self.assertEqual(sorted((p["num"],p["net"],p["layer"]) for p in pads),
+                         [("1","RESP_N",2),("2","RESP_N",2),("3","GND",2),("4","GND",2)])
+        self.assertEqual(v05.read(current/"switch.json")["counts"],{"COMPONENT":137,"LINE":932,"VIA":259})

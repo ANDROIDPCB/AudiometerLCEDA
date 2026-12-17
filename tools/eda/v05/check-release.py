@@ -67,7 +67,7 @@ for uid,c in by_id.items():
 assert set(result)==set(pick)==set(bom)==set(props)
 assert sum(r["pads"] for r in result.values())==data["padCount"]
 if "--write" in sys.argv:
-    (reports/"v05/pcb-inventory.json").write_text(json.dumps(result,ensure_ascii=False,indent=2,sort_keys=True)+"\n",encoding="utf8")
+    (reports/"v051/pcb-inventory.json").write_text(json.dumps(result,ensure_ascii=False,indent=2,sort_keys=True)+"\n",encoding="utf8")
 else:
-    assert result==read(reports/"v05/pcb-inventory.json")
+    assert result==read(reports/"v051/pcb-inventory.json")
 print("Verified PCB device, footprint, board side, pad count, BOM and placement for",len(result),"parts")

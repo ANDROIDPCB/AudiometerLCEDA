@@ -342,15 +342,17 @@
       "locked": true
     }
   ],
-  "revision": "Hardware V0.5",
+  "revision": "Hardware V0.5.1",
   "response": {
     "gpio": 4,
     "switch": "SW4",
-    "external": "J5.1 short to J5.2 via dry contact",
+    "external": "J5",
     "indicator": "D4",
     "led_gpio": 9,
     "event": "VALID_RESPONSE_ONLY",
-    "trigger_on_play": false
+    "trigger_on_play": false,
+    "face": "OLED",
+    "net": "RESP_N"
   },
   "charge_led": {
     "ref": "D6",

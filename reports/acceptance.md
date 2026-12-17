@@ -1,26 +1,28 @@
-# Hardware V0.5 硬件设计验收报告
+# Hardware V0.5.1 硬件设计验收报告
 
-**制造放行 BLOCKED，实测 NOT_RUN。** 2026-12-17 在源工程增加背面显示和 PDM 麦克风。未下单、未上电、未接人体。[本轮修改记录](../hardware/HARDWARE_V0.5_CHANGELOG.md) · [上版验收报告](https://github.com/ANDROIDPCB/AudiometerLCEDA/blob/28ba5b1/reports/acceptance.md)
+**制造放行 BLOCKED，实测 NOT_RUN。** 2026-12-17 在源工程将 SW4 移到屏幕面。未下单、未上电、未接人体。[本轮修改记录](../hardware/HARDWARE_V0.5.1_CHANGELOG.md) · [上版验收报告](https://github.com/ANDROIDPCB/AudiometerLCEDA/blob/57c781e/reports/acceptance.md)
 
 ## 已执行的检查
 
 |检查范围|实际结果|
 |---|---|
-|嘉立创 EDA 专业版 4.1.128|保存并关闭本次会话，重新打开原工程读取 7 页、137 个位号、437 个原理图端子和 445 个 PCB 焊盘。[重开读数](hardware/pcb-reopened.json) 与 [实际焊盘](hardware/pads.json) 显示网表冲突 0|
-|增量验证|相对 28ba5b1，806 段走线、235 个过孔的原始 ID、几何、网络均相同。原 124 件焊盘未移动。增加 124 段和 23 孔。[完整快照](hardware/v05/after.json)保留新增铜，另将原有铜对象按 ID 提取为 [retained.json](hardware/v05/retained.json) 进行[323 项锁定比对](hardware/v05/locks-result.json)。未调整原有规则|
-|电气检查|[原生 ERC](hardware/v05/ERC.json) 无 error，原 Q3、Q5、L2 仍有一组 ATTRMATCHCODE 警告。[原生 DRC](hardware/v05/DRC.json) 通过，0 项违规，0 飞线|
-|叠层与铜|板框 70.358 × 52.578 mm，叠层名义 63.235 mil，约 1.606 mm。L1 和 L4 地铜、L2 地参考、L3 电源和补地共 8 个铜区均已实际重铺。顶面 656 段、底面 274 段，合计 930 段、258 个过孔|
+|嘉立创 EDA 专业版 4.1.128|保存并重开原工程的 PCB 文档，读取 7 页、137 个位号、437 个原理图端子和 445 个 PCB 焊盘。[重开读数](hardware/pcb-reopened.json) 与 [实际焊盘](hardware/pads.json) 显示网表冲突 0|
+|增量验证|[直接比对](hardware/v051/locks-result.json)涵盖板框、规则、铜区、叠层、136 个未移动器件、全部网络端点和未修改的走线与过孔组，共 365 项。对变动网络另做[逐对象检查](hardware/v051/switch.json)，从 57c781e 到本版只移 SW4、修改 5 段走线、新增 2 段地线和一个 RESP_N 过孔。未改规则|
+|电气检查|[原生 ERC](hardware/v051/ERC.json) 无 error，原 Q3、Q5、L2 仍有一组 ATTRMATCHCODE 警告。[原生 DRC](hardware/v051/DRC.json) 通过，0 项违规，0 飞线|
+|叠层与铜|板框 70.358 × 52.578 mm，叠层名义 63.235 mil，约 1.606 mm。L1 和 L4 地铜、L2 地参考、L3 电源和补地共 8 个铜区均已实际重铺。顶面 652 段、底面 280 段，合计 932 段、259 个过孔|
 |独立制造数据检查|[Gerber 栅格筛查](hardware/gerber-audit.json)覆盖 93 个具名网络、445 焊盘。未检出断网、跨网短路、悬空铜、天线禁区残铜或双面丝印压开窗。四个 BTL 输出和地分属不同区域。416 个表贴焊盘包围框内未检出过孔钻孔。按 1 mil 栅格及钻孔前铜面检查，不能代替板厂 CAM。Excellon 解析器提示 G90 位于文件头之后，须核对孔位与槽|
-|物料|[器件与封装](hardware/v05/pcb-inventory.json)、原生 BOM 与坐标按位号一致。顶面 107 件表贴、7 件非表贴，底面 22 件表贴、1 件非表贴。45 个[板级料号](hardware/v05/stock.csv)均达到每项至少 200 件且可配齐 100 板。最少可配 135 板，瓶颈为 C1746 每板 5 颗、可售 679 颗。[插接辅料](hardware/v05/accessories.csv)另列。实际采购前重新查询|
-|文件格式|[逐文件严格检查](hardware/v05/format-strict.json)未通过，与 V0.4 的出错对象和字段逐一相同。4 项 preferenceConfig、3 项 display 字段缺失。另有 8 项 COMPANION_MISSING 警告，保留跨文件引用提示。未关闭检查或填入猜测值|
-|交付一致性|[26 个文件摘要](hardware/v05/SHA256SUMS)覆盖源工程、原理图、制造包和预览。18 项离线回归通过，包括接错 OLED 电源及总线、PDM 通道、BTL 回路和库存不足的反例|
+|物料|[器件与封装](hardware/v051/pcb-inventory.json)、原生 BOM 与坐标按位号一致。顶面 106 件表贴、7 件非表贴，底面 23 件表贴、1 件非表贴。45 个[板级料号](hardware/v05/stock.csv)均达到每项至少 200 件且可配齐 100 板。最少可配 135 板，瓶颈为 C1746 每板 5 颗、可售 679 颗。[插接辅料](hardware/v05/accessories.csv)另列。实际采购前重新查询|
+|文件格式|[逐文件严格检查](hardware/v051/format-strict.json)未通过，与 V0.4 的出错对象和字段逐一相同。4 项 preferenceConfig、3 项 display 字段缺失。另有 8 项 COMPANION_MISSING 警告，保留跨文件引用提示。未关闭检查或填入猜测值|
+|交付一致性|[26 个文件摘要](hardware/v051/SHA256SUMS)覆盖源工程、原理图、制造包和预览。按已提交的源文件及本轮输出运行 19 项离线回归，全部通过，包括接错 OLED 电源及总线、PDM 通道、BTL 回路和库存不足的反例|
+
+原生装配图已渲染复查，SW4 在第 2、7 页的底面。Poppler 渲染时提示字体替代和图形状态警告，需在目标制板软件复验。提交版摘要以 Git 上的源文件为准。打开编辑器后，文档作者、更新时间或页顺序等字段也会改变文件摘要，遇到不一致需先核对差异。
 
 ## 首板前复核
 
 1. 核对 Q3/Q5 C15127 实际型号、L2 属性、12 颗 C318691 偏压降容和严格格式诊断。用目标客户端确认局部封装、BOM、板厂叠层和 USB 90 Ω 阻抗。原 USB、I²S 走线不变，[几何长度](hardware/trace-geometry.json)不代表阻抗已实测。
-2. 复核屏幕型号、方向、地址、排母及排针啮合、清洁空间和外壳支撑。模块背面器件不得碰触主板。核对 MIC1 进音孔、丝印方向、声学开口及双面回流。原生 3D 预览未表达实际架高，J3/J4 缺实体。须按机械图检查耳机插座、机壳、螺母和安装件绝缘。
+2. 核对 SW4 导向压柱、预压、行程、限位与插件焊尾净空。复核屏幕型号、方向、地址、排母及排针啮合、清洁空间和外壳支撑。模块背面器件不得碰触主板。核对 MIC1 进音孔、丝印方向、声学开口及双面回流。原生 3D 预览未表达实际架高，J3/J4 缺实体。须按机械图检查耳机插座、机壳、螺母和安装件绝缘。
 3. 确定有保护的电池型号、NTC、放电电流和温升。按[电源预算](../hardware/power-budget.md)预留 730 mA 数字支路及约 1.49 A 的低电量输入，核查功率回路、过孔和窄颈。USB100 保持，不能依靠充电口承担峰值负载。
-4. 新时钟线与 CODEC 参考走线最小投影间距 1.798 mm。L4 的 OLED_SCL 与 L1 的 ACOUT_L_N 局部投影交叉。不同层间存在地参考，需通过噪声对比验证。见[几何记录](hardware/v05/geometry-audit.json)。禁止以 DRC 通过推断底噪或临床性能。
+4. 显示时钟线与 CODEC 参考走线最小投影间距 1.798 mm。L4 的 OLED_SCL 与 L1 的 ACOUT_L_N 局部投影交叉。不同层间存在地参考，需通过噪声对比验证。见[几何记录](hardware/v051/geometry-audit.json)。禁止以 DRC 通过推断底噪或临床性能。
 
 ## 获准打样后的台架顺序
 

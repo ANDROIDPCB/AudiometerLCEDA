@@ -146,7 +146,7 @@ def verify(root):
     with (reports / "v05/stock.csv").open(encoding="utf-8-sig") as f:
         rows = list(csv.DictReader(f))
     check_stock(rows, parts)
-    inventory = read(reports/"v05/pcb-inventory.json")
+    inventory = read(reports/"v051/pcb-inventory.json")
     require(all(inventory[r]["layer"] == 1 for r in ("D4","D5","D6")), "indicator side")
     gerber = read(reports/"gerber-audit.json")
     require(all(gerber[s+"_silk_on_mask_opening_pixels"] == 0 for s in ["top","bottom"]), "silk")
@@ -154,11 +154,15 @@ def verify(root):
             and not gerber["split_nets"] and not gerber["multiple_nets_on_one_region"]
             and gerber["btl_distinct_from_ground_and_each_other"] and not gerber["unassigned_regions_pixel_area"], "CAM")
     require(all(inventory[r]["layer"]==2 for r in "MIC1 DS1 U9 D7 C57 C58 C59 C60 R61 R62 R63 R64 R65".split()), "rear")
-    require(len(inventory)==137 and gerber["pads_sampled"]==445 and gerber["via_count"]==258, "revision")
+    require(len(inventory)==137 and gerber["pads_sampled"]==445 and gerber["via_count"]==259, "revision")
+    sw = inventory["SW4"]
+    require((sw["code"],sw["layer"],sw["x_mil"],sw["y_mil"],sw["angle"]) ==
+            ("C318889",2,2240,1070,180), "SW4 screen-side assembly")
+    require(mapping["response"]["switch"]=="SW4" and mapping["response"]["face"]=="OLED", "SW4 mapping")
     with ZipFile(hw/"manufacturing/bench-draft/Gerber-and-drills-DRAFT.zip") as z:
         require({".GTP",".GBP",".GBO",".GTO"} <= {Path(n).suffix for n in z.namelist()}, "two-sided CAM")
-    erc = read(reports/"v05/ERC.json")
-    drc = read(reports/"v05/DRC.json")
+    erc = read(reports/"v051/ERC.json")
+    drc = read(reports/"v051/DRC.json")
     native = read(reports/"pcb-reopened.json")
     require(erc == native["schematicCheck"] and all(w["type"] == "warn" for w in erc), "ERC")
     require(drc == native["drc"] and drc["state"] == "passed" and drc["totalCount"] == 0

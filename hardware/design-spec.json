@@ -1,6 +1,6 @@
 {
   "title": "面向便携式听损检测设备的全栈硬件开发 Agent",
-  "revision": "Hardware V0.5",
+  "revision": "Hardware V0.5.1",
   "locked": {
     "application_host": "phone",
     "wireless": "Wi-Fi SoftAP",

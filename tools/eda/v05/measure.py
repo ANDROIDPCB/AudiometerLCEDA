@@ -1,4 +1,4 @@
-"""Measure actual V0.5 trace centerlines. Projection checks are screening, not a field solver."""
+"""Measure actual V0.5.1 trace centerlines. Projection checks are screening, not a field solver."""
 from collections import defaultdict
 from pathlib import Path
 from math import hypot
@@ -67,7 +67,7 @@ for (kind, _), v in live.items():
         vias.append(v)
     elif v["layerId"] in (1,2,15,16):
         lines[v["netName"]].append(((v["startX"],v["startY"]), (v["endX"],v["endY"]), v["width"], v["layerId"]))
-after = read("v05/after.json")
+after = read("v051/after.json")
 before = read("v05/before.json")
 if len(vias) != native["viaCount"] or {n:len(a) for n,a in lines.items()} != {n:v[0] for n,v in after["tracks"].items()}:
     raise ValueError("Native counts do not match")
@@ -121,5 +121,5 @@ audit = dict(pcb_sha256=digest, new_traces=new, adc_pad_distance_mm=round(hypot(
              codec_pad_gap=dict(source=src,destination=dst,projected_gap_mm=round(gap*.0254,4)),
              audio=nearest([n for n in lines if n.startswith(("AIN_","HP_","VO_","DAC_","AC_","ACOUT_","BP_"))]),
              drill_vs_smd_box_hits=sorted(hits), smd_pads_screened=len(smd))
-record("v05/geometry-audit.json", audit)
+record("v051/geometry-audit.json", audit)
 print(len(lines), "nets", len(vias), "vias", audit)

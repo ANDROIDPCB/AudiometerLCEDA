@@ -70,17 +70,17 @@
     ]
   ],
   "lineCounts": {
-    "1": 656,
-    "2": 274,
+    "1": 652,
+    "2": 280,
     "15": 0,
     "16": 0
   },
-  "viaCount": 258,
+  "viaCount": 259,
   "copper": [
     {
       "layer": 1,
       "net": "GND",
-      "regions": 251
+      "regions": 243
     },
     {
       "layer": 15,
@@ -90,7 +90,7 @@
     {
       "layer": 2,
       "net": "GND",
-      "regions": 76
+      "regions": 84
     },
     {
       "layer": 16,
@@ -230,7 +230,7 @@
     "totalCount": 0,
     "failedItems": 0,
     "violations": [],
-    "checkedAt": 1797497714055,
+    "checkedAt": 1797504078480,
     "groups": [
       {
         "name": "Clearance Error",
@@ -271,7 +271,7 @@
     "hasMore": false,
     "total": 0
   },
-  "pcbSha256": "7605CB75865D4A99524B53ECBB0D863CA583FCCF22D101F9EA05DAB86CBD1B70",
+  "pcbSha256": "DB379480CA26A5266DB414222305DFD229A22898A2F2AAF119DDC99FBAB058F5",
   "physicalStackup": {
     "thicknessMil": 63.235,
     "layers": [

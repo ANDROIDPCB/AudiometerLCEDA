@@ -70,7 +70,7 @@
   "acoustic_calibration": "NOT_RUN",
   "human_use": false,
   "calibrated_max_output_db_hl": null,
-  "revision": "Hardware V0.5",
+  "revision": "Hardware V0.5.1",
   "host": "Phone fixed amplitude PCM uploaded over Wi-Fi, cached by ESP32-S3",
   "gain_control": "ES8388_GAIN_CONTROL.md",
   "protocol": "HARDWARE_FIRMWARE_INTERFACE.md",

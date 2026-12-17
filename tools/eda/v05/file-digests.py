@@ -19,9 +19,9 @@ if len([p for p in paths if p.suffix == ".eprj3"]) != 1:
     raise ValueError("Expected the original project")
 files = sorted(p.relative_to(root).as_posix() for p in paths)
 content = "".join(f"{sha256((root/name).read_bytes()).hexdigest()}  {name}\n" for name in files)
-manifest = reports / "v05/SHA256SUMS"
+manifest = reports / "v051/SHA256SUMS"
 if "--write" in sys.argv:
     manifest.write_text(content,encoding="utf8")
 elif manifest.read_text(encoding="utf8") != content:
     raise ValueError("Native source or output differs from the reviewed revision")
-print("V0.5 manifest:",len(files),"files")
+print("V0.5.1 manifest:",len(files),"files")

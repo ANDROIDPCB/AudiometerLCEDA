@@ -3,7 +3,7 @@ name: portable-audiometer-hardware
 description: 用嘉立创 EDA 专业版设计、增量修改或审查 ESP32-S3 无线听损检测台架的原理图、四层 PCB、物料、制造输出和固件接口。适用于 ES8388、独立双 BTL、PDM 麦克风与 I²C OLED 硬件任务。完整测听业务和临床评估不在本 Skill 范围内。
 ---
 
-# 便携式听损检测设备硬件设计 · Hardware V0.5
+# 便携式听损检测设备硬件设计 · Hardware V0.5.1
 
 先识别任务类型。已有工程的改版、复核均从用户指定的 Git 工作分支和原工程开始。只在用户明确要求全新设计时新建工程。不要用建板脚本重建增量改版的工程。
 
@@ -28,8 +28,9 @@ description: 用嘉立创 EDA 专业版设计、增量修改或审查 ESP32-S3 �
 ```text
 python .agents/skills/portable-audiometer-hardware/scripts/verify_v05.py .
 python .agents/skills/portable-audiometer-hardware/scripts/compare_locked.py reports/hardware/v05/before.json reports/hardware/v05/retained.json reports/hardware/v05/locks.json
+python .agents/skills/portable-audiometer-hardware/scripts/compare_locked.py reports/hardware/v051/before.json reports/hardware/v051/after.json reports/hardware/v051/locks.json
 python tools/eda/v05/check-release.py
 python -m unittest discover -s tests -v
 ```
 
-核对 v05 原生报告的版本、源文件摘要、库存时间与告警。离线通过不刷新库存、不构成制造放行。未执行的检查记为 NOT_RUN。未获授权不得改动锁定器件、提高限流、下单或接人体。首次放声只接隔离假负载。不得把电压或寄存器编码称为实际听力级。
+核对 v051 原生报告的版本、源文件摘要、库存时间与告警。离线通过不刷新库存、不构成制造放行。未执行的检查记为 NOT_RUN。未获授权不得改动锁定器件、提高限流、下单或接人体。首次放声只接隔离假负载。不得把电压或寄存器编码称为实际听力级。
