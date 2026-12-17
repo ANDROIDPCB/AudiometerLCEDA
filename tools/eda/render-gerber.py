@@ -12,7 +12,7 @@ directory.mkdir(exist_ok=True, parents=True)
 layers = {'GTL':('top','copper'), 'GBL':('bottom','copper'), 'G1':('inner_1','copper'),
           'G2':('inner_2','copper'), 'GTS':('top','mask'), 'GBS':('bottom','mask'),
           'GTO':('top','silk'), 'GBO':('bottom','silk'), 'GKO':('mechanical','outline'), 'GTP':('top','paste'), 'GBP':('bottom','paste')}
-bounds = ((0,0),(70.358,52.578))
+bounds = ((0,0),(78.486,52.578))
 def draw(name, svg, width=1600):
     (directory / (name+'.png')).write_bytes(svg_to_bytes(svg_string=str(svg),width=width,dpi=96,background='#fff8ee'))
 files, drills, report = {}, [], {}

@@ -25,3 +25,4 @@ gpio,module_pad,net,direction,hardware_role
 43,37,UART0_TX,output,UART recovery test connection
 44,36,UART0_RX,input,UART recovery test connection
 47,24,PGOOD_N,input,CHARGER_INPUT_VALID
+48,25,HP2_REQ,output,OUT2_SWITCH_REQUEST

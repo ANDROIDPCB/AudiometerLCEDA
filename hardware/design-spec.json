@@ -1,6 +1,6 @@
 {
   "title": "面向便携式听损检测设备的全栈硬件开发 Agent",
-  "revision": "Hardware V0.5.1",
+  "revision": "Hardware V0.6",
   "locked": {
     "application_host": "phone",
     "wireless": "Wi-Fi SoftAP",
@@ -51,15 +51,17 @@
     "external_pga": false,
     "pinmap": "hardware_pinmap.json",
     "jack": {
-      "mpn": "PJ-612G",
-      "lcsc": "C48982471",
-      "tip_pad": 3,
-      "sleeve_pad": 4,
-      "ring_pad": 7,
+      "mpn": "PJ-611E",
+      "lcsc": "C309282",
+      "tip_pad": 6,
+      "sleeve_pad": 2,
+      "ring_pad": 4,
       "switch_pads": [
+        3,
         5,
-        6
-      ]
+        7
+      ],
+      "orientation": "right angle +X"
     },
     "pcm": "phone fixed amplitude, Wi-Fi cached, ES8388 internal gain",
     "microphone": {
@@ -91,6 +93,26 @@
       "speed_hz": 100000,
       "refresh_during_stimulus": false,
       "ack": "NOT_RUN"
+    },
+    "headphone_output": {
+      "mpn": "PJ-320(OS)",
+      "lcsc": "C2939180",
+      "tip_pad": 4,
+      "ring_pad": 2,
+      "sleeve_pad": 3,
+      "orientation": "right angle +X",
+      "codec_pins": [
+        15,
+        14
+      ],
+      "enable_gpio": 48,
+      "switch": "TS5A22364DGSR",
+      "series_ohm": 10,
+      "coupling_uF": 330,
+      "bench_loads_ohm": [
+        32,
+        16
+      ]
     }
   },
   "proposed": {
@@ -147,12 +169,17 @@
       "HP_R_N"
     ],
     "board_mm": [
-      70.358,
+      78.486,
       52.578
     ],
     "adc_ratio": 0.5,
     "adc_tau_ms": 5,
-    "usb_limit_mode": "USB100"
+    "usb_limit_mode": "USB100",
+    "out2_nets": [
+      "TRS_L",
+      "TRS_R",
+      "GND"
+    ]
   },
   "unknown": {
     "actual_headphone_model_and_wiring": null,

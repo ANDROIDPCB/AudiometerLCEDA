@@ -1,0 +1,34 @@
+{
+  "adc_pad_distance_mm": 2.2485,
+  "audio": {
+    "destination": "VO_L_P",
+    "projected_gap_mm": -0.381,
+    "source": "AC2_L"
+  },
+  "codec_pad_gap": {
+    "destination": "C50.1",
+    "projected_gap_mm": 0.856,
+    "source": "U4.25"
+  },
+  "codec_reference": {
+    "destination": "CODEC_ADCVREF",
+    "projected_gap_mm": -0.1778,
+    "source": "HP2_REQ"
+  },
+  "drill_vs_smd_box_hits": [],
+  "method": "Projection of new straight traces vs old traces on any layers, and separate SMD pad bounding boxes. No return current or field simulation.",
+  "new_traces": [
+    "AC2_L",
+    "AC2_R",
+    "DAC2_L",
+    "DAC2_R",
+    "HP2_EN",
+    "HP2_REQ",
+    "SW2_L",
+    "SW2_R",
+    "TRS_L",
+    "TRS_R"
+  ],
+  "pcb_sha256": "1C3D7BB77416880D696A4B22D35DEF57B2ECE2F484D1C3BF48663F9FB86D21F7",
+  "smd_pads_screened": 451
+}

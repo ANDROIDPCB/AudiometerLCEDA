@@ -17,9 +17,9 @@ z = ZipFile(archive)
 def raster(ext):
     name = next(n for n in z.namelist() if n.endswith('.'+ext))
     f = GerberFile.from_string(z.read(name).decode())
-    svg = str(f.to_svg(force_bounds=((0,0),(70.358,52.578)),fg="black",bg="white"))
-    svg = svg.replace('width="70.358mm" height="52.578mm"', 'width="2770" height="2070"')
-    raw = svg_to_bytes(svg_string=svg,background="white",dpi=96,width=2770,height=2070)
+    svg = str(f.to_svg(force_bounds=((0,0),(78.486,52.578)),fg="black",bg="white"))
+    svg = svg.replace('width="78.486mm" height="52.578mm"', 'width="3090" height="2070"')
+    raw = svg_to_bytes(svg_string=svg,background="white",dpi=96,width=3090,height=2070)
     return np.asarray(Image.open(BytesIO(raw)))[:,:,0][::-1] < 128
 
 parent=[0]

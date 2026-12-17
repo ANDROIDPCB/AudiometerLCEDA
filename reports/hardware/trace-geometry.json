@@ -1,11 +1,13 @@
 {
   "3V3_A": {
     "layers": [
-      1
+      1,
+      2
     ],
-    "length_mm": 8.3087,
+    "length_mm": 41.868,
     "width_mil": [
       8,
+      12,
       16
     ]
   },
@@ -19,6 +21,26 @@
       8,
       10,
       24
+    ]
+  },
+  "AC2_L": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 16.4855,
+    "width_mil": [
+      10
+    ]
+  },
+  "AC2_R": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 13.3108,
+    "width_mil": [
+      10
     ]
   },
   "ACOUT_L_N": {
@@ -304,6 +326,26 @@
       8
     ]
   },
+  "DAC2_L": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 16.9,
+    "width_mil": [
+      8
+    ]
+  },
+  "DAC2_R": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 17.4551,
+    "width_mil": [
+      8
+    ]
+  },
   "DAC_L": {
     "layers": [
       1
@@ -366,7 +408,7 @@
       1,
       2
     ],
-    "length_mm": 146.4399,
+    "length_mm": 153.7043,
     "width_mil": [
       8,
       10,
@@ -374,11 +416,31 @@
       14
     ]
   },
+  "HP2_EN": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 40.8245,
+    "width_mil": [
+      8
+    ]
+  },
+  "HP2_REQ": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 34.7022,
+    "width_mil": [
+      6
+    ]
+  },
   "HP_L_N": {
     "layers": [
       1
     ],
-    "length_mm": 15.1946,
+    "length_mm": 24.581,
     "width_mil": [
       20
     ]
@@ -387,7 +449,7 @@
     "layers": [
       1
     ],
-    "length_mm": 15.1947,
+    "length_mm": 24.5918,
     "width_mil": [
       20
     ]
@@ -396,7 +458,7 @@
     "layers": [
       1
     ],
-    "length_mm": 15.1946,
+    "length_mm": 24.1391,
     "width_mil": [
       20
     ]
@@ -405,7 +467,7 @@
     "layers": [
       1
     ],
-    "length_mm": 15.1947,
+    "length_mm": 24.1499,
     "width_mil": [
       20
     ]
@@ -733,6 +795,24 @@
       8
     ]
   },
+  "SW2_L": {
+    "layers": [
+      1
+    ],
+    "length_mm": 4.4058,
+    "width_mil": [
+      10
+    ]
+  },
+  "SW2_R": {
+    "layers": [
+      1
+    ],
+    "length_mm": 3.085,
+    "width_mil": [
+      10
+    ]
+  },
   "SYS": {
     "layers": [
       1,
@@ -753,6 +833,26 @@
     "width_mil": [
       10,
       24
+    ]
+  },
+  "TRS_L": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 7.3086,
+    "width_mil": [
+      10
+    ]
+  },
+  "TRS_R": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 12.2254,
+    "width_mil": [
+      10
     ]
   },
   "UART0_RX": {
@@ -845,8 +945,9 @@
       1,
       2
     ],
-    "length_mm": 88.6997,
+    "length_mm": 99.4865,
     "width_mil": [
+      8,
       10,
       24
     ]

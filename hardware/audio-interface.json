@@ -33,9 +33,14 @@
       "amplifier": "U6",
       "enable_gpio": 8,
       "enable_net": "PA_L_EN",
-      "tip": "J3.3 HP_L_N",
-      "sleeve": "J3.4 HP_L_P",
-      "ring": "J3.7 NC"
+      "tip": "J3.6 HP_L_N",
+      "sleeve": "J3.2 HP_L_P",
+      "ring": "J3.4 NC",
+      "switch_contacts_nc": [
+        3,
+        5,
+        7
+      ]
     },
     {
       "ear": "R",
@@ -43,34 +48,37 @@
       "amplifier": "U7",
       "enable_gpio": 14,
       "enable_net": "PA_R_EN",
-      "tip": "J4.3 HP_R_N",
-      "sleeve": "J4.4 HP_R_P",
-      "ring": "J4.7 NC"
+      "tip": "J4.6 HP_R_N",
+      "sleeve": "J4.2 HP_R_P",
+      "ring": "J4.4 NC",
+      "switch_contacts_nc": [
+        3,
+        5,
+        7
+      ]
     }
   ],
-  "routing_intent": "Route each DAC only to its matching OUT1 mixer. Disable analog bypass, ES8388 analog microphone path and OUT2. Register writes and readback NOT_RUN.",
+  "routing_intent": "OUT1_BTL or OUT2_TRS, mutually exclusive in firmware. Shared DAC. Disable bypass and analog mic. Start OFF and muted. Readback NOT_RUN.",
   "fixed_gain_magnitude": 0.5,
   "mute": {
     "amplifier_shutdown_level": "low",
-    "usb_inhibit": "Q1 and Q2 pull shutdown pins low when VBUS_PROTECTED is present",
+    "usb_inhibit": "Q1, Q2 force SD_L/R low. Q7 forces HP2_EN low. Remove all requests on VBUS assertion. No hardware latch.",
     "start": [
-      "Hold both enables low",
-      "Establish clocks, codec routing and digital mute",
-      "Validate dummy load and output limit",
-      "Enable selected channel, then ramp up from mute"
+      "Drive GPIO8/14/48 low and assert DAC mute",
+      "Select one route, set both channel limits, validate bias and dummy load",
+      "After verified settling, enable the selected output and ramp from mute"
     ],
     "stop": [
-      "Ramp down and mute DAC",
-      "Deassert both enables",
-      "Stop clocks"
+      "Ramp down and mute both DACs",
+      "Drive GPIO8/14/48 low, power down outputs, stop clocks"
     ],
-    "fault": "Deassert both enables immediately"
+    "fault": "Drop all three enables immediately, latch OFF in firmware"
   },
   "physical_channel_polarity": "NOT_RUN",
   "acoustic_calibration": "NOT_RUN",
   "human_use": false,
   "calibrated_max_output_db_hl": null,
-  "revision": "Hardware V0.5.1",
+  "revision": "Hardware V0.6",
   "host": "Phone fixed amplitude PCM uploaded over Wi-Fi, cached by ESP32-S3",
   "gain_control": "ES8388_GAIN_CONTROL.md",
   "protocol": "HARDWARE_FIRMWARE_INTERFACE.md",
@@ -88,5 +96,13 @@
     "edge": "rising",
     "default_enabled": false,
     "capture_test": "NOT_RUN"
+  },
+  "headphone_output": {
+    "jack": "J7",
+    "tip": "TRS_L",
+    "ring": "TRS_R",
+    "sleeve": "GND",
+    "request_gpio": 48,
+    "switch": "U10"
   }
 }

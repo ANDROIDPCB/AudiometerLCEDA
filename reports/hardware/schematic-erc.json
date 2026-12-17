@@ -28,10 +28,14 @@
     {
       "name": "07_麦克风与显示",
       "parts": 13
+    },
+    {
+      "name": "08_立体声耳机",
+      "parts": 14
     }
   ],
-  "componentCount": 137,
-  "terminalCount": 437,
+  "componentCount": 151,
+  "terminalCount": 477,
   "nativeErc": [
     {
       "type": "warn",
@@ -78,22 +82,22 @@
     ],
     [
       "J3",
-      "4",
+      "2",
       "HP_L_P"
     ],
     [
       "J3",
-      "3",
+      "6",
       "HP_L_N"
     ],
     [
       "J4",
-      "4",
+      "2",
       "HP_R_P"
     ],
     [
       "J4",
-      "3",
+      "6",
       "HP_R_N"
     ]
   ]

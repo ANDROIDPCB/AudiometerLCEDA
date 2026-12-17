@@ -340,9 +340,22 @@
       "boot_condition": "R55 10k to 3V3_D",
       "multiplexing": "GPIO",
       "locked": true
+    },
+    {
+      "gpio": 48,
+      "module_pad": 25,
+      "net": "HP2_REQ",
+      "direction": "output",
+      "hardware_role": "OUT2_SWITCH_REQUEST",
+      "schematic_pin": "U4.25",
+      "pin_name": "IO48",
+      "active_level": "high",
+      "boot_condition": "Drive low before enabling output, no pull-up. R70 to HP2_EN, R71 pull-down, Q7 forces low on VBUS.",
+      "multiplexing": "GPIO",
+      "locked": true
     }
   ],
-  "revision": "Hardware V0.5.1",
+  "revision": "Hardware V0.6",
   "response": {
     "gpio": 4,
     "switch": "SW4",
