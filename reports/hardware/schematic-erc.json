@@ -24,10 +24,14 @@
     {
       "name": "06_监测与指示",
       "parts": 13
+    },
+    {
+      "name": "07_麦克风与显示",
+      "parts": 13
     }
   ],
-  "componentCount": 124,
-  "terminalCount": 400,
+  "componentCount": 137,
+  "terminalCount": 437,
   "nativeErc": [
     {
       "type": "warn",

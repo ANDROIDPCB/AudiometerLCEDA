@@ -14,7 +14,7 @@
       1,
       2
     ],
-    "length_mm": 32.8184,
+    "length_mm": 65.4236,
     "width_mil": [
       8,
       10,
@@ -366,7 +366,7 @@
       1,
       2
     ],
-    "length_mm": 121.605,
+    "length_mm": 139.8912,
     "width_mil": [
       8,
       10,
@@ -544,6 +544,47 @@
       8
     ]
   },
+  "MIC_VDD": {
+    "layers": [
+      2
+    ],
+    "length_mm": 7.1721,
+    "width_mil": [
+      8
+    ]
+  },
+  "OLED_3V0": {
+    "layers": [
+      2
+    ],
+    "length_mm": 25.4696,
+    "width_mil": [
+      8,
+      10
+    ]
+  },
+  "OLED_SCL": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 45.5666,
+    "width_mil": [
+      6,
+      8
+    ]
+  },
+  "OLED_SDA": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 41.1386,
+    "width_mil": [
+      6,
+      8
+    ]
+  },
   "PA_L_EN": {
     "layers": [
       1,
@@ -562,6 +603,36 @@
     "length_mm": 17.934,
     "width_mil": [
       8
+    ]
+  },
+  "PDM_CLK": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 16.9372,
+    "width_mil": [
+      6
+    ]
+  },
+  "PDM_CLK_SRC": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 6.4913,
+    "width_mil": [
+      8
+    ]
+  },
+  "PDM_DATA": {
+    "layers": [
+      1,
+      2
+    ],
+    "length_mm": 14.0476,
+    "width_mil": [
+      6
     ]
   },
   "PGOOD_N": {

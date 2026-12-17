@@ -1,6 +1,6 @@
 {
   "Gerber_TopLayer.GTL": {
-    "objects": 3603,
+    "objects": 3619,
     "bounds_mm": [
       [
         0.33203000000000005,
@@ -13,7 +13,7 @@
     ]
   },
   "Gerber_BottomLayer.GBL": {
-    "objects": 1159,
+    "objects": 1660,
     "bounds_mm": [
       [
         0.3556,
@@ -26,7 +26,7 @@
     ]
   },
   "Gerber_TopSilkscreenLayer.GTO": {
-    "objects": 3906,
+    "objects": 3919,
     "bounds_mm": [
       [
         0.4064,
@@ -39,20 +39,20 @@
     ]
   },
   "Gerber_BottomSilkscreenLayer.GBO": {
-    "objects": 483,
+    "objects": 1102,
     "bounds_mm": [
       [
         8.19071,
-        10.38606
+        4.838699999999999
       ],
       [
-        33.528,
-        48.028859999999995
+        58.293,
+        52.11826
       ]
     ]
   },
   "Gerber_TopSolderMaskLayer.GTS": {
-    "objects": 395,
+    "objects": 399,
     "bounds_mm": [
       [
         0.2812300000000001,
@@ -65,7 +65,7 @@
     ]
   },
   "Gerber_BottomSolderMaskLayer.GBS": {
-    "objects": 51,
+    "objects": 88,
     "bounds_mm": [
       [
         1.2827000000000002,
@@ -91,15 +91,15 @@
     ]
   },
   "Gerber_BottomPasteMaskLayer.GBP": {
-    "objects": 22,
+    "objects": 55,
     "bounds_mm": [
       [
         7.697190000000001,
-        11.95959
+        9.58299
       ],
       [
-        33.27441,
-        46.66021
+        55.96402,
+        50.79281
       ]
     ]
   },
@@ -117,7 +117,7 @@
     ]
   },
   "Gerber_InnerLayer1.G1": {
-    "objects": 688,
+    "objects": 754,
     "bounds_mm": [
       [
         0.3556,
@@ -130,7 +130,7 @@
     ]
   },
   "Gerber_InnerLayer2.G2": {
-    "objects": 857,
+    "objects": 939,
     "bounds_mm": [
       [
         0.3556,
@@ -143,12 +143,12 @@
     ]
   },
   "Drill_PTH_Through.DRL": {
-    "drills_and_slots": 260
+    "drills_and_slots": 287
   },
   "Drill_NPTH_Through.DRL": {
     "drills_and_slots": 6
   },
   "Drill_PTH_Through_Via.DRL": {
-    "drills_and_slots": 235
+    "drills_and_slots": 258
   }
 }

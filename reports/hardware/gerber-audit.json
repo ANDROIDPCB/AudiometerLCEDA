@@ -6,10 +6,10 @@
     "G2": 0,
     "GBL": 0
   },
-  "via_count": 235,
-  "pads_sampled": 408,
+  "via_count": 258,
+  "pads_sampled": 445,
   "pads_without_metal": [],
-  "named_nets": 86,
+  "named_nets": 93,
   "multiple_nets_on_one_region": [],
   "split_nets": {},
   "npth_coincident_flashes": 16,
