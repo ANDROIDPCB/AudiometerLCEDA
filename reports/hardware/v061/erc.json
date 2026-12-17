@@ -1,0 +1,23 @@
+[
+  {
+    "type": "warn",
+    "rule": "ATTRMATCHCODE",
+    "primitives": [
+      {
+        "primitiveId": "45ee44040f0ad7c7",
+        "sheet": "fae3c8e5b1d74f24",
+        "name": "Q3($1I12)"
+      },
+      {
+        "primitiveId": "77377e1a4f68676e",
+        "sheet": "fae3c8e5b1d74f24",
+        "name": "L2($1I24)"
+      },
+      {
+        "primitiveId": "684db6a9877d32ea",
+        "sheet": "ec57a354dfee8e2c",
+        "name": "Q5($6I2)"
+      }
+    ]
+  }
+]
