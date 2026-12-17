@@ -1,15 +1,15 @@
 ---
 name: portable-audiometer-hardware
-description: 用嘉立创 EDA 专业版设计、增量修改或审查 ESP32-S3 无线听损检测台架的原理图、四层 PCB、物料、制造输出和固件接口。适用于 ES8388 与独立双 BTL 硬件任务。完整测听业务和临床评估不在本 Skill 范围内。
+description: 用嘉立创 EDA 专业版设计、增量修改或审查 ESP32-S3 无线听损检测台架的原理图、四层 PCB、物料、制造输出和固件接口。适用于 ES8388、独立双 BTL、PDM 麦克风与 I²C OLED 硬件任务。完整测听业务和临床评估不在本 Skill 范围内。
 ---
 
-# 便携式听损检测设备硬件设计 · Hardware V0.4
+# 便携式听损检测设备硬件设计 · Hardware V0.5
 
 先识别任务类型。已有工程的改版、复核均从用户指定的 Git 工作分支和原工程开始。只在用户明确要求全新设计时新建工程。不要用建板脚本重建增量改版的工程。
 
 ## 开始前
 
-1. 读 [V0.4 约束](references/hardware-v04.md)、[硬件规划](references/hardware-plan.md)、[PCB 规则](references/pcb-rules.md)、[工作流及验收](references/workflow-validation.md)、[资料来源](references/sources.md)。检查 [规格种子](assets/design-spec.seed.json)、脚本及仓库 hardware 下的当前规格、接口和输出。种子只用于初始化，不覆盖用户数据。
+1. 读 [V0.5 增量约束](references/hardware-v05.md)、[V0.4 基线约束](references/hardware-v04.md)、[硬件规划](references/hardware-plan.md)、[PCB 规则](references/pcb-rules.md)、[工作流及验收](references/workflow-validation.md)、[资料来源](references/sources.md)。检查 [规格种子](assets/design-spec.seed.json)、脚本及仓库 hardware 下的当前规格、接口和输出。种子只用于初始化，不覆盖用户数据。
 2. 配合已安装的官方 easyeda-cli Skill，探测本机 lceda-pro 版本、连接、doc 与实际 API。初次使用或版本变化时，在独立临时工程验证器件、网络、布局布线、铺铜重建、原生检查、导出及保存重开。保留来源和实际结果。
 3. 核对 Git 状态、历史、上游、用户未提交的修改及编辑器会话。只读检查时禁止保存。增量操作先读原理图、实际网表、BOM、板框、规则、坐标、铜层和目标约束。提取真实 before 快照和 JSON Pointer 锁定清单，记录改动范围后再动手。用户在编辑时不得并行改写磁盘文件。
 
@@ -26,10 +26,10 @@ description: 用嘉立创 EDA 专业版设计、增量修改或审查 ESP32-S3 �
 在仓库根目录运行以下命令，路径按当前版本的真实输出调整。
 
 ```text
-python .agents/skills/portable-audiometer-hardware/scripts/verify_v04.py .
-python .agents/skills/portable-audiometer-hardware/scripts/compare_locked.py reports/hardware/v04/before.json reports/hardware/v04/after.json reports/hardware/v04/locks.json
-python tools/eda/v04/check-release.py
+python .agents/skills/portable-audiometer-hardware/scripts/verify_v05.py .
+python .agents/skills/portable-audiometer-hardware/scripts/compare_locked.py reports/hardware/v05/before.json reports/hardware/v05/retained.json reports/hardware/v05/locks.json
+python tools/eda/v05/check-release.py
 python -m unittest discover -s tests -v
 ```
 
-核对 v04 原生报告的版本、源文件摘要、库存时间与告警。离线通过不刷新库存、不构成制造放行。未执行的检查记为 NOT_RUN。未获授权不得改动锁定器件、提高限流、下单或接人体。首次放声只接隔离假负载。不得把电压或寄存器编码称为实际听力级。
+核对 v05 原生报告的版本、源文件摘要、库存时间与告警。离线通过不刷新库存、不构成制造放行。未执行的检查记为 NOT_RUN。未获授权不得改动锁定器件、提高限流、下单或接人体。首次放声只接隔离假负载。不得把电压或寄存器编码称为实际听力级。

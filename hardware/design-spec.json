@@ -1,6 +1,6 @@
 {
   "title": "面向便携式听损检测设备的全栈硬件开发 Agent",
-  "revision": "Hardware V0.4",
+  "revision": "Hardware V0.5",
   "locked": {
     "application_host": "phone",
     "wireless": "Wi-Fi SoftAP",
@@ -61,7 +61,37 @@
         6
       ]
     },
-    "pcm": "phone fixed amplitude, Wi-Fi cached, ES8388 internal gain"
+    "pcm": "phone fixed amplitude, Wi-Fi cached, ES8388 internal gain",
+    "microphone": {
+      "ref": "MIC1",
+      "mpn": "MSM261DHT006",
+      "bus": "I2S0 PDM RX",
+      "data": 1,
+      "clk": 2,
+      "clock_hz": 3072000,
+      "decimation": 64,
+      "pcm_bits": 16,
+      "edge": "rising",
+      "default_enabled": false,
+      "capture_test": "NOT_RUN"
+    },
+    "display": {
+      "ref": "DS1",
+      "mpn": "HS96L03W2C03",
+      "controller": "SSD1315",
+      "size_px": [
+        128,
+        64
+      ],
+      "vcc_v": 3.0,
+      "bus": "I2C1",
+      "address_7bit": "0x3C",
+      "sda": 38,
+      "scl": 39,
+      "speed_hz": 100000,
+      "refresh_during_stimulus": false,
+      "ack": "NOT_RUN"
+    }
   },
   "proposed": {
     "digital_regulator": {

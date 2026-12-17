@@ -48,7 +48,7 @@
       "ring": "J4.7 NC"
     }
   ],
-  "routing_intent": "Route each DAC only to its matching OUT1 mixer. Disable analog bypass, microphone and OUT2. Register writes and readback NOT_RUN.",
+  "routing_intent": "Route each DAC only to its matching OUT1 mixer. Disable analog bypass, ES8388 analog microphone path and OUT2. Register writes and readback NOT_RUN.",
   "fixed_gain_magnitude": 0.5,
   "mute": {
     "amplifier_shutdown_level": "low",
@@ -70,9 +70,23 @@
   "acoustic_calibration": "NOT_RUN",
   "human_use": false,
   "calibrated_max_output_db_hl": null,
-  "revision": "Hardware V0.4",
+  "revision": "Hardware V0.5",
   "host": "Phone fixed amplitude PCM uploaded over Wi-Fi, cached by ESP32-S3",
   "gain_control": "ES8388_GAIN_CONTROL.md",
   "protocol": "HARDWARE_FIRMWARE_INTERFACE.md",
-  "external_pga": false
+  "external_pga": false,
+  "playback_port": "I2S1",
+  "microphone": {
+    "ref": "MIC1",
+    "mpn": "MSM261DHT006",
+    "bus": "I2S0 PDM RX",
+    "data": 1,
+    "clk": 2,
+    "clock_hz": 3072000,
+    "decimation": 64,
+    "pcm_bits": 16,
+    "edge": "rising",
+    "default_enabled": false,
+    "capture_test": "NOT_RUN"
+  }
 }

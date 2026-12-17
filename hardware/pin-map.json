@@ -17,6 +17,32 @@
       "locked": true
     },
     {
+      "gpio": 1,
+      "module_pad": 39,
+      "net": "PDM_DATA",
+      "direction": "input",
+      "hardware_role": "MIC1 PDM data, sample rising edge",
+      "schematic_pin": "U4.39",
+      "pin_name": "IO1",
+      "active_level": "bus",
+      "boot_condition": "High impedance, no pull",
+      "multiplexing": "I2S0 RX DIN",
+      "locked": true
+    },
+    {
+      "gpio": 2,
+      "module_pad": 38,
+      "net": "PDM_CLK_SRC",
+      "direction": "output",
+      "hardware_role": "MIC1 PDM clock via R61",
+      "schematic_pin": "U4.38",
+      "pin_name": "IO2",
+      "active_level": "bus",
+      "boot_condition": "R62 pull-down, hold low while disabled",
+      "multiplexing": "I2S0 RX CLK",
+      "locked": true
+    },
+    {
       "gpio": 4,
       "module_pad": 4,
       "net": "RESP_N",
@@ -251,6 +277,32 @@
       "locked": true
     },
     {
+      "gpio": 38,
+      "module_pad": 31,
+      "net": "OLED_SDA",
+      "direction": "open_drain",
+      "hardware_role": "DS1 display data",
+      "schematic_pin": "U4.31",
+      "pin_name": "IO38",
+      "active_level": "bus",
+      "boot_condition": "High impedance, external pull to OLED_3V0",
+      "multiplexing": "I2C1 SDA",
+      "locked": true
+    },
+    {
+      "gpio": 39,
+      "module_pad": 32,
+      "net": "OLED_SCL",
+      "direction": "open_drain",
+      "hardware_role": "DS1 display clock",
+      "schematic_pin": "U4.32",
+      "pin_name": "IO39",
+      "active_level": "bus",
+      "boot_condition": "High impedance, external pull to OLED_3V0, no external JTAG",
+      "multiplexing": "I2C1 SCL",
+      "locked": true
+    },
+    {
       "gpio": 43,
       "module_pad": 37,
       "net": "UART0_TX",
@@ -290,7 +342,7 @@
       "locked": true
     }
   ],
-  "revision": "Hardware V0.4",
+  "revision": "Hardware V0.5",
   "response": {
     "gpio": 4,
     "switch": "SW4",
@@ -314,5 +366,35 @@
     "source": "BAT",
     "calibration": "NOT_RUN",
     "battery_absent": "invalid_or_unknown"
+  },
+  "oled": {
+    "ref": "DS1",
+    "mpn": "HS96L03W2C03",
+    "controller": "SSD1315",
+    "size_px": [
+      128,
+      64
+    ],
+    "vcc_v": 3.0,
+    "bus": "I2C1",
+    "address_7bit": "0x3C",
+    "sda": 38,
+    "scl": 39,
+    "speed_hz": 100000,
+    "refresh_during_stimulus": false,
+    "ack": "NOT_RUN"
+  },
+  "microphone": {
+    "ref": "MIC1",
+    "mpn": "MSM261DHT006",
+    "bus": "I2S0 PDM RX",
+    "data": 1,
+    "clk": 2,
+    "clock_hz": 3072000,
+    "decimation": 64,
+    "pcm_bits": 16,
+    "edge": "rising",
+    "default_enabled": false,
+    "capture_test": "NOT_RUN"
   }
 }

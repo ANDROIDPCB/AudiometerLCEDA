@@ -1,5 +1,7 @@
 gpio,module_pad,net,direction,hardware_role
 0,27,BOOT_N,input,Download strapping and BOOT button
+1,39,PDM_DATA,input,"MIC1 PDM data, sample rising edge"
+2,38,PDM_CLK_SRC,output,MIC1 PDM clock via R61
 4,4,RESP_N,input,Local and external response contact
 5,5,I2S_BCLK_MCU,output,I2S master bit clock through 22 ohm
 6,6,I2S_LRCK_MCU,output,I2S master word select through 22 ohm
@@ -18,6 +20,8 @@ gpio,module_pad,net,direction,hardware_role
 19,13,USB_DN_MCU,inout,USB full-speed data negative
 20,14,USB_DP_MCU,inout,USB full-speed data positive
 21,23,CHG_N,input,FIRST_CHARGE_OR_TIMER
+38,31,OLED_SDA,open_drain,DS1 display data
+39,32,OLED_SCL,open_drain,DS1 display clock
 43,37,UART0_TX,output,UART recovery test connection
 44,36,UART0_RX,input,UART recovery test connection
 47,24,PGOOD_N,input,CHARGER_INPUT_VALID
