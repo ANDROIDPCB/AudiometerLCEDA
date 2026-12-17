@@ -39,8 +39,8 @@
         "name": "Schematic1_1",
         "board": "40c04c431a215db9",
         "source": "",
-        "version": "1797493579041",
-        "updateTime": 1797493579041
+        "version": "1797506833561",
+        "updateTime": 1797506833561
       }
     },
     "sheets": {
@@ -68,17 +68,17 @@
         "schematic_uuid": "d3b4bb1afc40b47c",
         "zIndex": 2,
         "source": "",
-        "version": "1797492710569",
-        "updateTime": 1797492710569
+        "version": "1797506557510",
+        "updateTime": 1797506557510
       },
       "9345bdd12ceb7540": {
         "uuid": "9345bdd12ceb7540",
         "title": "03_音频编解码",
         "schematic_uuid": "d3b4bb1afc40b47c",
-        "zIndex": 3,
+        "zIndex": 4,
         "source": "",
-        "version": "1797492712337",
-        "updateTime": 1797492712337
+        "version": "1797506558617",
+        "updateTime": 1797506558617
       },
       "80e31c37cfa8b50c": {
         "uuid": "80e31c37cfa8b50c",
@@ -86,8 +86,8 @@
         "schematic_uuid": "d3b4bb1afc40b47c",
         "zIndex": 6,
         "source": "",
-        "version": "1797492714099",
-        "updateTime": 1797492714099
+        "version": "1797506832262",
+        "updateTime": 1797506832262
       },
       "7cd0185b6d6755c1": {
         "uuid": "7cd0185b6d6755c1",
@@ -115,6 +115,15 @@
         "source": "",
         "version": "1797493579041",
         "updateTime": 1797493579041
+      },
+      "3aac8cd529d00594": {
+        "uuid": "3aac8cd529d00594",
+        "title": "08_立体声耳机",
+        "schematic_uuid": "d3b4bb1afc40b47c",
+        "zIndex": 11,
+        "source": "",
+        "version": "1797506833561",
+        "updateTime": 1797506833561
       }
     },
     "pcbs": {
