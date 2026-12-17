@@ -48,7 +48,7 @@ class BenchOutputs(unittest.TestCase):
     def test_bridge_endpoints(self):
         for index, side in enumerate(("L", "R")):
             jack, amp = f"J{3+index}", f"U{6+index}"
-            for polarity, contact, resistor, pin in [("N", "3", 38, "8"), ("P", "4", 39, "5")]:
+            for polarity, contact, resistor, pin in [("N", "6", 38, "8"), ("P", "2", 39, "5")]:
                 output = "HP_"+side+"_"+polarity
                 feed = "VO_"+side+"_"+polarity
                 link = f"R{resistor+10*index}"
@@ -56,7 +56,7 @@ class BenchOutputs(unittest.TestCase):
                 self.assertEqual(actual, {(jack, contact), (link, "2")})
                 self.assertEqual(self.parts[amp]["pinInfoMap"][pin]["net"], feed)
                 self.assertEqual(self.parts[link]["pinInfoMap"]["1"]["net"], feed)
-            self.assertFalse(any(p["net"] for p in self.pads if p["ref"] == jack and p["num"] in {"5","6","7"}))
+            self.assertFalse(any(p["net"] for p in self.pads if p["ref"] == jack and p["num"] in {"3","4","5","7"}))
 
     def test_manufacturing_inventory(self):
         with (CAM / "BOM.csv").open(encoding="utf16") as f:
@@ -91,3 +91,4 @@ class BenchOutputs(unittest.TestCase):
         self.assertFalse(result["unassigned_regions_pixel_area"])
         self.assertEqual(sum(result["layer_copper_pixels_in_antenna"].values()), 0)
         self.assertEqual(result["top_silk_on_mask_opening_pixels"], 0)
+        self.assertEqual(result["bottom_silk_on_mask_opening_pixels"], 0)
