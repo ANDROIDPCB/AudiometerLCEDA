@@ -39,8 +39,8 @@
         "name": "Schematic1_1",
         "board": "40c04c431a215db9",
         "source": "",
-        "version": "1797424002647",
-        "updateTime": 1797424002647
+        "version": "1797493579041",
+        "updateTime": 1797493579041
       }
     },
     "sheets": {
@@ -59,8 +59,8 @@
         "schematic_uuid": "d3b4bb1afc40b47c",
         "zIndex": 1,
         "source": "",
-        "version": "1797423855392",
-        "updateTime": 1797423855392
+        "version": "1797492708587",
+        "updateTime": 1797492708587
       },
       "9825d97f0f6674c5": {
         "uuid": "9825d97f0f6674c5",
@@ -68,8 +68,8 @@
         "schematic_uuid": "d3b4bb1afc40b47c",
         "zIndex": 2,
         "source": "",
-        "version": "1797423857349",
-        "updateTime": 1797423857349
+        "version": "1797492710569",
+        "updateTime": 1797492710569
       },
       "9345bdd12ceb7540": {
         "uuid": "9345bdd12ceb7540",
@@ -77,8 +77,8 @@
         "schematic_uuid": "d3b4bb1afc40b47c",
         "zIndex": 3,
         "source": "",
-        "version": "1797348493218",
-        "updateTime": 1797348493218
+        "version": "1797492712337",
+        "updateTime": 1797492712337
       },
       "80e31c37cfa8b50c": {
         "uuid": "80e31c37cfa8b50c",
@@ -86,8 +86,8 @@
         "schematic_uuid": "d3b4bb1afc40b47c",
         "zIndex": 6,
         "source": "",
-        "version": "1797423859533",
-        "updateTime": 1797423859533
+        "version": "1797492714099",
+        "updateTime": 1797492714099
       },
       "7cd0185b6d6755c1": {
         "uuid": "7cd0185b6d6755c1",
@@ -106,6 +106,15 @@
         "source": "",
         "version": "1797424002647",
         "updateTime": 1797424002647
+      },
+      "57a138c249d06ff1": {
+        "uuid": "57a138c249d06ff1",
+        "title": "07_麦克风与显示",
+        "schematic_uuid": "d3b4bb1afc40b47c",
+        "zIndex": 10,
+        "source": "",
+        "version": "1797493579041",
+        "updateTime": 1797493579041
       }
     },
     "pcbs": {
