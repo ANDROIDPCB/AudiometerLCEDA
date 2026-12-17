@@ -1,5 +1,5 @@
 // Orthographic CPU z-buffer for EasyEDA's actual triangulated OBJ. No added part geometry.
-// Pass extracted obj, mtl, output RGB file, optional 'back' or 'jacks'. Supersample then downscale by 2.
+// Pass extracted obj, mtl, output RGB file, optional 'back', 'jacks' or 'out2'. Supersample then downscale by 2.
 const fs=require('node:fs');
 const [obj,mtl,file,side]=process.argv.slice(2);
 const materials={},verts=[null],faces=[];
@@ -9,13 +9,17 @@ for(const row of fs.readFileSync(mtl,'utf8').split(/\r?\n/)){
  if(row.startsWith('Kd '))materials[m]=row.slice(3).trim().split(/\s+/).map(Number);
 }
 const w=3200,h=2400,rgb=Buffer.alloc(w*h*3),depth=new Float32Array(w*h).fill(-1000);
+const detail=side==='out2';
 const back=side==='back'?-1:1;
-const a=side==='jacks'?1.08:back*.37,c=Math.cos(a),s=Math.sin(a),slope=side==='jacks'?.38:.68,u=Math.cos(slope),v=Math.sin(slope);
+const a=side==='jacks'?1.08:back*.37,c=Math.cos(a),s=Math.sin(a),slope=detail?.30:side==='jacks'?.38:.68,u=Math.cos(slope),v=Math.sin(slope);
 const dot=(a,b)=>a.reduce((x,t,i)=>x+t*b[i],0);
 for(const row of fs.readFileSync(obj,'utf8').split(/\r?\n/)){
  if(row.startsWith('usemtl ')) m=row.slice(7).trim();
  else if(row.startsWith('v ')){
    let [x,y,z]=row.slice(2).trim().split(/\s+/).map(Number);
+   if(detail){
+     x-=58.0;y-=26.42;verts.push([u*x+v*z,y,u*z-v*x,x,y,z]);continue;
+   }
    x=(x-39.243)*back;y-=26.29;z=(z+.8)*back;
    const X=c*x+s*y,Y=c*y-s*x;
    verts.push([X,u*Y+v*z,u*z-v*Y,x,y,z]);
@@ -29,14 +33,16 @@ const limits=[Infinity,Infinity,-Infinity,-Infinity];
 for(const p of verts.slice(1))for(let i=0;i<2;i++){
  limits[i]=Math.min(limits[i],p[i]);limits[i+2]=Math.max(limits[i+2],p[i]);
 }
-const scale=Math.min(w*.91/(limits[2]-limits[0]),h*.91/(limits[3]-limits[1]));
+// 24 mm view toward the jack pair from the codec side.
+if(detail)limits.fill(0);
+const scale=detail?w/24:Math.min(w*.91/(limits[2]-limits[0]),h*.91/(limits[3]-limits[1]));
 for(const p of verts.slice(1)){
  p[0]=w/2+scale*(p[0]-(limits[0]+limits[2])/2);p[1]=h/2-scale*(p[1]-(limits[1]+limits[3])/2);
 }
 const vec=(p,q)=>[p[3]-q[3],p[4]-q[4],p[5]-q[5]];
 const cross=([x,y,z],[a,b,c])=>[y*c-z*b,z*a-x*c,x*b-y*a];
 const norm=n=>{let k=Math.hypot(...n)||1;return n.map(x=>x/k)};
-const view=[s*v,-c*v,u],light=norm([-.4,-.52,.79]),half=norm(view.map((x,i)=>x+light[i]));
+const view=detail?[-v,0,u]:[s*v,-c*v,u],light=norm([-.4,-.52,.79]),half=norm(view.map((x,i)=>x+light[i]));
 for(const [i,j,k,mat] of faces){
  const A=verts[i],B=verts[j],C=verts[k];
  const [x,y,z]=A,dx=B[0]-x,dy=B[1]-y,ex=C[0]-x,ey=C[1]-y,det=dx*ey-dy*ex;
@@ -50,7 +56,7 @@ for(const [i,j,k,mat] of faces){
  const color=kd.map(t=>Math.min(255,Math.max(0,Math.round(255*((.055+t*.91)*energy+spec)))));
  const minX=Math.floor(Math.min(x,B[0],C[0])),maxX=Math.ceil(Math.max(x,B[0],C[0]));
  const minY=Math.floor(Math.min(y,B[1],C[1])),maxY=Math.ceil(Math.max(y,B[1],C[1]));
- for(let Y=minY;Y<=maxY;Y++){
+ for(let Y=Math.max(0,minY);Y<=Math.min(h-1,maxY);Y++){
   let lo=maxX,hi=minX;
   for(const [p,q] of [[A,B],[B,C],[C,A]]){
    if(Y<Math.min(p[1],q[1])||Y>Math.max(p[1],q[1]))continue;
@@ -58,7 +64,7 @@ for(const [i,j,k,mat] of faces){
    const x0=p[0]+(q[0]-p[0])*(Y-p[1])/(q[1]-p[1]);
    lo=Math.min(lo,x0);hi=Math.max(hi,x0);
   }
-  for(let X=Math.floor(lo);X<=Math.ceil(hi);X++){
+  for(let X=Math.max(0,Math.floor(lo));X<=Math.min(w-1,Math.ceil(hi));X++){
   const b=((X-x)*ey-(Y-y)*ex)/det,d=(dx*(Y-y)-dy*(X-x))/det;
   if(b<0||d<0||b+d>1)continue;
   const t=z+b*(B[2]-z)+d*(C[2]-z),idx=Y*w+X;
