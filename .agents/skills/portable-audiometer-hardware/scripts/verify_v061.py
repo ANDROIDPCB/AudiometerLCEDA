@@ -19,10 +19,10 @@ def read(path):
     return json.loads(path.read_text(encoding="utf-8-sig"))
 
 
-def gain_codes(half_db, digital=False):
+def gain_codes(half_db):
     """Nominal register encoding only. Does not authorize or start playback."""
     require(type(half_db) is int and half_db >= 0, "invalid attenuation")
-    steps = 0 if digital else min(30, half_db // 3)
+    steps = min(30, half_db // 3)
     dac = half_db - 3 * steps
     require(dac <= 192, "attenuation out of range")
     return 30 - steps, dac

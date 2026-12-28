@@ -1,6 +1,6 @@
 # Hardware V0.6.1 · 硬件与固件接口
 
-本文约定后续固件的行为和验收条件。固件、手机端、无线性能及实机验证均为 NOT_RUN。引脚以 [hardware_pinmap.json](hardware_pinmap.json) 为准，每项关联原理图 U4 焊盘、实际网名和方向。
+[Firmware V0.1.0](../Firmware/README.md) 已实现至 P4 的板级诊断和单耳假负载测试，默认无给声。下文同时记录后续手机端、无线、应答上报和麦克风接口约定，这些功能及实机验证均为 NOT_RUN。引脚以 [hardware_pinmap.json](hardware_pinmap.json) 为准，每项关联原理图 U4 焊盘、实际网名和方向。
 
 ## 屏幕面应答
 
@@ -47,10 +47,10 @@ PGOOD_N 低表示充电芯片认可输入。GPIO15 反映 VBUS 检测，单独�
 
 ADC 使用 12 dB 衰减、芯片曲线拟合校准。上电稳定至少 60 ms，弃首样，在无播放和低射频活动时多次采样，记录校准后的中位数、离散度和采样时间。电池毫伏值为节点毫伏值乘实测分压系数，初始为 2。没有电池在位专用触点，USB 独供时 BAT 可能出现检测脉冲。电池存在性无法确认、欠压、读数异常或无校准时报告 unknown 或 invalid。未建立电芯放电曲线时百分比为 null，绝不把开路电压直接换算成线性电量。
 
-## 建议的 Wi-Fi 消息契约
+## 后续 Wi-Fi 消息契约（P5 起，未实现）
 
 * 上传包含 clip_id、frames、sha256 和固定格式 PCM。建议传输按帧交织的双声道小端有符号 24 位，每秒 288000 字节，缓存确认必须返回实际长度与校验结果。I²S 展宽后每秒 384000 字节。启动时报告可用缓存，拒绝截断和越界。
-* 控制消息带 session_id 和递增 seq。PLAY 指定 clip_id、output、ear、attenuation_half_db、mode 和 duration_frames。output 只允许 OUT1_BTL 或 OUT2_TRS，缺失、未知、同时请求两者或没有相应负载限值时一律拒绝。ear 选择左耳 L、右耳 R 或经单独授权的双耳 LR。mode 选择输出优先或纯数字台架比较。attenuation_half_db 是相对该路径获批上限附加的非负整数半分贝数，每 5 dB 增加 10。接口、负载、耳别和频率改变时重新校验限值。
+* 控制消息带 session_id 和递增 seq。PLAY 指定 clip_id、output、ear、attenuation_half_db 和 duration_frames。output 只允许 OUT1_BTL 或 OUT2_TRS，缺失、未知、同时请求两者或没有相应负载限值时一律拒绝。ear 选择左耳 L、右耳 R 或经单独授权的双耳 LR。增益只使用模式 A，不接受模式切换。attenuation_half_db 是相对该路径获批上限附加的非负整数半分贝数，每 5 dB 增加 10。接口、负载、耳别和频率改变时重新校验限值。
 * 给声时限按已播放的音频帧计数，偏置建立和静音等待不计入。拒绝超出缓存、未授权输出和不支持的增益。GAIN 和 EAR 只作用于已选接口，切换时重新静音并执行安全顺序。换接口先 STOP，进入 OFF 后再发新的 PLAY。STOP 幂等且优先于排队消息。通信故障或复位后不得自动重放。
 * 板端回复 ACK 或错误码，回传实际开始、结束、取消原因和设备单调微秒时间。按键先记录原始边沿时间，去抖确认后发送 RESPONSE，包含首次有效边沿、确认时间、播放序号或 null 和事件序号。松开后才重新武装。禁止直接用手机收包时间计算反应时。
 * STATUS 包含 boot_id、uptime_us、usb_present、pgood、chg_raw、charge_state、battery_mv、battery_valid、soc_pct、wifi、buffer_frames、output、pa_request、mute 和 fault。output 为请求状态 OFF、OUT1_BTL 或 OUT2_TRS，pa_request 分别记录 GPIO8、14。mute 表示 CODEC 静音命令状态，命令结果不确定时为 null 并报告 fault。任何状态字段都不能证明端口实际无声。重新启动须更换 boot_id，旧会话的 PLAY 不重放。

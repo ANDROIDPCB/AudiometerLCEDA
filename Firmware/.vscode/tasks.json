@@ -1,0 +1,89 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "编译 ESP32-S3 固件",
+            "type": "process",
+            "command": "D:/Espressif/audiometer-5.5.7/venv/Scripts/python.exe",
+            "args": [
+                "tools/project.py",
+                "build"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        },
+        {
+            "label": "运行主机单元测试",
+            "type": "process",
+            "command": "D:/Espressif/audiometer-5.5.7/venv/Scripts/python.exe",
+            "args": [
+                "tools/project.py",
+                "test"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [],
+            "group": {
+                "kind": "test",
+                "isDefault": true
+            }
+        },
+        {
+            "label": "设置台架参数 (menuconfig)",
+            "type": "process",
+            "command": "D:/Espressif/audiometer-5.5.7/venv/Scripts/python.exe",
+            "args": [
+                "tools/project.py",
+                "menuconfig"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "编译并烧录至指定串口",
+            "type": "process",
+            "command": "D:/Espressif/audiometer-5.5.7/venv/Scripts/python.exe",
+            "args": [
+                "tools/project.py",
+                "flash",
+                "${input:port}"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "打开串口监视器",
+            "type": "process",
+            "command": "D:/Espressif/audiometer-5.5.7/venv/Scripts/python.exe",
+            "args": [
+                "tools/project.py",
+                "monitor",
+                "${input:port}"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": []
+        }
+    ],
+    "inputs": [
+        {
+            "id": "port",
+            "type": "promptString",
+            "description": "请输入已确认的设备串口，如 COM7"
+        }
+    ]
+}

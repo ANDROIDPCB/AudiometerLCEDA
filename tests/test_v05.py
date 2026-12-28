@@ -69,13 +69,10 @@ class RevisionTests(unittest.TestCase):
             self.assertEqual(3*(30-o)+d, 2*a)
             self.assertTrue(0 <= o <= 30 and 0 <= d <= 192)
             self.assertTrue(o == 0 or d < 3)
-            if a <= 96:
-                self.assertEqual(v061.gain_codes(2*a, True), (30, 2*a))
-            else:
-                with self.assertRaises(ValueError):
-                    v061.gain_codes(2*a, True)
+            self.assertEqual(o, 30 - min(30, (2*a) // 3))
+            self.assertEqual(d, 2*a - 3*(30-o))
             if a in table:
-                self.assertEqual(table[a], [str(o), str(d), str(2*a) if a <= 96 else "拒绝"])
+                self.assertEqual(table[a], [str(o), str(d), str(2*a)])
         for invalid in [-1, 283, 1.5, True]:
             with self.assertRaises(ValueError):
                 v061.gain_codes(invalid)
