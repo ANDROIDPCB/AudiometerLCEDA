@@ -1,0 +1,48 @@
+menu "Audiometer V0.6.1 isolated bench"
+
+    config AUD_BENCH_PULSE
+        bool "Allow one manually armed 1 kHz bench pulse per boot"
+        default n
+        help
+            Leave disabled for initial power checks. Disconnect all headphones.
+            Only a verified passive fixture is permitted. J7 has NO independent
+            hardware mute. Never connect a BTL terminal to another output or ground.
+
+    if AUD_BENCH_PULSE
+
+        choice AUD_ROUTE
+            prompt "32 ohm dummy load connection"
+            default AUD_ROUTE_BTL_LEFT
+            config AUD_ROUTE_BTL_LEFT
+                bool "J3 isolated differential left"
+            config AUD_ROUTE_BTL_RIGHT
+                bool "J4 isolated differential right"
+            config AUD_ROUTE_TRS_LEFT
+                bool "J7 tip to sleeve, left"
+            config AUD_ROUTE_TRS_RIGHT
+                bool "J7 ring to sleeve, right"
+        endchoice
+
+        config AUD_MIN_STEPS
+            int "Approved minimum codec attenuation (5 dB units)"
+            range 4 28
+            default 9
+            help
+                Bench-only ceiling for this route at 1 kHz with the fixed -40 dBFS
+                test waveform. Requires independent engineering review. Not dB HL.
+
+        config AUD_EXTRA_STEPS
+            int "Additional attenuation (5 dB units)"
+            range 0 24
+            default 0
+            help
+                The sum must not exceed 28. Unsupported settings are rejected.
+
+        config AUD_FIXTURE_CONFIRMED
+            bool "I verified the route, ceiling and isolated passive 32 ohm load"
+            default n
+            help
+                Only after checking the actual fixture, isolation and limits.
+                Clear this option before changing the load or the route.
+    endif
+endmenu
