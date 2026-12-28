@@ -1,0 +1,7 @@
+# Reproducible local CAD cache and SolidWorks document locks
+~$*
+*.swar
+*.sldrecovery
+checks/portable.json
+# Native files embed host/user metadata. Publish portable geometry and the generator.
+SolidWorks/
