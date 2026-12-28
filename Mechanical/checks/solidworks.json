@@ -1,0 +1,103 @@
+{
+  "solidworks": "33.4.0",
+  "assembly": "Pocket.SLDASM",
+  "reopened": true,
+  "regeneration": [
+    {
+      "file": "Pocket.SLDASM",
+      "warning": 32,
+      "before": 1,
+      "after": 0,
+      "rebuilt": true
+    },
+    {
+      "file": "Pocket.SLDASM",
+      "warning": 32,
+      "before": 1,
+      "after": 0,
+      "rebuilt": true
+    }
+  ],
+  "fixed_identity": true,
+  "parts": [
+    {
+      "name": "AudioPlate",
+      "volume_mm3": 1067.7251437415382,
+      "centroid_mm": [
+        79.8257335467868,
+        25.523006715524943,
+        6.175326094028766
+      ],
+      "body_faults": 0,
+      "external_refs": 0
+    },
+    {
+      "name": "Back",
+      "volume_mm3": 18610.749163774388,
+      "centroid_mm": [
+        36.124089227004994,
+        26.632871648182306,
+        11.336947166572866
+      ],
+      "body_faults": 0,
+      "external_refs": 0
+    },
+    {
+      "name": "Face",
+      "volume_mm3": 16400.461237704887,
+      "centroid_mm": [
+        39.511365868708104,
+        26.974014478116967,
+        -8.54171355657346
+      ],
+      "body_faults": 0,
+      "external_refs": 0
+    },
+    {
+      "name": "Key",
+      "volume_mm3": 703.4658625662377,
+      "centroid_mm": [
+        56.89638418401998,
+        27.177857272578702,
+        -10.26299381388237
+      ],
+      "body_faults": 0,
+      "external_refs": 0
+    },
+    {
+      "name": "KeyStop",
+      "volume_mm3": 444.59819233602764,
+      "centroid_mm": [
+        56.896,
+        27.178,
+        -7.525
+      ],
+      "body_faults": 0,
+      "external_refs": 0
+    },
+    {
+      "name": "Lens",
+      "volume_mm3": 424.66081770174856,
+      "centroid_mm": [
+        30.175200000000004,
+        18.000000000000004,
+        -11.374999999999998
+      ],
+      "body_faults": 0,
+      "external_refs": 0
+    },
+    {
+      "name": "Slider",
+      "volume_mm3": 210.31371433676665,
+      "centroid_mm": [
+        8.137400000000001,
+        6.603999999999999,
+        11.658812025190494
+      ],
+      "body_faults": 0,
+      "external_refs": 0
+    }
+  ],
+  "interference_count": 0,
+  "interferences": []
+}
