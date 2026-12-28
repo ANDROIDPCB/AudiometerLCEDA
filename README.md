@@ -4,6 +4,12 @@
 
 AudiometerLCEDA 让 Codex 借助[项目硬件 Skill](.agents/skills/portable-audiometer-hardware/SKILL.md)和[嘉立创官方 CLI Skill](https://github.com/easyeda/easyeda-cli-skill)修改可编辑工程，并从实际原理图、PCB 和制造输出核对设计约束。主机是手机，便携终端负责 Wi-Fi 缓存、音频输出、应答和设备保护。
 
+## Pocket M0.1 · 便携外壳
+
+[整机预览和爆炸图](Mechanical/README.md) · [带参考硬件的 STEP](Mechanical/PocketFit.step) · [分件 STL](Mechanical/STL) · [SOLIDWORKS 重建](Mechanical/SolidWorks.md) · [装配清单](Mechanical/FITTING.md)
+
+按 Hardware V0.6.1 和 603450 三线电池设计。壳体为 83.5 × 69.5 × 28 mm，包含插座螺纹头、键帽和拨钮的参考包络为 90.02 × 69.5 × 30.52 mm。七件装配已通过 CAD 干涉检查，实物试装待完成。
+
 ## Firmware V0.1.0 · P0–P4
 
 [固件工程与 VS Code 使用方法](Firmware/README.md) · [首板台架清单](Firmware/docs/BRING_UP.md) · [软件验证记录](Firmware/docs/VERIFICATION.md)
