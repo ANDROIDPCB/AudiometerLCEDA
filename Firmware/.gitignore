@@ -1,0 +1,13 @@
+/build*/
+/sdkconfig
+/sdkconfig.old
+/managed_components/
+/.vscode/
+/.clangd
+/.cache/
+/compile_commands.json
+*.elf
+*.bin
+*.map
+*.obj
+*.exe
